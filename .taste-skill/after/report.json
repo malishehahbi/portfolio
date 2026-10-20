@@ -1,0 +1,2652 @@
+{
+ "url": "http://127.0.0.1:5173/en/",
+ "at": "2026-10-20T22:24:37.377Z",
+ "allow": [],
+ "viewports": [
+  {
+   "width": 1440,
+   "height": 900,
+   "load": "load",
+   "screens": 12,
+   "filled": [
+    0.46,
+    0.19,
+    0.52,
+    0.73,
+    0.66,
+    0.7,
+    0.54,
+    0.88,
+    0.08,
+    0.15,
+    0.48,
+    0.6
+   ],
+   "motion": {
+    "elements": 17,
+    "css": 0,
+    "transitions": 17,
+    "scripted": 0,
+    "videos": 1,
+    "playingVideos": 1
+   },
+   "metrics": {
+    "viewport": {
+     "w": 1440,
+     "h": 900
+    },
+    "page": {
+     "height": 10754,
+     "screens": 11.9,
+     "words": 859,
+     "img": 23,
+     "video": 1,
+     "canvas": 1,
+     "svg": 4,
+     "sections": 7,
+     "horizontalOverflow": 0,
+     "overflowCulprits": [],
+     "uiFragments": 0,
+     "uiAbuse": false,
+     "realPictures": 42,
+     "videoCount": 1,
+     "uiPictures": 0,
+     "pictureSamples": [
+      "deforestation-iss.jpg",
+      "safranbolu-houses.jpg",
+      "wrist-oximeter.jpg",
+      "library-1897.jpg",
+      "forest-fire-smoke.jpg",
+      "deforestation-iss.jpg",
+      "balkan-fires.jpg",
+      "wildfire-smoke-in-saskatoon.jpg"
+     ],
+     "blendText": 0,
+     "sideScrollers": 3,
+     "brokenImages": [],
+     "emoji": [],
+     "videosNoPoster": 0
+    },
+    "hero": {
+     "text": "Mohamad Ali",
+     "words": 2,
+     "chars": 11,
+     "lines": 1,
+     "size": 121,
+     "vw": 8.4,
+     "font": "Archivo",
+     "weight": 400,
+     "tracking": -0.028,
+     "leading": 0.92,
+     "upper": false,
+     "italic": false,
+     "mono": false,
+     "align": "left",
+     "position": "center",
+     "widthRatio": 0.96,
+     "top": 128,
+     "tag": "h1",
+     "kind": "heading"
+    },
+    "h1": {
+     "text": "Mohamad Ali",
+     "words": 2,
+     "lines": 1,
+     "size": 121,
+     "font": "Archivo"
+    },
+    "headings": [
+     {
+      "text": "Mohamad Ali",
+      "words": 2,
+      "chars": 11,
+      "lines": 1,
+      "size": 121,
+      "vw": 8.4,
+      "font": "Archivo",
+      "weight": 400,
+      "tracking": -0.028,
+      "leading": 0.92,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.96,
+      "top": 128,
+      "tag": "h1",
+      "kind": "heading"
+     },
+     {
+      "text": "Computer engineer and independent builder in Türkiye. I make tools that read a signal and show it.",
+      "words": 17,
+      "chars": 98,
+      "lines": 2,
+      "size": 30.6,
+      "vw": 2.1,
+      "font": "Archivo",
+      "weight": 400,
+      "tracking": -0.012,
+      "leading": 1.32,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.56,
+      "top": 274,
+      "tag": "p",
+      "kind": "statement"
+     },
+     {
+      "text": "How I work",
+      "words": 3,
+      "chars": 10,
+      "lines": 1,
+      "size": 52,
+      "vw": 3.6,
+      "font": "Archivo",
+      "weight": 400,
+      "tracking": -0.022,
+      "leading": 1.02,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.48,
+      "top": 1195,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Most of my work starts from curiosity: understanding a thing deeply enough to rebuild it in a simpler, more usable form.",
+      "words": 21,
+      "chars": 120,
+      "lines": 2,
+      "size": 30.6,
+      "vw": 2.1,
+      "font": "Archivo",
+      "weight": 400,
+      "tracking": -0.012,
+      "leading": 1.28,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.72,
+      "top": 1418,
+      "tag": "p",
+      "kind": "statement"
+     },
+     {
+      "text": "Four instruments",
+      "words": 2,
+      "chars": 16,
+      "lines": 1,
+      "size": 52,
+      "vw": 3.6,
+      "font": "Archivo",
+      "weight": 400,
+      "tracking": -0.022,
+      "leading": 1.02,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.96,
+      "top": 2010,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Wildfire Prediction System",
+      "words": 3,
+      "chars": 26,
+      "lines": 1,
+      "size": 30.6,
+      "vw": 2.1,
+      "font": "Archivo",
+      "weight": 400,
+      "tracking": -0.018,
+      "leading": 1.12,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.39,
+      "top": 2150,
+      "tag": "h3",
+      "kind": "heading"
+     },
+     {
+      "text": "Lutof",
+      "words": 1,
+      "chars": 5,
+      "lines": 1,
+      "size": 30.6,
+      "vw": 2.1,
+      "font": "Archivo",
+      "weight": 400,
+      "tracking": -0.018,
+      "leading": 1.12,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.39,
+      "top": 3084,
+      "tag": "h3",
+      "kind": "heading"
+     },
+     {
+      "text": "PPG Vision",
+      "words": 2,
+      "chars": 10,
+      "lines": 1,
+      "size": 30.6,
+      "vw": 2.1,
+      "font": "Archivo",
+      "weight": 400,
+      "tracking": -0.018,
+      "leading": 1.12,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.39,
+      "top": 4041,
+      "tag": "h3",
+      "kind": "heading"
+     },
+     {
+      "text": "lkwano",
+      "words": 1,
+      "chars": 6,
+      "lines": 1,
+      "size": 30.6,
+      "vw": 2.1,
+      "font": "Archivo",
+      "weight": 400,
+      "tracking": -0.018,
+      "leading": 1.12,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.39,
+      "top": 4956,
+      "tag": "h3",
+      "kind": "heading"
+     },
+     {
+      "text": "Grade it yourself",
+      "words": 3,
+      "chars": 17,
+      "lines": 2,
+      "size": 30.6,
+      "vw": 2.1,
+      "font": "Archivo",
+      "weight": 400,
+      "tracking": -0.025,
+      "leading": 1.04,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.13,
+      "top": 6153,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Toolkit",
+      "words": 1,
+      "chars": 7,
+      "lines": 1,
+      "size": 28,
+      "vw": 1.9,
+      "font": "Archivo",
+      "weight": 400,
+      "tracking": -0.02,
+      "leading": 1.05,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.31,
+      "top": 7437,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Since 2022",
+      "words": 2,
+      "chars": 10,
+      "lines": 1,
+      "size": 28,
+      "vw": 1.9,
+      "font": "Archivo",
+      "weight": 400,
+      "tracking": -0.02,
+      "leading": 1.05,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.31,
+      "top": 8058,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Contact",
+      "words": 1,
+      "chars": 7,
+      "lines": 1,
+      "size": 28,
+      "vw": 1.9,
+      "font": "Archivo",
+      "weight": 400,
+      "tracking": -0.02,
+      "leading": 1.05,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.31,
+      "top": 8926,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Tell me what you want to measure, read or ship.",
+      "words": 10,
+      "chars": 47,
+      "lines": 3,
+      "size": 30.6,
+      "vw": 2.1,
+      "font": "Archivo",
+      "weight": 400,
+      "tracking": -0.012,
+      "leading": 1.28,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.19,
+      "top": 8972,
+      "tag": "p",
+      "kind": "statement"
+     },
+     {
+      "text": "01:24",
+      "words": 1,
+      "chars": 5,
+      "lines": 1,
+      "size": 32,
+      "vw": 2.2,
+      "font": "Archivo",
+      "weight": 400,
+      "tracking": -0.02,
+      "leading": 1,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "right",
+      "widthRatio": 0.12,
+      "top": 9784,
+      "tag": "p",
+      "kind": "statement"
+     },
+     {
+      "text": "Let's build it",
+      "words": 3,
+      "chars": 14,
+      "lines": 1,
+      "size": 28,
+      "vw": 1.9,
+      "font": "Archivo",
+      "weight": 400,
+      "tracking": -0.02,
+      "leading": 1.1,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "right",
+      "widthRatio": 0.32,
+      "top": 9850,
+      "tag": "a",
+      "kind": "heading"
+     }
+    ],
+    "headingSummary": {
+     "count": 16,
+     "maxLines": 3,
+     "over2Lines": 0,
+     "statements": 4,
+     "centered": 0,
+     "medianWords": 2,
+     "mixedFontHeadings": 0
+    },
+    "type": {
+     "families": [
+      {
+       "family": "Archivo",
+       "share": 1,
+       "mono": false
+      }
+     ],
+     "familyCount": 1,
+     "sizes": [
+      14,
+      19,
+      20,
+      24,
+      28,
+      31,
+      32,
+      52,
+      121
+     ],
+     "sizeCount": 9,
+     "notLoaded": [],
+     "body": {
+      "font": "Archivo",
+      "size": 19,
+      "leading": 1.55,
+      "weight": 400,
+      "tracking": 0,
+      "contrast": 6.4
+     },
+     "measureChars": 78,
+     "max": {
+      "size": 121,
+      "vw": 8.4,
+      "font": "Archivo",
+      "text": "Mohamad Ali"
+     },
+     "monoShare": 0,
+     "monoProseShare": 0,
+     "monoFamilies": [],
+     "monoSamples": [],
+     "microLabels": 0,
+     "microLabelShare": 0,
+     "microSamples": [],
+     "upperShare": 0.02,
+     "centerShare": 0,
+     "smallText": 0
+    },
+    "eyebrows": [],
+    "numbered": [],
+    "color": {
+     "bodyBg": "#100f0d",
+     "bodyBgHsl": {
+      "h": 40,
+      "s": 0.1,
+      "l": 0.06
+     },
+     "dark": true,
+     "sectionBgs": [
+      {
+       "color": "#1b1917",
+       "top": 2223,
+       "hsl": {
+        "h": 30,
+        "s": 0.08,
+        "l": 0.1
+       }
+      }
+     ],
+     "textColors": [
+      {
+       "color": "#9b948a",
+       "share": 0.63
+      },
+      {
+       "color": "#e7e5e0",
+       "share": 0.36
+      },
+      {
+       "color": "#0b100e",
+       "share": 0.01
+      }
+     ],
+     "button": {
+      "bg": "#5cb69b",
+      "hsl": {
+       "h": 162,
+       "s": 0.38,
+       "l": 0.54
+      },
+      "fg": "#0b100e"
+     },
+     "lowContrast": []
+    },
+    "buttons": {
+     "count": 2,
+     "inHero": 1,
+     "radius": 0,
+     "height": 62,
+     "withShadow": 0,
+     "withGradient": 0,
+     "mono": 0,
+     "upper": 0,
+     "heroLabels": [
+      "See the work"
+     ]
+    },
+    "surfaces": {
+     "shadowStatic": 0,
+     "shadowOverlay": 0,
+     "shadowSamples": [],
+     "gradients": 0,
+     "scrims": 0,
+     "gradientSamples": [],
+     "gradientText": 0,
+     "hairlines": 0,
+     "hairlineSamples": [],
+     "outlinedBoxes": 0,
+     "dashed": 0,
+     "blurred": 0,
+     "roundedBoxes": 0,
+     "boxRadius": 0,
+     "squareMedia": 29,
+     "roundedMedia": 0,
+     "mediaRadius": 0,
+     "textShadow": 0,
+     "cardRows": [
+      {
+       "count": 4,
+       "iconTopped": false,
+       "rounded": false,
+       "top": 6072
+      }
+     ]
+    },
+    "heroMedia": [],
+    "nav": {
+     "links": 1,
+     "fixed": false,
+     "height": 72,
+     "floatingPill": false,
+     "blur": false
+    },
+    "fontsLoaded": [
+     "archivo"
+    ]
+   },
+   "layout": {
+    "viewport": {
+     "w": 1440,
+     "h": 900
+    },
+    "pageH": 10754,
+    "margins": {
+     "left": 27,
+     "right": 27
+    },
+    "sections": [
+     {
+      "sel": "section.sheet.hero",
+      "tag": "section",
+      "top": 72,
+      "height": 965,
+      "words": 73,
+      "media": 4,
+      "middle": 0,
+      "heading": {
+       "text": "Mohamad Ali",
+       "size": 121,
+       "tag": "h1"
+      },
+      "left": 24,
+      "right": 27,
+      "textLeft": 24,
+      "textRight": 221,
+      "fullBleed": false,
+      "footer": false,
+      "hero": true,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section#about.sheet.about",
+      "tag": "section",
+      "top": 1037,
+      "height": 815,
+      "words": 98,
+      "media": 0,
+      "middle": 0,
+      "heading": {
+       "text": "How I work",
+       "size": 52,
+       "tag": "h2"
+      },
+      "left": 27,
+      "right": 109,
+      "textLeft": 27,
+      "textRight": 109,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "article.run.s-7RZiCLn7jtOZ",
+      "tag": "article",
+      "top": 2150,
+      "height": 819,
+      "words": 53,
+      "media": 5,
+      "middle": 168,
+      "heading": {
+       "text": "Wildfire Prediction System",
+       "size": 31,
+       "tag": "h3"
+      },
+      "left": 27,
+      "right": 0,
+      "textLeft": 27,
+      "textRight": 27,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "article.run.s-7RZiCLn7jtOZ",
+      "tag": "article",
+      "top": 3084,
+      "height": 842,
+      "words": 45,
+      "media": 6,
+      "middle": 357,
+      "heading": {
+       "text": "Lutof",
+       "size": 31,
+       "tag": "h3"
+      },
+      "left": 27,
+      "right": 0,
+      "textLeft": 27,
+      "textRight": 27,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "article.run.s-7RZiCLn7jtOZ",
+      "tag": "article",
+      "top": 4041,
+      "height": 799,
+      "words": 36,
+      "media": 4,
+      "middle": 7,
+      "heading": {
+       "text": "PPG Vision",
+       "size": 31,
+       "tag": "h3"
+      },
+      "left": 27,
+      "right": 0,
+      "textLeft": 27,
+      "textRight": 27,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "article.run.s-7RZiCLn7jtOZ",
+      "tag": "article",
+      "top": 4956,
+      "height": 799,
+      "words": 39,
+      "media": 3,
+      "middle": 0,
+      "heading": {
+       "text": "lkwano",
+       "size": 31,
+       "tag": "h3"
+      },
+      "left": 27,
+      "right": 27,
+      "textLeft": 27,
+      "textRight": 27,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section#grade.sheet.grade",
+      "tag": "section",
+      "top": 5914,
+      "height": 1365,
+      "words": 94,
+      "media": 20,
+      "middle": 0,
+      "heading": {
+       "text": "Grade it yourself",
+       "size": 31,
+       "tag": "h2"
+      },
+      "left": 27,
+      "right": 27,
+      "textLeft": 27,
+      "textRight": 27,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section#toolkit.sheet.toolkit",
+      "tag": "section",
+      "top": 7278,
+      "height": 621,
+      "words": 43,
+      "media": 0,
+      "middle": 247,
+      "heading": {
+       "text": "Toolkit",
+       "size": 28,
+       "tag": "h2"
+      },
+      "left": 27,
+      "right": 159,
+      "textLeft": 27,
+      "textRight": 159,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section#experience.sheet.timeline",
+      "tag": "section",
+      "top": 7899,
+      "height": 869,
+      "words": 102,
+      "media": 0,
+      "middle": 263,
+      "heading": {
+       "text": "Since 2022",
+       "size": 28,
+       "tag": "h2"
+      },
+      "left": 27,
+      "right": 27,
+      "textLeft": 27,
+      "textRight": 27,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section#contact.sheet.contact",
+      "tag": "section",
+      "top": 8768,
+      "height": 775,
+      "words": 51,
+      "media": 1,
+      "middle": 42,
+      "heading": {
+       "text": "Tell me what you want to measure, read or ship.",
+       "size": 31,
+       "tag": "p"
+      },
+      "left": 27,
+      "right": 27,
+      "textLeft": 27,
+      "textRight": 144,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "footer.sheet.footer",
+      "tag": "footer",
+      "top": 9543,
+      "height": 1211,
+      "words": 271,
+      "media": 1,
+      "middle": 105,
+      "heading": {
+       "text": "01:24",
+       "size": 32,
+       "tag": "p"
+      },
+      "left": 27,
+      "right": 129,
+      "textLeft": 27,
+      "textRight": 129,
+      "fullBleed": false,
+      "footer": true,
+      "hero": false,
+      "continues": false,
+      "pinned": false
+     }
+    ],
+    "gaps": [
+     {
+      "top": 880,
+      "height": 312
+     },
+     {
+      "top": 1692,
+      "height": 316
+     },
+     {
+      "top": 5752,
+      "height": 320
+     },
+     {
+      "top": 7116,
+      "height": 316
+     },
+     {
+      "top": 7740,
+      "height": 316
+     },
+     {
+      "top": 8592,
+      "height": 332
+     }
+    ],
+    "h1s": [
+     {
+      "text": "Mohamad Ali",
+      "size": 121,
+      "top": 128,
+      "firstScreen": true
+     }
+    ],
+    "edgeText": [],
+    "edges": [
+     {
+      "x": 24,
+      "n": 19
+     },
+     {
+      "x": 46,
+      "n": 1
+     },
+     {
+      "x": 173,
+      "n": 1
+     },
+     {
+      "x": 278,
+      "n": 1
+     },
+     {
+      "x": 975,
+      "n": 1
+     }
+    ],
+    "leftBlocks": 23,
+    "bodySize": 19,
+    "stage": false,
+    "explains": true,
+    "slivers": [],
+    "voidShare": 0.07,
+    "voidBox": {
+     "x": 720,
+     "y": 120,
+     "w": 720,
+     "h": 120
+    }
+   },
+   "app": null,
+   "consoleErrors": [
+    "Uncaught TurnstileError: [Cloudflare Turnstile] Error: 110200.",
+    "Uncaught TurnstileError: [Cloudflare Turnstile] Error: 110200."
+   ]
+  },
+  {
+   "width": 768,
+   "height": 1024,
+   "load": "load",
+   "screens": 9,
+   "filled": [
+    0.43,
+    0.58,
+    0.5,
+    0.67,
+    0.61,
+    0.15,
+    0.29,
+    0.72,
+    0.9
+   ],
+   "motion": {
+    "elements": 17,
+    "css": 0,
+    "transitions": 17,
+    "scripted": 0,
+    "videos": 1,
+    "playingVideos": 1
+   },
+   "metrics": {
+    "viewport": {
+     "w": 768,
+     "h": 1024
+    },
+    "page": {
+     "height": 8936,
+     "screens": 8.7,
+     "words": 859,
+     "img": 23,
+     "video": 1,
+     "canvas": 1,
+     "svg": 4,
+     "sections": 7,
+     "horizontalOverflow": 0,
+     "overflowCulprits": [],
+     "uiFragments": 0,
+     "uiAbuse": false,
+     "realPictures": 9,
+     "videoCount": 1,
+     "uiPictures": 0,
+     "pictureSamples": [
+      "deforestation-iss.jpg",
+      "safranbolu-houses.jpg",
+      "wrist-oximeter.jpg",
+      "library-1897.jpg",
+      "safranbolu-houses.jpg",
+      "wrist-oximeter.jpg",
+      "library-1897.jpg",
+      "safranbolu-arasta.jpg"
+     ],
+     "blendText": 0,
+     "sideScrollers": 4,
+     "brokenImages": [],
+     "emoji": [],
+     "videosNoPoster": 0
+    },
+    "hero": {
+     "text": "Mohamad Ali",
+     "words": 2,
+     "chars": 11,
+     "lines": 1,
+     "size": 64.5,
+     "vw": 8.4,
+     "font": "Archivo",
+     "weight": 400,
+     "tracking": -0.028,
+     "leading": 0.92,
+     "upper": false,
+     "italic": false,
+     "mono": false,
+     "align": "left",
+     "position": "center",
+     "widthRatio": 0.96,
+     "top": 103,
+     "tag": "h1",
+     "kind": "heading"
+    },
+    "h1": {
+     "text": "Mohamad Ali",
+     "words": 2,
+     "lines": 1,
+     "size": 64.5,
+     "font": "Archivo"
+    },
+    "headings": [
+     {
+      "text": "Mohamad Ali",
+      "words": 2,
+      "chars": 11,
+      "lines": 1,
+      "size": 64.5,
+      "vw": 8.4,
+      "font": "Archivo",
+      "weight": 400,
+      "tracking": -0.028,
+      "leading": 0.92,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.96,
+      "top": 103,
+      "tag": "h1",
+      "kind": "heading"
+     },
+     {
+      "text": "How I work",
+      "words": 3,
+      "chars": 10,
+      "lines": 1,
+      "size": 37.6,
+      "vw": 4.9,
+      "font": "Archivo",
+      "weight": 400,
+      "tracking": -0.022,
+      "leading": 1.02,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.96,
+      "top": 881,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Four instruments",
+      "words": 2,
+      "chars": 16,
+      "lines": 1,
+      "size": 37.6,
+      "vw": 4.9,
+      "font": "Archivo",
+      "weight": 400,
+      "tracking": -0.022,
+      "leading": 1.02,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.96,
+      "top": 1518,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Toolkit",
+      "words": 1,
+      "chars": 7,
+      "lines": 1,
+      "size": 28,
+      "vw": 3.6,
+      "font": "Archivo",
+      "weight": 400,
+      "tracking": -0.02,
+      "leading": 1.05,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.47,
+      "top": 5139,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Since 2022",
+      "words": 2,
+      "chars": 10,
+      "lines": 1,
+      "size": 28,
+      "vw": 3.6,
+      "font": "Archivo",
+      "weight": 400,
+      "tracking": -0.02,
+      "leading": 1.05,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.96,
+      "top": 5797,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Contact",
+      "words": 1,
+      "chars": 7,
+      "lines": 1,
+      "size": 28,
+      "vw": 3.6,
+      "font": "Archivo",
+      "weight": 400,
+      "tracking": -0.02,
+      "leading": 1.05,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.96,
+      "top": 6642,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "01:24",
+      "words": 1,
+      "chars": 5,
+      "lines": 1,
+      "size": 32,
+      "vw": 4.2,
+      "font": "Archivo",
+      "weight": 400,
+      "tracking": -0.02,
+      "leading": 1,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.91,
+      "top": 7826,
+      "tag": "p",
+      "kind": "statement"
+     },
+     {
+      "text": "Let's build it",
+      "words": 3,
+      "chars": 14,
+      "lines": 1,
+      "size": 28,
+      "vw": 3.6,
+      "font": "Archivo",
+      "weight": 400,
+      "tracking": -0.02,
+      "leading": 1.1,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.96,
+      "top": 8188,
+      "tag": "a",
+      "kind": "heading"
+     }
+    ],
+    "headingSummary": {
+     "count": 8,
+     "maxLines": 1,
+     "over2Lines": 0,
+     "statements": 1,
+     "centered": 0,
+     "medianWords": 2,
+     "mixedFontHeadings": 0
+    },
+    "type": {
+     "families": [
+      {
+       "family": "Archivo",
+       "share": 1,
+       "mono": false
+      }
+     ],
+     "familyCount": 1,
+     "sizes": [
+      13,
+      18,
+      20,
+      24,
+      25,
+      28,
+      32,
+      38,
+      65
+     ],
+     "sizeCount": 9,
+     "notLoaded": [],
+     "body": {
+      "font": "Archivo",
+      "size": 17.9,
+      "leading": 1.55,
+      "weight": 400,
+      "tracking": 0,
+      "contrast": 6.4
+     },
+     "measureChars": 78,
+     "max": {
+      "size": 64.5,
+      "vw": 8.4,
+      "font": "Archivo",
+      "text": "Mohamad Ali"
+     },
+     "monoShare": 0,
+     "monoProseShare": 0,
+     "monoFamilies": [],
+     "monoSamples": [],
+     "microLabels": 0,
+     "microLabelShare": 0,
+     "microSamples": [],
+     "upperShare": 0.02,
+     "centerShare": 0,
+     "smallText": 0
+    },
+    "eyebrows": [],
+    "numbered": [],
+    "color": {
+     "bodyBg": "#100f0d",
+     "bodyBgHsl": {
+      "h": 40,
+      "s": 0.1,
+      "l": 0.06
+     },
+     "dark": true,
+     "sectionBgs": [],
+     "textColors": [
+      {
+       "color": "#9b948a",
+       "share": 0.63
+      },
+      {
+       "color": "#e7e5e0",
+       "share": 0.36
+      },
+      {
+       "color": "#0b100e",
+       "share": 0.01
+      }
+     ],
+     "button": {
+      "bg": "#5cb69b",
+      "hsl": {
+       "h": 162,
+       "s": 0.38,
+       "l": 0.54
+      },
+      "fg": "#0b100e"
+     },
+     "lowContrast": []
+    },
+    "buttons": {
+     "count": 2,
+     "inHero": 1,
+     "radius": 0,
+     "height": 58,
+     "withShadow": 0,
+     "withGradient": 0,
+     "mono": 0,
+     "upper": 0,
+     "heroLabels": [
+      "See the work"
+     ]
+    },
+    "surfaces": {
+     "shadowStatic": 0,
+     "shadowOverlay": 0,
+     "shadowSamples": [],
+     "gradients": 0,
+     "scrims": 0,
+     "gradientSamples": [],
+     "gradientText": 0,
+     "hairlines": 0,
+     "hairlineSamples": [],
+     "outlinedBoxes": 0,
+     "dashed": 0,
+     "blurred": 0,
+     "roundedBoxes": 0,
+     "boxRadius": 0,
+     "squareMedia": 6,
+     "roundedMedia": 0,
+     "mediaRadius": 0,
+     "textShadow": 0,
+     "cardRows": []
+    },
+    "heroMedia": [],
+    "nav": {
+     "links": 1,
+     "fixed": false,
+     "height": 72,
+     "floatingPill": false,
+     "blur": false
+    },
+    "fontsLoaded": [
+     "archivo"
+    ]
+   },
+   "layout": {
+    "viewport": {
+     "w": 768,
+     "h": 1024
+    },
+    "pageH": 8936,
+    "margins": {
+     "left": 16,
+     "right": 16
+    },
+    "sections": [
+     {
+      "sel": "section.sheet.hero",
+      "tag": "section",
+      "top": 72,
+      "height": 725,
+      "words": 73,
+      "media": 4,
+      "middle": 0,
+      "heading": {
+       "text": "Mohamad Ali",
+       "size": 65,
+       "tag": "h1"
+      },
+      "left": 14,
+      "right": 16,
+      "textLeft": 14,
+      "textRight": 47,
+      "fullBleed": false,
+      "footer": false,
+      "hero": true,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section#about.sheet.about",
+      "tag": "section",
+      "top": 797,
+      "height": 636,
+      "words": 98,
+      "media": 0,
+      "middle": 0,
+      "heading": {
+       "text": "How I work",
+       "size": 38,
+       "tag": "h2"
+      },
+      "left": 16,
+      "right": 88,
+      "textLeft": 16,
+      "textRight": 88,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "article.run.s-7RZiCLn7jtOZ",
+      "tag": "article",
+      "top": 1604,
+      "height": 604,
+      "words": 53,
+      "media": 5,
+      "middle": 136,
+      "heading": {
+       "text": "Wildfire Prediction System",
+       "size": 25,
+       "tag": "h3"
+      },
+      "left": 16,
+      "right": 0,
+      "textLeft": 16,
+      "textRight": 16,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "article.run.s-7RZiCLn7jtOZ",
+      "tag": "article",
+      "top": 2272,
+      "height": 616,
+      "words": 45,
+      "media": 6,
+      "middle": 239,
+      "heading": {
+       "text": "Lutof",
+       "size": 25,
+       "tag": "h3"
+      },
+      "left": 16,
+      "right": 0,
+      "textLeft": 16,
+      "textRight": 16,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "article.run.s-7RZiCLn7jtOZ",
+      "tag": "article",
+      "top": 2952,
+      "height": 576,
+      "words": 36,
+      "media": 4,
+      "middle": 32,
+      "heading": {
+       "text": "PPG Vision",
+       "size": 25,
+       "tag": "h3"
+      },
+      "left": 16,
+      "right": 0,
+      "textLeft": 16,
+      "textRight": 16,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "article.run.s-7RZiCLn7jtOZ",
+      "tag": "article",
+      "top": 3592,
+      "height": 576,
+      "words": 39,
+      "media": 3,
+      "middle": 0,
+      "heading": {
+       "text": "lkwano",
+       "size": 25,
+       "tag": "h3"
+      },
+      "left": 16,
+      "right": 0,
+      "textLeft": 16,
+      "textRight": 16,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section#grade.sheet.grade",
+      "tag": "section",
+      "top": 4252,
+      "height": 802,
+      "words": 94,
+      "media": 1,
+      "middle": 0,
+      "heading": {
+       "text": "Grade it yourself",
+       "size": 25,
+       "tag": "h2"
+      },
+      "left": 16,
+      "right": 16,
+      "textLeft": 16,
+      "textRight": 126,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section#toolkit.sheet.toolkit",
+      "tag": "section",
+      "top": 5054,
+      "height": 658,
+      "words": 43,
+      "media": 0,
+      "middle": 237,
+      "heading": {
+       "text": "Toolkit",
+       "size": 28,
+       "tag": "h2"
+      },
+      "left": 16,
+      "right": 140,
+      "textLeft": 16,
+      "textRight": 140,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section#experience.sheet.timeline",
+      "tag": "section",
+      "top": 5712,
+      "height": 845,
+      "words": 102,
+      "media": 0,
+      "middle": 9,
+      "heading": {
+       "text": "Since 2022",
+       "size": 28,
+       "tag": "h2"
+      },
+      "left": 16,
+      "right": 16,
+      "textLeft": 16,
+      "textRight": 16,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section#contact.sheet.contact",
+      "tag": "section",
+      "top": 6557,
+      "height": 849,
+      "words": 51,
+      "media": 1,
+      "middle": 0,
+      "heading": {
+       "text": "Contact",
+       "size": 28,
+       "tag": "h2"
+      },
+      "left": 16,
+      "right": 16,
+      "textLeft": 16,
+      "textRight": 110,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "footer.sheet.footer",
+      "tag": "footer",
+      "top": 7406,
+      "height": 1530,
+      "words": 271,
+      "media": 0,
+      "middle": 0,
+      "heading": {
+       "text": "01:24",
+       "size": 32,
+       "tag": "p"
+      },
+      "left": 16,
+      "right": 44,
+      "textLeft": 16,
+      "textRight": 44,
+      "fullBleed": false,
+      "footer": true,
+      "hero": false,
+      "continues": false,
+      "pinned": false
+     }
+    ],
+    "gaps": [],
+    "h1s": [
+     {
+      "text": "Mohamad Ali",
+      "size": 65,
+      "top": 103,
+      "firstScreen": true
+     }
+    ],
+    "edgeText": [],
+    "edges": [
+     {
+      "x": 14,
+      "n": 19
+     },
+     {
+      "x": 30,
+      "n": 1
+     },
+     {
+      "x": 132,
+      "n": 1
+     },
+     {
+      "x": 154,
+      "n": 1
+     },
+     {
+      "x": 526,
+      "n": 1
+     }
+    ],
+    "leftBlocks": 23,
+    "bodySize": 18,
+    "stage": false,
+    "explains": true,
+    "slivers": [],
+    "voidShare": 0,
+    "voidBox": null
+   },
+   "app": null,
+   "consoleErrors": [
+    "Uncaught TurnstileError: [Cloudflare Turnstile] Error: 110200."
+   ]
+  },
+  {
+   "width": 390,
+   "height": 844,
+   "load": "load",
+   "screens": 12,
+   "filled": [
+    0.33,
+    0.73,
+    0.44,
+    0.35,
+    0.67,
+    0.69,
+    0.66,
+    0.49,
+    0.9,
+    0.17,
+    0.21,
+    0.25
+   ],
+   "motion": {
+    "elements": 17,
+    "css": 0,
+    "transitions": 17,
+    "scripted": 0,
+    "videos": 1,
+    "playingVideos": 1
+   },
+   "metrics": {
+    "viewport": {
+     "w": 390,
+     "h": 844
+    },
+    "page": {
+     "height": 13152,
+     "screens": 15.6,
+     "words": 859,
+     "img": 23,
+     "video": 1,
+     "canvas": 1,
+     "svg": 4,
+     "sections": 7,
+     "horizontalOverflow": 0,
+     "overflowCulprits": [],
+     "uiFragments": 0,
+     "uiAbuse": false,
+     "realPictures": 23,
+     "videoCount": 1,
+     "uiPictures": 0,
+     "pictureSamples": [
+      "deforestation-iss.jpg",
+      "safranbolu-houses.jpg",
+      "wrist-oximeter.jpg",
+      "library-1897.jpg",
+      "forest-fire-smoke.jpg",
+      "deforestation-iss.jpg",
+      "balkan-fires.jpg",
+      "wildfire-smoke-in-saskatoon.jpg"
+     ],
+     "blendText": 0,
+     "sideScrollers": 0,
+     "brokenImages": [],
+     "emoji": [],
+     "videosNoPoster": 0
+    },
+    "hero": {
+     "text": "Mohamad Ali",
+     "words": 2,
+     "chars": 11,
+     "lines": 1,
+     "size": 48,
+     "vw": 12.3,
+     "font": "Archivo",
+     "weight": 400,
+     "tracking": -0.028,
+     "leading": 0.92,
+     "upper": false,
+     "italic": false,
+     "mono": false,
+     "align": "left",
+     "position": "center",
+     "widthRatio": 0.92,
+     "top": 96,
+     "tag": "h1",
+     "kind": "heading"
+    },
+    "h1": {
+     "text": "Mohamad Ali",
+     "words": 2,
+     "lines": 1,
+     "size": 48,
+     "font": "Archivo"
+    },
+    "headings": [
+     {
+      "text": "Mohamad Ali",
+      "words": 2,
+      "chars": 11,
+      "lines": 1,
+      "size": 48,
+      "vw": 12.3,
+      "font": "Archivo",
+      "weight": 400,
+      "tracking": -0.028,
+      "leading": 0.92,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.92,
+      "top": 96,
+      "tag": "h1",
+      "kind": "heading"
+     },
+     {
+      "text": "Computer engineer and independent builder in Türkiye. I make tools that read a signal and show it.",
+      "words": 17,
+      "chars": 98,
+      "lines": 8,
+      "size": 22,
+      "vw": 5.6,
+      "font": "Archivo",
+      "weight": 400,
+      "tracking": -0.012,
+      "leading": 1.32,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.39,
+      "top": 160,
+      "tag": "p",
+      "kind": "statement"
+     },
+     {
+      "text": "How I work",
+      "words": 3,
+      "chars": 10,
+      "lines": 1,
+      "size": 28.6,
+      "vw": 7.3,
+      "font": "Archivo",
+      "weight": 400,
+      "tracking": -0.022,
+      "leading": 1.02,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.92,
+      "top": 2199,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Most of my work starts from curiosity: understanding a thing deeply enough to rebuild it in a simpler, more usable form.",
+      "words": 21,
+      "chars": 120,
+      "lines": 5,
+      "size": 22,
+      "vw": 5.6,
+      "font": "Archivo",
+      "weight": 400,
+      "tracking": -0.012,
+      "leading": 1.28,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.92,
+      "top": 2467,
+      "tag": "p",
+      "kind": "statement"
+     },
+     {
+      "text": "Four instruments",
+      "words": 2,
+      "chars": 16,
+      "lines": 1,
+      "size": 28.6,
+      "vw": 7.3,
+      "font": "Archivo",
+      "weight": 400,
+      "tracking": -0.022,
+      "leading": 1.02,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.92,
+      "top": 3023,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Wildfire Prediction System",
+      "words": 3,
+      "chars": 26,
+      "lines": 2,
+      "size": 22,
+      "vw": 5.6,
+      "font": "Archivo",
+      "weight": 400,
+      "tracking": -0.018,
+      "leading": 1.12,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.52,
+      "top": 3101,
+      "tag": "h3",
+      "kind": "heading"
+     },
+     {
+      "text": "Lutof",
+      "words": 1,
+      "chars": 5,
+      "lines": 1,
+      "size": 22,
+      "vw": 5.6,
+      "font": "Archivo",
+      "weight": 400,
+      "tracking": -0.018,
+      "leading": 1.12,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.52,
+      "top": 4124,
+      "tag": "h3",
+      "kind": "heading"
+     },
+     {
+      "text": "PPG Vision",
+      "words": 2,
+      "chars": 10,
+      "lines": 1,
+      "size": 22,
+      "vw": 5.6,
+      "font": "Archivo",
+      "weight": 400,
+      "tracking": -0.018,
+      "leading": 1.12,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.52,
+      "top": 5095,
+      "tag": "h3",
+      "kind": "heading"
+     },
+     {
+      "text": "lkwano",
+      "words": 1,
+      "chars": 6,
+      "lines": 1,
+      "size": 22,
+      "vw": 5.6,
+      "font": "Archivo",
+      "weight": 400,
+      "tracking": -0.018,
+      "leading": 1.12,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.52,
+      "top": 5875,
+      "tag": "h3",
+      "kind": "heading"
+     },
+     {
+      "text": "Grade it yourself",
+      "words": 3,
+      "chars": 17,
+      "lines": 2,
+      "size": 22,
+      "vw": 5.6,
+      "font": "Archivo",
+      "weight": 400,
+      "tracking": -0.025,
+      "leading": 1.04,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.22,
+      "top": 6792,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Toolkit",
+      "words": 1,
+      "chars": 7,
+      "lines": 1,
+      "size": 28,
+      "vw": 7.2,
+      "font": "Archivo",
+      "weight": 400,
+      "tracking": -0.02,
+      "leading": 1.05,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.92,
+      "top": 7785,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Since 2022",
+      "words": 2,
+      "chars": 10,
+      "lines": 1,
+      "size": 28,
+      "vw": 7.2,
+      "font": "Archivo",
+      "weight": 400,
+      "tracking": -0.02,
+      "leading": 1.05,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.92,
+      "top": 8873,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Contact",
+      "words": 1,
+      "chars": 7,
+      "lines": 1,
+      "size": 28,
+      "vw": 7.2,
+      "font": "Archivo",
+      "weight": 400,
+      "tracking": -0.02,
+      "leading": 1.05,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.92,
+      "top": 9824,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Tell me what you want to measure, read or ship.",
+      "words": 10,
+      "chars": 47,
+      "lines": 3,
+      "size": 22,
+      "vw": 5.6,
+      "font": "Archivo",
+      "weight": 400,
+      "tracking": -0.012,
+      "leading": 1.28,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.52,
+      "top": 9869,
+      "tag": "p",
+      "kind": "statement"
+     },
+     {
+      "text": "Copyleft 2026. Built with ihsan. No rights reserved, sharing is caring.",
+      "words": 11,
+      "chars": 71,
+      "lines": 3,
+      "size": 24,
+      "vw": 6.2,
+      "font": "Archivo",
+      "weight": 400,
+      "tracking": -0.015,
+      "leading": 1.2,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.83,
+      "top": 11238,
+      "tag": "p",
+      "kind": "statement"
+     },
+     {
+      "text": "01:25",
+      "words": 1,
+      "chars": 5,
+      "lines": 1,
+      "size": 32,
+      "vw": 8.2,
+      "font": "Archivo",
+      "weight": 400,
+      "tracking": -0.02,
+      "leading": 1,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.83,
+      "top": 11659,
+      "tag": "p",
+      "kind": "statement"
+     },
+     {
+      "text": "Let's build it",
+      "words": 3,
+      "chars": 14,
+      "lines": 1,
+      "size": 28,
+      "vw": 7.2,
+      "font": "Archivo",
+      "weight": 400,
+      "tracking": -0.02,
+      "leading": 1.1,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.92,
+      "top": 12021,
+      "tag": "a",
+      "kind": "heading"
+     }
+    ],
+    "headingSummary": {
+     "count": 17,
+     "maxLines": 8,
+     "over2Lines": 0,
+     "statements": 5,
+     "centered": 0,
+     "medianWords": 3,
+     "mixedFontHeadings": 0
+    },
+    "type": {
+     "families": [
+      {
+       "family": "Archivo",
+       "share": 1,
+       "mono": false
+      }
+     ],
+     "familyCount": 1,
+     "sizes": [
+      13,
+      17,
+      20,
+      22,
+      24,
+      28,
+      29,
+      32,
+      48
+     ],
+     "sizeCount": 9,
+     "notLoaded": [],
+     "body": {
+      "font": "Archivo",
+      "size": 17,
+      "leading": 1.55,
+      "weight": 400,
+      "tracking": 0,
+      "contrast": 6.4
+     },
+     "measureChars": 42,
+     "max": {
+      "size": 48,
+      "vw": 12.3,
+      "font": "Archivo",
+      "text": "Mohamad Ali"
+     },
+     "monoShare": 0,
+     "monoProseShare": 0,
+     "monoFamilies": [],
+     "monoSamples": [],
+     "microLabels": 0,
+     "microLabelShare": 0,
+     "microSamples": [],
+     "upperShare": 0.02,
+     "centerShare": 0,
+     "smallText": 0
+    },
+    "eyebrows": [],
+    "numbered": [],
+    "color": {
+     "bodyBg": "#100f0d",
+     "bodyBgHsl": {
+      "h": 40,
+      "s": 0.1,
+      "l": 0.06
+     },
+     "dark": true,
+     "sectionBgs": [],
+     "textColors": [
+      {
+       "color": "#9b948a",
+       "share": 0.63
+      },
+      {
+       "color": "#e7e5e0",
+       "share": 0.36
+      },
+      {
+       "color": "#0b100e",
+       "share": 0.01
+      }
+     ],
+     "button": {
+      "bg": "#5cb69b",
+      "hsl": {
+       "h": 162,
+       "s": 0.38,
+       "l": 0.54
+      },
+      "fg": "#0b100e"
+     },
+     "lowContrast": []
+    },
+    "buttons": {
+     "count": 2,
+     "inHero": 1,
+     "radius": 0,
+     "height": 82,
+     "withShadow": 0,
+     "withGradient": 0,
+     "mono": 0,
+     "upper": 0,
+     "heroLabels": [
+      "See the work"
+     ]
+    },
+    "surfaces": {
+     "shadowStatic": 0,
+     "shadowOverlay": 0,
+     "shadowSamples": [],
+     "gradients": 0,
+     "scrims": 0,
+     "gradientSamples": [],
+     "gradientText": 0,
+     "hairlines": 0,
+     "hairlineSamples": [],
+     "outlinedBoxes": 0,
+     "dashed": 0,
+     "blurred": 0,
+     "roundedBoxes": 0,
+     "boxRadius": 0,
+     "squareMedia": 10,
+     "roundedMedia": 0,
+     "mediaRadius": 0,
+     "textShadow": 0,
+     "cardRows": []
+    },
+    "heroMedia": [],
+    "nav": {
+     "links": 1,
+     "fixed": false,
+     "height": 72,
+     "floatingPill": false,
+     "blur": false
+    },
+    "fontsLoaded": [
+     "archivo"
+    ]
+   },
+   "layout": {
+    "viewport": {
+     "w": 390,
+     "h": 844
+    },
+    "pageH": 13152,
+    "margins": {
+     "left": 16,
+     "right": 16
+    },
+    "sections": [
+     {
+      "sel": "div.grid12.band",
+      "tag": "div",
+      "top": 160,
+      "height": 749,
+      "words": 64,
+      "media": 0,
+      "middle": 0,
+      "heading": null,
+      "left": 16,
+      "right": 16,
+      "textLeft": 16,
+      "textRight": 16,
+      "fullBleed": false,
+      "footer": false,
+      "hero": true,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "div.grid12.sheetrow",
+      "tag": "div",
+      "top": 909,
+      "height": 1129,
+      "words": 7,
+      "media": 4,
+      "middle": 0,
+      "heading": null,
+      "left": 16,
+      "right": 16,
+      "textLeft": 16,
+      "textRight": 176,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section#about.sheet.about",
+      "tag": "section",
+      "top": 2119,
+      "height": 825,
+      "words": 98,
+      "media": 0,
+      "middle": 0,
+      "heading": {
+       "text": "How I work",
+       "size": 29,
+       "tag": "h2"
+      },
+      "left": 16,
+      "right": 22,
+      "textLeft": 16,
+      "textRight": 22,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "article.run.s-7RZiCLn7jtOZ",
+      "tag": "article",
+      "top": 3101,
+      "height": 959,
+      "words": 53,
+      "media": 5,
+      "middle": 0,
+      "heading": {
+       "text": "Wildfire Prediction System",
+       "size": 22,
+       "tag": "h3"
+      },
+      "left": 16,
+      "right": 16,
+      "textLeft": 16,
+      "textRight": 16,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "article.run.s-7RZiCLn7jtOZ",
+      "tag": "article",
+      "top": 4124,
+      "height": 907,
+      "words": 45,
+      "media": 6,
+      "middle": 0,
+      "heading": {
+       "text": "Lutof",
+       "size": 22,
+       "tag": "h3"
+      },
+      "left": 16,
+      "right": 16,
+      "textLeft": 16,
+      "textRight": 16,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "article.run.s-7RZiCLn7jtOZ",
+      "tag": "article",
+      "top": 5095,
+      "height": 717,
+      "words": 36,
+      "media": 4,
+      "middle": 0,
+      "heading": {
+       "text": "PPG Vision",
+       "size": 22,
+       "tag": "h3"
+      },
+      "left": 16,
+      "right": 16,
+      "textLeft": 16,
+      "textRight": 16,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "article.run.s-7RZiCLn7jtOZ",
+      "tag": "article",
+      "top": 5875,
+      "height": 743,
+      "words": 39,
+      "media": 3,
+      "middle": 0,
+      "heading": {
+       "text": "lkwano",
+       "size": 22,
+       "tag": "h3"
+      },
+      "left": 16,
+      "right": 16,
+      "textLeft": 16,
+      "textRight": 16,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section#grade.sheet.grade",
+      "tag": "section",
+      "top": 6698,
+      "height": 1007,
+      "words": 94,
+      "media": 1,
+      "middle": 0,
+      "heading": {
+       "text": "Grade it yourself",
+       "size": 22,
+       "tag": "h2"
+      },
+      "left": 16,
+      "right": 10,
+      "textLeft": 16,
+      "textRight": 10,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section#toolkit.sheet.toolkit",
+      "tag": "section",
+      "top": 7705,
+      "height": 1088,
+      "words": 43,
+      "media": 0,
+      "middle": 0,
+      "heading": {
+       "text": "Toolkit",
+       "size": 28,
+       "tag": "h2"
+      },
+      "left": 16,
+      "right": 148,
+      "textLeft": 16,
+      "textRight": 148,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section#experience.sheet.timeline",
+      "tag": "section",
+      "top": 8793,
+      "height": 951,
+      "words": 102,
+      "media": 0,
+      "middle": 0,
+      "heading": {
+       "text": "Since 2022",
+       "size": 28,
+       "tag": "h2"
+      },
+      "left": 16,
+      "right": 16,
+      "textLeft": 16,
+      "textRight": 16,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section#contact.sheet.contact",
+      "tag": "section",
+      "top": 9744,
+      "height": 1429,
+      "words": 51,
+      "media": 1,
+      "middle": 0,
+      "heading": {
+       "text": "Contact",
+       "size": 28,
+       "tag": "h2"
+      },
+      "left": 16,
+      "right": 16,
+      "textLeft": 16,
+      "textRight": 51,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "div.grid12.footer__tiles",
+      "tag": "div",
+      "top": 11220,
+      "height": 1001,
+      "words": 47,
+      "media": 0,
+      "middle": 0,
+      "heading": {
+       "text": "01:25",
+       "size": 32,
+       "tag": "p"
+      },
+      "left": 34,
+      "right": 41,
+      "textLeft": 34,
+      "textRight": 41,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": false,
+      "pinned": false
+     },
+     {
+      "sel": "p.credits.s-1erdp_PvG-Jl",
+      "tag": "p",
+      "top": 12253,
+      "height": 867,
+      "words": 224,
+      "media": 0,
+      "middle": 0,
+      "heading": null,
+      "left": 16,
+      "right": 17,
+      "textLeft": 16,
+      "textRight": 17,
+      "fullBleed": false,
+      "footer": true,
+      "hero": false,
+      "continues": false,
+      "pinned": false
+     }
+    ],
+    "gaps": [],
+    "h1s": [
+     {
+      "text": "Mohamad Ali",
+      "size": 48,
+      "top": 96,
+      "firstScreen": true
+     }
+    ],
+    "edgeText": [
+     {
+      "text": "The frame is Safranbolu, photographed from the rid",
+      "side": "right",
+      "px": 10
+     }
+    ],
+    "edges": [
+     {
+      "x": 15,
+      "n": 20
+     },
+     {
+      "x": 30,
+      "n": 2
+     },
+     {
+      "x": 274,
+      "n": 1
+     }
+    ],
+    "leftBlocks": 23,
+    "bodySize": 17,
+    "stage": false,
+    "explains": true,
+    "slivers": [],
+    "voidShare": 0,
+    "voidBox": null
+   },
+   "app": null,
+   "consoleErrors": [
+    "Uncaught TurnstileError: [Cloudflare Turnstile] Error: 110200.",
+    "Uncaught TurnstileError: [Cloudflare Turnstile] Error: 110200."
+   ]
+  }
+ ],
+ "findings": [
+  {
+   "level": "WARN",
+   "id": "grey-body",
+   "width": 1440,
+   "message": "The running text is a soft grey on its ground (6.4:1).",
+   "fix": "Set body copy in the full ink (7:1 or more). Keep the muted ink for secondary notes; pages read thin and unfinished when everything is grey.",
+   "alsoAt": [
+    768,
+    390
+   ]
+  },
+  {
+   "level": "WARN",
+   "id": "side-scroll",
+   "width": 1440,
+   "message": "3 row(s) scroll sideways with content past their edge.",
+   "fix": "Jurors and most visitors read a row cut at the edge as clipped, not as scrollable. Wrap it onto more lines, or end it inside the grid.",
+   "alsoAt": [
+    768
+   ]
+  },
+  {
+   "level": "FAIL",
+   "id": "empty-screens",
+   "width": 1440,
+   "message": "3 of 12 desktop screens are almost empty ground (under 20% of the screen holds text, a picture or a colour field): screens 2, 9, 10.",
+   "fix": "An empty screen is a rest only once per page. Elsewhere it means the section is underbuilt: set its content larger, give it the full information, put it on a colour field, or cut it."
+  },
+  {
+   "level": "WARN",
+   "id": "statement-length",
+   "width": 390,
+   "message": "2 large-set statement(s) run past 4 lines at 390px: \"Computer engineer and independent builde…\" → 8 lines at 22px; \"Most of my work starts from curiosity: u…\" → 5 lines at 22px",
+   "fix": "A statement set large is about 30 words. Cut it, or set the rest as ordinary body text."
+  },
+  {
+   "level": "FAIL",
+   "id": "edge-text",
+   "width": 390,
+   "message": "1 text block(s) sit within 12px of the screen edge: \"The frame is Safranbolu, photo\" (10px from the right)",
+   "fix": "Keep text inside the page margin (16–20px). Only display type deliberately bled past the edge may touch it."
+  }
+ ],
+ "images": [
+  {
+   "viewport": "desktop",
+   "width": 1440,
+   "fold": "C:\\Users\\alimo\\Desktop\\mohamada-li\\.taste-skill\\after\\desktop-fold.jpg",
+   "pages": [
+    "C:\\Users\\alimo\\Desktop\\mohamada-li\\.taste-skill\\after\\desktop-page-01.jpg",
+    "C:\\Users\\alimo\\Desktop\\mohamada-li\\.taste-skill\\after\\desktop-page-02.jpg",
+    "C:\\Users\\alimo\\Desktop\\mohamada-li\\.taste-skill\\after\\desktop-page-03.jpg"
+   ],
+   "film": []
+  },
+  {
+   "viewport": "tablet",
+   "width": 768,
+   "fold": "C:\\Users\\alimo\\Desktop\\mohamada-li\\.taste-skill\\after\\tablet-fold.jpg",
+   "pages": [
+    "C:\\Users\\alimo\\Desktop\\mohamada-li\\.taste-skill\\after\\tablet-page-01.jpg",
+    "C:\\Users\\alimo\\Desktop\\mohamada-li\\.taste-skill\\after\\tablet-page-02.jpg"
+   ],
+   "film": []
+  },
+  {
+   "viewport": "mobile",
+   "width": 390,
+   "fold": "C:\\Users\\alimo\\Desktop\\mohamada-li\\.taste-skill\\after\\mobile-fold.jpg",
+   "pages": [
+    "C:\\Users\\alimo\\Desktop\\mohamada-li\\.taste-skill\\after\\mobile-page-01.jpg",
+    "C:\\Users\\alimo\\Desktop\\mohamada-li\\.taste-skill\\after\\mobile-page-02.jpg"
+   ],
+   "film": []
+  }
+ ]
+}

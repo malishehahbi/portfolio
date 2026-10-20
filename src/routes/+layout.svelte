@@ -1,6 +1,5 @@
 <script lang="ts">
 	import favicon from '$lib/assets/favicon.svg';
-	import LanguageToggle from '$lib/LanguageToggle.svelte';
 	import '../app.css';
 
 	let { children, data } = $props();
@@ -19,9 +18,5 @@
 	{/each}
 	<link rel="alternate" hreflang="x-default" href="/ar" />
 </svelte:head>
-
-<div class="fixed bottom-4 right-4 z-[60] md:bottom-6 md:right-6">
-	<LanguageToggle locale={data.locale} />
-</div>
 
 {@render children()}

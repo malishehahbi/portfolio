@@ -1,0 +1,2757 @@
+{
+ "url": "http://127.0.0.1:5173/en/",
+ "at": "2026-10-20T21:21:25.648Z",
+ "allow": [],
+ "viewports": [
+  {
+   "width": 1440,
+   "height": 900,
+   "load": "load",
+   "screens": 6,
+   "filled": [
+    0.84,
+    0.84,
+    0.23,
+    0.75,
+    0.77,
+    0.81
+   ],
+   "motion": {
+    "elements": 3,
+    "css": 0,
+    "transitions": 3,
+    "scripted": 0,
+    "videos": 0,
+    "playingVideos": 0
+   },
+   "metrics": {
+    "viewport": {
+     "w": 1440,
+     "h": 900
+    },
+    "page": {
+     "height": 4853,
+     "screens": 5.4,
+     "words": 403,
+     "img": 1,
+     "video": 0,
+     "canvas": 0,
+     "svg": 1,
+     "sections": 7,
+     "horizontalOverflow": 0,
+     "overflowCulprits": [],
+     "uiFragments": 0,
+     "uiAbuse": false,
+     "realPictures": 1,
+     "videoCount": 0,
+     "uiPictures": 0,
+     "pictureSamples": [
+      "personal.png"
+     ],
+     "blendText": 0,
+     "sideScrollers": 0,
+     "brokenImages": [],
+     "emoji": [],
+     "videosNoPoster": 0
+    },
+    "hero": {
+     "text": "MOHAMAD ALI",
+     "words": 2,
+     "chars": 11,
+     "lines": 1,
+     "size": 80,
+     "vw": 5.6,
+     "font": "Space Grotesk",
+     "weight": 700,
+     "tracking": -0.05,
+     "leading": 0.85,
+     "upper": true,
+     "italic": false,
+     "mono": false,
+     "align": "left",
+     "position": "center",
+     "widthRatio": 0.64,
+     "top": 538,
+     "tag": "h1",
+     "kind": "heading"
+    },
+    "h1": {
+     "text": "MOHAMAD ALI",
+     "words": 2,
+     "lines": 1,
+     "size": 80,
+     "font": "Space Grotesk"
+    },
+    "headings": [
+     {
+      "text": "MOHAMAD ALI",
+      "words": 2,
+      "chars": 11,
+      "lines": 1,
+      "size": 80,
+      "vw": 5.6,
+      "font": "Space Grotesk",
+      "weight": 700,
+      "tracking": -0.05,
+      "leading": 0.85,
+      "upper": true,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.64,
+      "top": 538,
+      "tag": "h1",
+      "kind": "heading"
+     },
+     {
+      "text": "4th Year Computer engineering student, independent builder, and web developer based in Türkiye.",
+      "words": 13,
+      "chars": 95,
+      "lines": 2,
+      "size": 30,
+      "vw": 2.1,
+      "font": "Inter",
+      "weight": 300,
+      "tracking": 0,
+      "leading": 1.25,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.53,
+      "top": 654,
+      "tag": "p",
+      "kind": "statement"
+     },
+     {
+      "text": "SOFTWARE THAT FEELS CLEAR",
+      "words": 4,
+      "chars": 25,
+      "lines": 1,
+      "size": 36,
+      "vw": 2.5,
+      "font": "Space Grotesk",
+      "weight": 700,
+      "tracking": -0.05,
+      "leading": 1.11,
+      "upper": true,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "right",
+      "widthRatio": 0.5,
+      "top": 1018,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "WILDFIRE PREDICTION SYSTEM",
+      "words": 3,
+      "chars": 26,
+      "lines": 1,
+      "size": 30,
+      "vw": 2.1,
+      "font": "Space Grotesk",
+      "weight": 700,
+      "tracking": -0.05,
+      "leading": 1.2,
+      "upper": true,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.37,
+      "top": 2173,
+      "tag": "h4",
+      "kind": "heading"
+     },
+     {
+      "text": "LUTOF",
+      "words": 1,
+      "chars": 5,
+      "lines": 1,
+      "size": 30,
+      "vw": 2.1,
+      "font": "Space Grotesk",
+      "weight": 700,
+      "tracking": -0.05,
+      "leading": 1.2,
+      "upper": true,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "right",
+      "widthRatio": 0.37,
+      "top": 2173,
+      "tag": "h4",
+      "kind": "heading"
+     },
+     {
+      "text": "PPG VISION",
+      "words": 2,
+      "chars": 10,
+      "lines": 1,
+      "size": 30,
+      "vw": 2.1,
+      "font": "Space Grotesk",
+      "weight": 700,
+      "tracking": -0.05,
+      "leading": 1.2,
+      "upper": true,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.37,
+      "top": 2541,
+      "tag": "h4",
+      "kind": "heading"
+     },
+     {
+      "text": "LKWANO",
+      "words": 1,
+      "chars": 6,
+      "lines": 1,
+      "size": 30,
+      "vw": 2.1,
+      "font": "Space Grotesk",
+      "weight": 700,
+      "tracking": -0.05,
+      "leading": 1.2,
+      "upper": true,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "right",
+      "widthRatio": 0.37,
+      "top": 2541,
+      "tag": "h4",
+      "kind": "heading"
+     },
+     {
+      "text": "\"I ENJOY BUILDING THINGS THAT SIT BETWEEN ENGINEERING AND DESIGN: TOOLS THAT ARE TECHNICALLY SOLID BUT STILL FEEL CLEAN, FAST, AND HUMAN TO USE.\"",
+      "words": 24,
+      "chars": 145,
+      "lines": 4,
+      "size": 36,
+      "vw": 2.5,
+      "font": "Space Grotesk",
+      "weight": 700,
+      "tracking": -0.05,
+      "leading": 1.11,
+      "upper": true,
+      "italic": false,
+      "mono": false,
+      "align": "center",
+      "position": "center",
+      "widthRatio": 0.57,
+      "top": 3743,
+      "tag": "blockquote",
+      "kind": "statement"
+     },
+     {
+      "text": "CONTACT",
+      "words": 1,
+      "chars": 7,
+      "lines": 1,
+      "size": 36,
+      "vw": 2.5,
+      "font": "Space Grotesk",
+      "weight": 700,
+      "tracking": -0.05,
+      "leading": 1.11,
+      "upper": true,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.24,
+      "top": 4136,
+      "tag": "h2",
+      "kind": "heading"
+     }
+    ],
+    "headingSummary": {
+     "count": 9,
+     "maxLines": 4,
+     "over2Lines": 0,
+     "statements": 2,
+     "centered": 1,
+     "medianWords": 3,
+     "mixedFontHeadings": 0
+    },
+    "type": {
+     "families": [
+      {
+       "family": "Inter",
+       "share": 0.82,
+       "mono": false
+      },
+      {
+       "family": "Space Grotesk",
+       "share": 0.17,
+       "mono": false
+      },
+      {
+       "family": "Material Symbols Outlined",
+       "share": 0.01,
+       "mono": true
+      }
+     ],
+     "familyCount": 3,
+     "sizes": [
+      10,
+      11,
+      14,
+      16,
+      24,
+      30,
+      36,
+      80
+     ],
+     "sizeCount": 8,
+     "notLoaded": [],
+     "body": {
+      "font": "Inter",
+      "size": 14,
+      "leading": 1.43,
+      "weight": 400,
+      "tracking": 0,
+      "contrast": 7.6
+     },
+     "measureChars": 42,
+     "max": {
+      "size": 80,
+      "vw": 5.6,
+      "font": "Space Grotesk",
+      "text": "Mohamad Ali"
+     },
+     "monoShare": 0.01,
+     "monoProseShare": 0.01,
+     "monoFamilies": [
+      "Material Symbols Outlined"
+     ],
+     "monoSamples": [
+      "north_east",
+      "north_east",
+      "north_east",
+      "north_east"
+     ],
+     "microLabels": 25,
+     "microLabelShare": 0.125,
+     "microSamples": [
+      "IDENTITY / 001",
+      "SYSTEM STATE: ACTIVE",
+      "LOC: 41.213° N, 32.654° E",
+      "PHILOSOPHY",
+      "CAPABILITIES / CORE",
+      "Web Dev"
+     ],
+     "upperShare": 0.41,
+     "centerShare": 0.06,
+     "smallText": 19
+    },
+    "eyebrows": [
+     {
+      "text": "IDENTITY / 001",
+      "above": "MOHAMAD ALI",
+      "upper": true,
+      "tracked": true,
+      "mono": false,
+      "pill": false,
+      "size": 11,
+      "top": 497
+     },
+     {
+      "text": "PROJECT_01",
+      "above": "WILDFIRE PREDICTION SYSTEM",
+      "upper": true,
+      "tracked": true,
+      "mono": false,
+      "pill": false,
+      "size": 11,
+      "top": 2133
+     },
+     {
+      "text": "PROJECT_02",
+      "above": "LUTOF",
+      "upper": true,
+      "tracked": true,
+      "mono": false,
+      "pill": false,
+      "size": 11,
+      "top": 2133
+     },
+     {
+      "text": "PROJECT_03",
+      "above": "PPG VISION",
+      "upper": true,
+      "tracked": true,
+      "mono": false,
+      "pill": false,
+      "size": 11,
+      "top": 2501
+     },
+     {
+      "text": "PROJECT_04",
+      "above": "LKWANO",
+      "upper": true,
+      "tracked": true,
+      "mono": false,
+      "pill": false,
+      "size": 11,
+      "top": 2501
+     },
+     {
+      "text": "THE VISION",
+      "above": "\"I ENJOY BUILDING THINGS THAT SIT BETWEE",
+      "upper": true,
+      "tracked": true,
+      "mono": false,
+      "pill": false,
+      "size": 11,
+      "top": 3678
+     },
+     {
+      "text": "TRANSMISSION",
+      "above": "CONTACT",
+      "upper": true,
+      "tracked": true,
+      "mono": false,
+      "pill": false,
+      "size": 11,
+      "top": 4103
+     }
+    ],
+    "numbered": [],
+    "color": {
+     "bodyBg": "#191a1a",
+     "bodyBgHsl": {
+      "h": 180,
+      "s": 0.02,
+      "l": 0.1
+     },
+     "dark": true,
+     "sectionBgs": [
+      {
+       "color": "#0e0e0e",
+       "top": 0,
+       "hsl": {
+        "h": 0,
+        "s": 0,
+        "l": 0.05
+       }
+      },
+      {
+       "color": "#131313",
+       "top": 922,
+       "hsl": {
+        "h": 0,
+        "s": 0,
+        "l": 0.07
+       }
+      },
+      {
+       "color": "#191a1a",
+       "top": 1920,
+       "hsl": {
+        "h": 180,
+        "s": 0.02,
+        "l": 0.1
+       }
+      },
+      {
+       "color": "#252626",
+       "top": 4000,
+       "hsl": {
+        "h": 180,
+        "s": 0.01,
+        "l": 0.15
+       }
+      }
+     ],
+     "textColors": [
+      {
+       "color": "#acabaa",
+       "share": 0.74
+      },
+      {
+       "color": "#e7e5e4",
+       "share": 0.19
+      },
+      {
+       "color": "#c5c7c8",
+       "share": 0.05
+      },
+      {
+       "color": "#484848",
+       "share": 0.01
+      },
+      {
+       "color": "#3e4142",
+       "share": 0.01
+      }
+     ],
+     "button": {
+      "bg": "#1f2020",
+      "hsl": {
+       "h": 180,
+       "s": 0.02,
+       "l": 0.12
+      },
+      "fg": "#c5c7c8"
+     },
+     "lowContrast": [
+      {
+       "text": "north_east",
+       "ratio": 1.9,
+       "need": 3,
+       "size": 24,
+       "fg": "#484848",
+       "bg": "#191a1a"
+      },
+      {
+       "text": "north_east",
+       "ratio": 1.9,
+       "need": 3,
+       "size": 24,
+       "fg": "#484848",
+       "bg": "#191a1a"
+      },
+      {
+       "text": "north_east",
+       "ratio": 1.9,
+       "need": 3,
+       "size": 24,
+       "fg": "#484848",
+       "bg": "#191a1a"
+      },
+      {
+       "text": "north_east",
+       "ratio": 1.9,
+       "need": 3,
+       "size": 24,
+       "fg": "#484848",
+       "bg": "#191a1a"
+      }
+     ]
+    },
+    "buttons": {
+     "count": 2,
+     "inHero": 1,
+     "radius": 0,
+     "height": 44,
+     "withShadow": 0,
+     "withGradient": 0,
+     "mono": 0,
+     "upper": 2,
+     "heroLabels": [
+      "CONTACT"
+     ]
+    },
+    "surfaces": {
+     "shadowStatic": 0,
+     "shadowOverlay": 0,
+     "shadowSamples": [],
+     "gradients": 0,
+     "scrims": 0,
+     "gradientSamples": [],
+     "gradientText": 0,
+     "hairlines": 15,
+     "hairlineSamples": [
+      "nav.sticky.top-0 1200px",
+      "section.px-4.md:px-12 1200px",
+      "section.px-4.md:px-12 1200px",
+      "section#skills.px-4.md:px-12 1200px",
+      "section#projects.px-4.md:px-12 1200px"
+     ],
+     "outlinedBoxes": 2,
+     "dashed": 0,
+     "blurred": 1,
+     "roundedBoxes": 0,
+     "boxRadius": 0,
+     "squareMedia": 0,
+     "roundedMedia": 0,
+     "mediaRadius": 0,
+     "textShadow": 0,
+     "cardRows": [
+      {
+       "count": 4,
+       "iconTopped": false,
+       "rounded": false,
+       "top": 922
+      },
+      {
+       "count": 4,
+       "iconTopped": false,
+       "rounded": false,
+       "top": 1554
+      },
+      {
+       "count": 4,
+       "iconTopped": false,
+       "rounded": false,
+       "top": 2100
+      }
+     ]
+    },
+    "heroMedia": [],
+    "nav": {
+     "links": 5,
+     "fixed": true,
+     "height": 97,
+     "floatingPill": false,
+     "blur": true
+    },
+    "fontsLoaded": [
+     "material symbols outlined",
+     "space grotesk",
+     "inter"
+    ]
+   },
+   "layout": {
+    "viewport": {
+     "w": 1440,
+     "h": 900
+    },
+    "pageH": 4853,
+    "margins": {
+     "left": 168,
+     "right": 168
+    },
+    "sections": [
+     {
+      "sel": "section.px-4.md:px-12",
+      "tag": "section",
+      "top": 97,
+      "height": 825,
+      "words": 27,
+      "media": 1,
+      "middle": 293,
+      "heading": {
+       "text": "Mohamad Ali",
+       "size": 80,
+       "tag": "h1"
+      },
+      "left": 168,
+      "right": 168,
+      "textLeft": 168,
+      "textRight": 168,
+      "fullBleed": false,
+      "footer": false,
+      "hero": true,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section.px-4.md:px-12",
+      "tag": "section",
+      "top": 922,
+      "height": 447,
+      "words": 88,
+      "media": 0,
+      "middle": 286,
+      "heading": {
+       "text": "Software that feels clear",
+       "size": 36,
+       "tag": "h2"
+      },
+      "left": 168,
+      "right": 170,
+      "textLeft": 168,
+      "textRight": 170,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section#skills.px-4.md:px-12",
+      "tag": "section",
+      "top": 1369,
+      "height": 552,
+      "words": 40,
+      "media": 0,
+      "middle": 191,
+      "heading": {
+       "text": "Web Dev",
+       "size": 11,
+       "tag": "h3"
+      },
+      "left": 168,
+      "right": 216,
+      "textLeft": 168,
+      "textRight": 216,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section#projects.px-4.md:px-12",
+      "tag": "section",
+      "top": 1920,
+      "height": 965,
+      "words": 136,
+      "media": 0,
+      "middle": 67,
+      "heading": {
+       "text": "Wildfire Prediction System",
+       "size": 30,
+       "tag": "h4"
+      },
+      "left": 168,
+      "right": 168,
+      "textLeft": 168,
+      "textRight": 168,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section#experience.px-4.md:px-12",
+      "tag": "section",
+      "top": 2885,
+      "height": 697,
+      "words": 99,
+      "media": 0,
+      "middle": 278,
+      "heading": {
+       "text": "Computer Engineering",
+       "size": 24,
+       "tag": "h3"
+      },
+      "left": 168,
+      "right": 168,
+      "textLeft": 168,
+      "textRight": 168,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section#vision.px-4.md:px-12",
+      "tag": "section",
+      "top": 3582,
+      "height": 418,
+      "words": 26,
+      "media": 0,
+      "middle": 0,
+      "heading": {
+       "text": "\"I enjoy building things that sit between engineer",
+       "size": 36,
+       "tag": "blockquote"
+      },
+      "left": 314,
+      "right": 314,
+      "textLeft": 314,
+      "textRight": 314,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section#contact.px-4.md:px-12",
+      "tag": "section",
+      "top": 4000,
+      "height": 680,
+      "words": 6,
+      "media": 0,
+      "middle": 234,
+      "heading": {
+       "text": "Contact",
+       "size": 36,
+       "tag": "h2"
+      },
+      "left": 168,
+      "right": 168,
+      "textLeft": 168,
+      "textRight": 405,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "footer.flex.flex-col",
+      "tag": "footer",
+      "top": 4680,
+      "height": 173,
+      "words": 15,
+      "media": 0,
+      "middle": 304,
+      "heading": null,
+      "left": 168,
+      "right": 176,
+      "textLeft": 168,
+      "textRight": 176,
+      "fullBleed": false,
+      "footer": true,
+      "hero": false,
+      "continues": false,
+      "pinned": false
+     }
+    ],
+    "gaps": [],
+    "h1s": [
+     {
+      "text": "MOHAMAD ALI",
+      "size": 80,
+      "top": 538,
+      "firstScreen": true
+     }
+    ],
+    "edgeText": [],
+    "edges": [
+     {
+      "x": 547,
+      "n": 8
+     },
+     {
+      "x": 168,
+      "n": 5
+     },
+     {
+      "x": 744,
+      "n": 2
+     },
+     {
+      "x": 933,
+      "n": 1
+     }
+    ],
+    "leftBlocks": 16,
+    "bodySize": 14,
+    "stage": false,
+    "explains": true,
+    "slivers": [],
+    "voidShare": 0.3,
+    "voidBox": {
+     "x": 360,
+     "y": 120,
+     "w": 1080,
+     "h": 360
+    }
+   },
+   "app": null,
+   "consoleErrors": [
+    "Uncaught TurnstileError: [Cloudflare Turnstile] Error: 110200."
+   ]
+  },
+  {
+   "width": 768,
+   "height": 1024,
+   "load": "load",
+   "screens": 6,
+   "filled": [
+    1,
+    1,
+    0.41,
+    0.92,
+    0.96,
+    0.96
+   ],
+   "motion": {
+    "elements": 3,
+    "css": 0,
+    "transitions": 3,
+    "scripted": 0,
+    "videos": 0,
+    "playingVideos": 0
+   },
+   "metrics": {
+    "viewport": {
+     "w": 768,
+     "h": 1024
+    },
+    "page": {
+     "height": 5263,
+     "screens": 5.1,
+     "words": 403,
+     "img": 1,
+     "video": 0,
+     "canvas": 0,
+     "svg": 1,
+     "sections": 7,
+     "horizontalOverflow": 0,
+     "overflowCulprits": [],
+     "uiFragments": 0,
+     "uiAbuse": false,
+     "realPictures": 0,
+     "videoCount": 0,
+     "uiPictures": 0,
+     "pictureSamples": [],
+     "blendText": 0,
+     "sideScrollers": 0,
+     "brokenImages": [],
+     "emoji": [],
+     "videosNoPoster": 0
+    },
+    "hero": {
+     "text": "MOHAMAD ALI",
+     "words": 2,
+     "chars": 11,
+     "lines": 1,
+     "size": 72,
+     "vw": 9.4,
+     "font": "Space Grotesk",
+     "weight": 700,
+     "tracking": -0.05,
+     "leading": 0.85,
+     "upper": true,
+     "italic": false,
+     "mono": false,
+     "align": "left",
+     "position": "center",
+     "widthRatio": 0.72,
+     "top": 506,
+     "tag": "h1",
+     "kind": "heading"
+    },
+    "h1": {
+     "text": "MOHAMAD ALI",
+     "words": 2,
+     "lines": 1,
+     "size": 72,
+     "font": "Space Grotesk"
+    },
+    "headings": [
+     {
+      "text": "MOHAMAD ALI",
+      "words": 2,
+      "chars": 11,
+      "lines": 1,
+      "size": 72,
+      "vw": 9.4,
+      "font": "Space Grotesk",
+      "weight": 700,
+      "tracking": -0.05,
+      "leading": 0.85,
+      "upper": true,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.72,
+      "top": 506,
+      "tag": "h1",
+      "kind": "heading"
+     },
+     {
+      "text": "SOFTWARE THAT FEELS CLEAR",
+      "words": 4,
+      "chars": 25,
+      "lines": 2,
+      "size": 36,
+      "vw": 4.7,
+      "font": "Space Grotesk",
+      "weight": 700,
+      "tracking": -0.05,
+      "leading": 1.11,
+      "upper": true,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "right",
+      "widthRatio": 0.57,
+      "top": 994,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "WILDFIRE PREDICTION SYSTEM",
+      "words": 3,
+      "chars": 26,
+      "lines": 2,
+      "size": 30,
+      "vw": 3.9,
+      "font": "Space Grotesk",
+      "weight": 700,
+      "tracking": -0.05,
+      "leading": 1.2,
+      "upper": true,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.41,
+      "top": 2439,
+      "tag": "h4",
+      "kind": "heading"
+     },
+     {
+      "text": "LUTOF",
+      "words": 1,
+      "chars": 5,
+      "lines": 1,
+      "size": 30,
+      "vw": 3.9,
+      "font": "Space Grotesk",
+      "weight": 700,
+      "tracking": -0.05,
+      "leading": 1.2,
+      "upper": true,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "right",
+      "widthRatio": 0.41,
+      "top": 2439,
+      "tag": "h4",
+      "kind": "heading"
+     },
+     {
+      "text": "PPG VISION",
+      "words": 2,
+      "chars": 10,
+      "lines": 1,
+      "size": 30,
+      "vw": 3.9,
+      "font": "Space Grotesk",
+      "weight": 700,
+      "tracking": -0.05,
+      "leading": 1.2,
+      "upper": true,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.41,
+      "top": 2807,
+      "tag": "h4",
+      "kind": "heading"
+     },
+     {
+      "text": "LKWANO",
+      "words": 1,
+      "chars": 6,
+      "lines": 1,
+      "size": 30,
+      "vw": 3.9,
+      "font": "Space Grotesk",
+      "weight": 700,
+      "tracking": -0.05,
+      "leading": 1.2,
+      "upper": true,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "right",
+      "widthRatio": 0.41,
+      "top": 2807,
+      "tag": "h4",
+      "kind": "heading"
+     },
+     {
+      "text": "\"I ENJOY BUILDING THINGS THAT SIT BETWEEN ENGINEERING AND DESIGN: TOOLS THAT ARE TECHNICALLY SOLID BUT STILL FEEL CLEAN, FAST, AND HUMAN TO USE.\"",
+      "words": 24,
+      "chars": 145,
+      "lines": 4,
+      "size": 36,
+      "vw": 4.7,
+      "font": "Space Grotesk",
+      "weight": 700,
+      "tracking": -0.05,
+      "leading": 1.11,
+      "upper": true,
+      "italic": false,
+      "mono": false,
+      "align": "center",
+      "position": "center",
+      "widthRatio": 0.88,
+      "top": 4153,
+      "tag": "blockquote",
+      "kind": "statement"
+     },
+     {
+      "text": "CONTACT",
+      "words": 1,
+      "chars": 7,
+      "lines": 1,
+      "size": 36,
+      "vw": 4.7,
+      "font": "Space Grotesk",
+      "weight": 700,
+      "tracking": -0.05,
+      "leading": 1.11,
+      "upper": true,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.26,
+      "top": 4546,
+      "tag": "h2",
+      "kind": "heading"
+     }
+    ],
+    "headingSummary": {
+     "count": 8,
+     "maxLines": 4,
+     "over2Lines": 0,
+     "statements": 1,
+     "centered": 1,
+     "medianWords": 2,
+     "mixedFontHeadings": 0
+    },
+    "type": {
+     "families": [
+      {
+       "family": "Inter",
+       "share": 0.82,
+       "mono": false
+      },
+      {
+       "family": "Space Grotesk",
+       "share": 0.17,
+       "mono": false
+      },
+      {
+       "family": "Material Symbols Outlined",
+       "share": 0.01,
+       "mono": true
+      }
+     ],
+     "familyCount": 3,
+     "sizes": [
+      10,
+      11,
+      14,
+      16,
+      24,
+      30,
+      36,
+      72
+     ],
+     "sizeCount": 8,
+     "notLoaded": [],
+     "body": {
+      "font": "Inter",
+      "size": 14,
+      "leading": 1.43,
+      "weight": 400,
+      "tracking": 0,
+      "contrast": 7.6
+     },
+     "measureChars": 24,
+     "max": {
+      "size": 72,
+      "vw": 9.4,
+      "font": "Space Grotesk",
+      "text": "Mohamad Ali"
+     },
+     "monoShare": 0.01,
+     "monoProseShare": 0.01,
+     "monoFamilies": [
+      "Material Symbols Outlined"
+     ],
+     "monoSamples": [
+      "north_east",
+      "north_east",
+      "north_east",
+      "north_east"
+     ],
+     "microLabels": 25,
+     "microLabelShare": 0.125,
+     "microSamples": [
+      "IDENTITY / 001",
+      "SYSTEM STATE: ACTIVE",
+      "LOC: 41.213° N, 32.654° E",
+      "PHILOSOPHY",
+      "CAPABILITIES / CORE",
+      "Web Dev"
+     ],
+     "upperShare": 0.41,
+     "centerShare": 0.06,
+     "smallText": 19
+    },
+    "eyebrows": [
+     {
+      "text": "IDENTITY / 001",
+      "above": "MOHAMAD ALI",
+      "upper": true,
+      "tracked": true,
+      "mono": false,
+      "pill": false,
+      "size": 11,
+      "top": 465
+     },
+     {
+      "text": "PROJECT_01",
+      "above": "WILDFIRE PREDICTION SYSTEM",
+      "upper": true,
+      "tracked": true,
+      "mono": false,
+      "pill": false,
+      "size": 11,
+      "top": 2399
+     },
+     {
+      "text": "PROJECT_02",
+      "above": "LUTOF",
+      "upper": true,
+      "tracked": true,
+      "mono": false,
+      "pill": false,
+      "size": 11,
+      "top": 2399
+     },
+     {
+      "text": "PROJECT_03",
+      "above": "PPG VISION",
+      "upper": true,
+      "tracked": true,
+      "mono": false,
+      "pill": false,
+      "size": 11,
+      "top": 2767
+     },
+     {
+      "text": "PROJECT_04",
+      "above": "LKWANO",
+      "upper": true,
+      "tracked": true,
+      "mono": false,
+      "pill": false,
+      "size": 11,
+      "top": 2767
+     },
+     {
+      "text": "THE VISION",
+      "above": "\"I ENJOY BUILDING THINGS THAT SIT BETWEE",
+      "upper": true,
+      "tracked": true,
+      "mono": false,
+      "pill": false,
+      "size": 11,
+      "top": 4088
+     },
+     {
+      "text": "TRANSMISSION",
+      "above": "CONTACT",
+      "upper": true,
+      "tracked": true,
+      "mono": false,
+      "pill": false,
+      "size": 11,
+      "top": 4513
+     }
+    ],
+    "numbered": [],
+    "color": {
+     "bodyBg": "#191a1a",
+     "bodyBgHsl": {
+      "h": 180,
+      "s": 0.02,
+      "l": 0.1
+     },
+     "dark": true,
+     "sectionBgs": [
+      {
+       "color": "#0e0e0e",
+       "top": 0,
+       "hsl": {
+        "h": 0,
+        "s": 0,
+        "l": 0.05
+       }
+      },
+      {
+       "color": "#131313",
+       "top": 898,
+       "hsl": {
+        "h": 0,
+        "s": 0,
+        "l": 0.07
+       }
+      },
+      {
+       "color": "#191a1a",
+       "top": 2186,
+       "hsl": {
+        "h": 180,
+        "s": 0.02,
+        "l": 0.1
+       }
+      },
+      {
+       "color": "#252626",
+       "top": 4410,
+       "hsl": {
+        "h": 180,
+        "s": 0.01,
+        "l": 0.15
+       }
+      }
+     ],
+     "textColors": [
+      {
+       "color": "#acabaa",
+       "share": 0.74
+      },
+      {
+       "color": "#e7e5e4",
+       "share": 0.19
+      },
+      {
+       "color": "#c5c7c8",
+       "share": 0.05
+      },
+      {
+       "color": "#484848",
+       "share": 0.01
+      },
+      {
+       "color": "#3e4142",
+       "share": 0.01
+      }
+     ],
+     "button": {
+      "bg": "#1f2020",
+      "hsl": {
+       "h": 180,
+       "s": 0.02,
+       "l": 0.12
+      },
+      "fg": "#c5c7c8"
+     },
+     "lowContrast": [
+      {
+       "text": "north_east",
+       "ratio": 1.9,
+       "need": 3,
+       "size": 24,
+       "fg": "#484848",
+       "bg": "#191a1a"
+      },
+      {
+       "text": "north_east",
+       "ratio": 1.9,
+       "need": 3,
+       "size": 24,
+       "fg": "#484848",
+       "bg": "#191a1a"
+      },
+      {
+       "text": "north_east",
+       "ratio": 1.9,
+       "need": 3,
+       "size": 24,
+       "fg": "#484848",
+       "bg": "#191a1a"
+      },
+      {
+       "text": "north_east",
+       "ratio": 1.9,
+       "need": 3,
+       "size": 24,
+       "fg": "#484848",
+       "bg": "#191a1a"
+      }
+     ]
+    },
+    "buttons": {
+     "count": 2,
+     "inHero": 1,
+     "radius": 0,
+     "height": 44,
+     "withShadow": 0,
+     "withGradient": 0,
+     "mono": 0,
+     "upper": 2,
+     "heroLabels": [
+      "CONTACT"
+     ]
+    },
+    "surfaces": {
+     "shadowStatic": 0,
+     "shadowOverlay": 0,
+     "shadowSamples": [],
+     "gradients": 0,
+     "scrims": 0,
+     "gradientSamples": [],
+     "gradientText": 0,
+     "hairlines": 13,
+     "hairlineSamples": [
+      "nav.sticky.top-0 768px",
+      "section.px-4.md:px-12 768px",
+      "section.px-4.md:px-12 768px",
+      "section#skills.px-4.md:px-12 768px",
+      "section#projects.px-4.md:px-12 768px"
+     ],
+     "outlinedBoxes": 1,
+     "dashed": 0,
+     "blurred": 1,
+     "roundedBoxes": 0,
+     "boxRadius": 0,
+     "squareMedia": 0,
+     "roundedMedia": 0,
+     "mediaRadius": 0,
+     "textShadow": 0,
+     "cardRows": [
+      {
+       "count": 4,
+       "iconTopped": false,
+       "rounded": false,
+       "top": 1700
+      },
+      {
+       "count": 4,
+       "iconTopped": false,
+       "rounded": false,
+       "top": 2366
+      }
+     ]
+    },
+    "heroMedia": [],
+    "nav": {
+     "links": 5,
+     "fixed": true,
+     "height": 97,
+     "floatingPill": false,
+     "blur": true
+    },
+    "fontsLoaded": [
+     "material symbols outlined",
+     "space grotesk",
+     "inter"
+    ]
+   },
+   "layout": {
+    "viewport": {
+     "w": 768,
+     "h": 1024
+    },
+    "pageH": 5263,
+    "margins": {
+     "left": 48,
+     "right": 48
+    },
+    "sections": [
+     {
+      "sel": "section.px-4.md:px-12",
+      "tag": "section",
+      "top": 97,
+      "height": 801,
+      "words": 27,
+      "media": 0,
+      "middle": 75,
+      "heading": {
+       "text": "Mohamad Ali",
+       "size": 72,
+       "tag": "h1"
+      },
+      "left": 48,
+      "right": 48,
+      "textLeft": 48,
+      "textRight": 48,
+      "fullBleed": false,
+      "footer": false,
+      "hero": true,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section.px-4.md:px-12",
+      "tag": "section",
+      "top": 898,
+      "height": 617,
+      "words": 88,
+      "media": 0,
+      "middle": 142,
+      "heading": {
+       "text": "Software that feels clear",
+       "size": 36,
+       "tag": "h2"
+      },
+      "left": 48,
+      "right": 56,
+      "textLeft": 48,
+      "textRight": 56,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section#skills.px-4.md:px-12",
+      "tag": "section",
+      "top": 1515,
+      "height": 672,
+      "words": 40,
+      "media": 0,
+      "middle": 83,
+      "heading": {
+       "text": "Web Dev",
+       "size": 11,
+       "tag": "h3"
+      },
+      "left": 48,
+      "right": 62,
+      "textLeft": 48,
+      "textRight": 62,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section#projects.px-4.md:px-12",
+      "tag": "section",
+      "top": 2186,
+      "height": 965,
+      "words": 136,
+      "media": 0,
+      "middle": 48,
+      "heading": {
+       "text": "Wildfire Prediction System",
+       "size": 30,
+       "tag": "h4"
+      },
+      "left": 48,
+      "right": 48,
+      "textLeft": 48,
+      "textRight": 48,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section#experience.px-4.md:px-12",
+      "tag": "section",
+      "top": 3151,
+      "height": 841,
+      "words": 99,
+      "media": 0,
+      "middle": 134,
+      "heading": {
+       "text": "Computer Engineering",
+       "size": 24,
+       "tag": "h3"
+      },
+      "left": 48,
+      "right": 48,
+      "textLeft": 48,
+      "textRight": 48,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section#vision.px-4.md:px-12",
+      "tag": "section",
+      "top": 3992,
+      "height": 418,
+      "words": 26,
+      "media": 0,
+      "middle": 0,
+      "heading": {
+       "text": "\"I enjoy building things that sit between engineer",
+       "size": 36,
+       "tag": "blockquote"
+      },
+      "left": 51,
+      "right": 51,
+      "textLeft": 51,
+      "textRight": 51,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section#contact.px-4.md:px-12",
+      "tag": "section",
+      "top": 4410,
+      "height": 680,
+      "words": 6,
+      "media": 0,
+      "middle": 90,
+      "heading": {
+       "text": "Contact",
+       "size": 36,
+       "tag": "h2"
+      },
+      "left": 48,
+      "right": 48,
+      "textLeft": 48,
+      "textRight": 141,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "footer.flex.flex-col",
+      "tag": "footer",
+      "top": 5090,
+      "height": 173,
+      "words": 15,
+      "media": 0,
+      "middle": 77,
+      "heading": null,
+      "left": 48,
+      "right": 56,
+      "textLeft": 48,
+      "textRight": 56,
+      "fullBleed": false,
+      "footer": true,
+      "hero": false,
+      "continues": false,
+      "pinned": false
+     }
+    ],
+    "gaps": [],
+    "h1s": [
+     {
+      "text": "MOHAMAD ALI",
+      "size": 72,
+      "top": 506,
+      "firstScreen": true
+     }
+    ],
+    "edgeText": [],
+    "edges": [
+     {
+      "x": 283,
+      "n": 8
+     },
+     {
+      "x": 48,
+      "n": 5
+     },
+     {
+      "x": 408,
+      "n": 2
+     },
+     {
+      "x": 525,
+      "n": 1
+     }
+    ],
+    "leftBlocks": 16,
+    "bodySize": 14,
+    "stage": false,
+    "explains": true,
+    "slivers": [],
+    "voidShare": 0,
+    "voidBox": null
+   },
+   "app": null,
+   "consoleErrors": [
+    "Uncaught TurnstileError: [Cloudflare Turnstile] Error: 110200."
+   ]
+  },
+  {
+   "width": 390,
+   "height": 844,
+   "load": "load",
+   "screens": 7,
+   "filled": [
+    1,
+    1,
+    0.68,
+    0.41,
+    0.77,
+    1,
+    0.94
+   ],
+   "motion": {
+    "elements": 0,
+    "css": 0,
+    "transitions": 0,
+    "scripted": 0,
+    "videos": 0,
+    "playingVideos": 0
+   },
+   "metrics": {
+    "viewport": {
+     "w": 390,
+     "h": 844
+    },
+    "page": {
+     "height": 5557,
+     "screens": 6.6,
+     "words": 391,
+     "img": 1,
+     "video": 0,
+     "canvas": 0,
+     "svg": 1,
+     "sections": 7,
+     "horizontalOverflow": 0,
+     "overflowCulprits": [],
+     "uiFragments": 0,
+     "uiAbuse": false,
+     "realPictures": 0,
+     "videoCount": 0,
+     "uiPictures": 0,
+     "pictureSamples": [],
+     "blendText": 0,
+     "sideScrollers": 0,
+     "brokenImages": [],
+     "emoji": [],
+     "videosNoPoster": 0
+    },
+    "hero": {
+     "text": "MOHAMAD ALI",
+     "words": 2,
+     "chars": 11,
+     "lines": 1,
+     "size": 48,
+     "vw": 12.3,
+     "font": "Space Grotesk",
+     "weight": 700,
+     "tracking": -0.05,
+     "leading": 0.85,
+     "upper": true,
+     "italic": false,
+     "mono": false,
+     "align": "left",
+     "position": "center",
+     "widthRatio": 0.92,
+     "top": 306,
+     "tag": "h1",
+     "kind": "heading"
+    },
+    "h1": {
+     "text": "MOHAMAD ALI",
+     "words": 2,
+     "lines": 1,
+     "size": 48,
+     "font": "Space Grotesk"
+    },
+    "headings": [
+     {
+      "text": "menu",
+      "words": 1,
+      "chars": 4,
+      "lines": 1,
+      "size": 24,
+      "vw": 6.2,
+      "font": "Material Symbols Outlined",
+      "weight": 400,
+      "tracking": 0,
+      "leading": 1,
+      "upper": false,
+      "italic": false,
+      "mono": true,
+      "align": "center",
+      "position": "right",
+      "widthRatio": 0.11,
+      "top": 18,
+      "tag": "button",
+      "kind": "heading"
+     },
+     {
+      "text": "MOHAMAD ALI",
+      "words": 2,
+      "chars": 11,
+      "lines": 1,
+      "size": 48,
+      "vw": 12.3,
+      "font": "Space Grotesk",
+      "weight": 700,
+      "tracking": -0.05,
+      "leading": 0.85,
+      "upper": true,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.92,
+      "top": 306,
+      "tag": "h1",
+      "kind": "heading"
+     },
+     {
+      "text": "SOFTWARE THAT FEELS CLEAR",
+      "words": 4,
+      "chars": 25,
+      "lines": 1,
+      "size": 24,
+      "vw": 6.2,
+      "font": "Space Grotesk",
+      "weight": 700,
+      "tracking": -0.05,
+      "leading": 1.33,
+      "upper": true,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.92,
+      "top": 615,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "north_east",
+      "words": 1,
+      "chars": 10,
+      "lines": 1,
+      "size": 24,
+      "vw": 6.2,
+      "font": "Material Symbols Outlined",
+      "weight": 400,
+      "tracking": 0,
+      "leading": 1,
+      "upper": false,
+      "italic": false,
+      "mono": true,
+      "align": "left",
+      "position": "right",
+      "widthRatio": 0.06,
+      "top": 2263,
+      "tag": "span",
+      "kind": "heading"
+     },
+     {
+      "text": "WILDFIRE PREDICTION SYSTEM",
+      "words": 3,
+      "chars": 26,
+      "lines": 1,
+      "size": 24,
+      "vw": 6.2,
+      "font": "Space Grotesk",
+      "weight": 700,
+      "tracking": -0.05,
+      "leading": 1.33,
+      "upper": true,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.92,
+      "top": 2299,
+      "tag": "h4",
+      "kind": "heading"
+     },
+     {
+      "text": "north_east",
+      "words": 1,
+      "chars": 10,
+      "lines": 1,
+      "size": 24,
+      "vw": 6.2,
+      "font": "Material Symbols Outlined",
+      "weight": 400,
+      "tracking": 0,
+      "leading": 1,
+      "upper": false,
+      "italic": false,
+      "mono": true,
+      "align": "left",
+      "position": "right",
+      "widthRatio": 0.06,
+      "top": 2586,
+      "tag": "span",
+      "kind": "heading"
+     },
+     {
+      "text": "LUTOF",
+      "words": 1,
+      "chars": 5,
+      "lines": 1,
+      "size": 24,
+      "vw": 6.2,
+      "font": "Space Grotesk",
+      "weight": 700,
+      "tracking": -0.05,
+      "leading": 1.33,
+      "upper": true,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.92,
+      "top": 2622,
+      "tag": "h4",
+      "kind": "heading"
+     },
+     {
+      "text": "north_east",
+      "words": 1,
+      "chars": 10,
+      "lines": 1,
+      "size": 24,
+      "vw": 6.2,
+      "font": "Material Symbols Outlined",
+      "weight": 400,
+      "tracking": 0,
+      "leading": 1,
+      "upper": false,
+      "italic": false,
+      "mono": true,
+      "align": "left",
+      "position": "right",
+      "widthRatio": 0.06,
+      "top": 2898,
+      "tag": "span",
+      "kind": "heading"
+     },
+     {
+      "text": "PPG VISION",
+      "words": 2,
+      "chars": 10,
+      "lines": 1,
+      "size": 24,
+      "vw": 6.2,
+      "font": "Space Grotesk",
+      "weight": 700,
+      "tracking": -0.05,
+      "leading": 1.33,
+      "upper": true,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.92,
+      "top": 2934,
+      "tag": "h4",
+      "kind": "heading"
+     },
+     {
+      "text": "north_east",
+      "words": 1,
+      "chars": 10,
+      "lines": 1,
+      "size": 24,
+      "vw": 6.2,
+      "font": "Material Symbols Outlined",
+      "weight": 400,
+      "tracking": 0,
+      "leading": 1,
+      "upper": false,
+      "italic": false,
+      "mono": true,
+      "align": "left",
+      "position": "right",
+      "widthRatio": 0.06,
+      "top": 3210,
+      "tag": "span",
+      "kind": "heading"
+     },
+     {
+      "text": "LKWANO",
+      "words": 1,
+      "chars": 6,
+      "lines": 1,
+      "size": 24,
+      "vw": 6.2,
+      "font": "Space Grotesk",
+      "weight": 700,
+      "tracking": -0.05,
+      "leading": 1.33,
+      "upper": true,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.92,
+      "top": 3246,
+      "tag": "h4",
+      "kind": "heading"
+     },
+     {
+      "text": "\"I ENJOY BUILDING THINGS THAT SIT BETWEEN ENGINEERING AND DESIGN: TOOLS THAT ARE TECHNICALLY SOLID BUT STILL FEEL CLEAN, FAST, AND HUMAN TO USE.\"",
+      "words": 24,
+      "chars": 145,
+      "lines": 6,
+      "size": 24,
+      "vw": 6.2,
+      "font": "Space Grotesk",
+      "weight": 700,
+      "tracking": -0.05,
+      "leading": 1.33,
+      "upper": true,
+      "italic": false,
+      "mono": false,
+      "align": "center",
+      "position": "center",
+      "widthRatio": 0.92,
+      "top": 4409,
+      "tag": "blockquote",
+      "kind": "statement"
+     },
+     {
+      "text": "CONTACT",
+      "words": 1,
+      "chars": 7,
+      "lines": 1,
+      "size": 24,
+      "vw": 6.2,
+      "font": "Space Grotesk",
+      "weight": 700,
+      "tracking": -0.05,
+      "leading": 1.33,
+      "upper": true,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.92,
+      "top": 4802,
+      "tag": "h2",
+      "kind": "heading"
+     }
+    ],
+    "headingSummary": {
+     "count": 13,
+     "maxLines": 6,
+     "over2Lines": 0,
+     "statements": 1,
+     "centered": 2,
+     "medianWords": 1,
+     "mixedFontHeadings": 0
+    },
+    "type": {
+     "families": [
+      {
+       "family": "Inter",
+       "share": 0.83,
+       "mono": false
+      },
+      {
+       "family": "Space Grotesk",
+       "share": 0.16,
+       "mono": false
+      },
+      {
+       "family": "Material Symbols Outlined",
+       "share": 0.02,
+       "mono": true
+      }
+     ],
+     "familyCount": 3,
+     "sizes": [
+      10,
+      11,
+      12,
+      14,
+      16,
+      18,
+      20,
+      24,
+      48
+     ],
+     "sizeCount": 9,
+     "notLoaded": [],
+     "body": {
+      "font": "Inter",
+      "size": 14,
+      "leading": 1.43,
+      "weight": 400,
+      "tracking": 0,
+      "contrast": 7.6
+     },
+     "measureChars": 45,
+     "max": {
+      "size": 48,
+      "vw": 12.3,
+      "font": "Space Grotesk",
+      "text": "Mohamad Ali"
+     },
+     "monoShare": 0.02,
+     "monoProseShare": 0.02,
+     "monoFamilies": [
+      "Material Symbols Outlined"
+     ],
+     "monoSamples": [
+      "menu",
+      "north_east",
+      "north_east",
+      "north_east",
+      "north_east"
+     ],
+     "microLabels": 23,
+     "microLabelShare": 0.113,
+     "microSamples": [
+      "IDENTITY / 001",
+      "PHILOSOPHY",
+      "CAPABILITIES / CORE",
+      "Web Dev",
+      "Backend",
+      "Tools"
+     ],
+     "upperShare": 0.39,
+     "centerShare": 0.09,
+     "smallText": 20
+    },
+    "eyebrows": [
+     {
+      "text": "IDENTITY / 001",
+      "above": "MOHAMAD ALI",
+      "upper": true,
+      "tracked": true,
+      "mono": false,
+      "pill": false,
+      "size": 11,
+      "top": 273
+     },
+     {
+      "text": "PHILOSOPHY",
+      "above": "SOFTWARE THAT FEELS CLEAR",
+      "upper": true,
+      "tracked": true,
+      "mono": false,
+      "pill": false,
+      "size": 11,
+      "top": 574
+     },
+     {
+      "text": "PROJECT_01",
+      "above": "WILDFIRE PREDICTION SYSTEM",
+      "upper": true,
+      "tracked": true,
+      "mono": false,
+      "pill": false,
+      "size": 11,
+      "top": 2263
+     },
+     {
+      "text": "PROJECT_02",
+      "above": "LUTOF",
+      "upper": true,
+      "tracked": true,
+      "mono": false,
+      "pill": false,
+      "size": 11,
+      "top": 2586
+     },
+     {
+      "text": "PROJECT_03",
+      "above": "PPG VISION",
+      "upper": true,
+      "tracked": true,
+      "mono": false,
+      "pill": false,
+      "size": 11,
+      "top": 2898
+     },
+     {
+      "text": "PROJECT_04",
+      "above": "LKWANO",
+      "upper": true,
+      "tracked": true,
+      "mono": false,
+      "pill": false,
+      "size": 11,
+      "top": 3210
+     },
+     {
+      "text": "THE VISION",
+      "above": "\"I ENJOY BUILDING THINGS THAT SIT BETWEE",
+      "upper": true,
+      "tracked": true,
+      "mono": false,
+      "pill": false,
+      "size": 11,
+      "top": 4360
+     },
+     {
+      "text": "TRANSMISSION",
+      "above": "CONTACT",
+      "upper": true,
+      "tracked": true,
+      "mono": false,
+      "pill": false,
+      "size": 11,
+      "top": 4769
+     }
+    ],
+    "numbered": [],
+    "color": {
+     "bodyBg": "#191a1a",
+     "bodyBgHsl": {
+      "h": 180,
+      "s": 0.02,
+      "l": 0.1
+     },
+     "dark": true,
+     "sectionBgs": [
+      {
+       "color": "#0e0e0e",
+       "top": 0,
+       "hsl": {
+        "h": 0,
+        "s": 0,
+        "l": 0.05
+       }
+      },
+      {
+       "color": "#131313",
+       "top": 503,
+       "hsl": {
+        "h": 0,
+        "s": 0,
+        "l": 0.07
+       }
+      },
+      {
+       "color": "#191a1a",
+       "top": 2114,
+       "hsl": {
+        "h": 180,
+        "s": 0.02,
+        "l": 0.1
+       }
+      },
+      {
+       "color": "#252626",
+       "top": 4698,
+       "hsl": {
+        "h": 180,
+        "s": 0.01,
+        "l": 0.15
+       }
+      }
+     ],
+     "textColors": [
+      {
+       "color": "#acabaa",
+       "share": 0.74
+      },
+      {
+       "color": "#e7e5e4",
+       "share": 0.2
+      },
+      {
+       "color": "#c5c7c8",
+       "share": 0.05
+      },
+      {
+       "color": "#484848",
+       "share": 0.01
+      },
+      {
+       "color": "#3e4142",
+       "share": 0.01
+      }
+     ],
+     "button": {
+      "bg": "#c5c7c8",
+      "hsl": {
+       "h": 200,
+       "s": 0.03,
+       "l": 0.78
+      },
+      "fg": "#3e4142"
+     },
+     "lowContrast": [
+      {
+       "text": "north_east",
+       "ratio": 1.9,
+       "need": 3,
+       "size": 24,
+       "fg": "#484848",
+       "bg": "#191a1a"
+      },
+      {
+       "text": "north_east",
+       "ratio": 1.9,
+       "need": 3,
+       "size": 24,
+       "fg": "#484848",
+       "bg": "#191a1a"
+      },
+      {
+       "text": "north_east",
+       "ratio": 1.9,
+       "need": 3,
+       "size": 24,
+       "fg": "#484848",
+       "bg": "#191a1a"
+      },
+      {
+       "text": "north_east",
+       "ratio": 1.9,
+       "need": 3,
+       "size": 24,
+       "fg": "#484848",
+       "bg": "#191a1a"
+      }
+     ]
+    },
+    "buttons": {
+     "count": 1,
+     "inHero": 0,
+     "radius": 0,
+     "height": 56,
+     "withShadow": 0,
+     "withGradient": 0,
+     "mono": 0,
+     "upper": 1,
+     "heroLabels": []
+    },
+    "surfaces": {
+     "shadowStatic": 0,
+     "shadowOverlay": 0,
+     "shadowSamples": [],
+     "gradients": 0,
+     "scrims": 0,
+     "gradientSamples": [],
+     "gradientText": 0,
+     "hairlines": 13,
+     "hairlineSamples": [
+      "nav.sticky.top-0 390px",
+      "section.px-4.md:px-12 390px",
+      "section.px-4.md:px-12 390px",
+      "section#skills.px-4.md:px-12 390px",
+      "section#projects.px-4.md:px-12 390px"
+     ],
+     "outlinedBoxes": 1,
+     "dashed": 0,
+     "blurred": 1,
+     "roundedBoxes": 0,
+     "boxRadius": 0,
+     "squareMedia": 0,
+     "roundedMedia": 0,
+     "mediaRadius": 0,
+     "textShadow": 0,
+     "cardRows": []
+    },
+    "heroMedia": [],
+    "nav": {
+     "links": 1,
+     "fixed": true,
+     "height": 81,
+     "floatingPill": false,
+     "blur": true
+    },
+    "fontsLoaded": [
+     "material symbols outlined",
+     "space grotesk",
+     "inter"
+    ]
+   },
+   "layout": {
+    "viewport": {
+     "w": 390,
+     "h": 844
+    },
+    "pageH": 5557,
+    "margins": {
+     "left": 16,
+     "right": 16
+    },
+    "sections": [
+     {
+      "sel": "section.px-4.md:px-12",
+      "tag": "section",
+      "top": 81,
+      "height": 422,
+      "words": 19,
+      "media": 0,
+      "middle": 0,
+      "heading": {
+       "text": "Mohamad Ali",
+       "size": 48,
+       "tag": "h1"
+      },
+      "left": 16,
+      "right": 40,
+      "textLeft": 16,
+      "textRight": 40,
+      "fullBleed": false,
+      "footer": false,
+      "hero": true,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section.px-4.md:px-12",
+      "tag": "section",
+      "top": 503,
+      "height": 595,
+      "words": 88,
+      "media": 0,
+      "middle": 0,
+      "heading": {
+       "text": "Software that feels clear",
+       "size": 24,
+       "tag": "h2"
+      },
+      "left": 16,
+      "right": 27,
+      "textLeft": 16,
+      "textRight": 27,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section#skills.px-4.md:px-12",
+      "tag": "section",
+      "top": 1098,
+      "height": 1016,
+      "words": 40,
+      "media": 0,
+      "middle": 0,
+      "heading": {
+       "text": "Web Dev",
+       "size": 11,
+       "tag": "h3"
+      },
+      "left": 16,
+      "right": 153,
+      "textLeft": 16,
+      "textRight": 153,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section#projects.px-4.md:px-12",
+      "tag": "section",
+      "top": 2114,
+      "height": 1416,
+      "words": 136,
+      "media": 0,
+      "middle": 0,
+      "heading": {
+       "text": "north_east",
+       "size": 24,
+       "tag": "span"
+      },
+      "left": 16,
+      "right": 16,
+      "textLeft": 16,
+      "textRight": 16,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section#experience.px-4.md:px-12",
+      "tag": "section",
+      "top": 3530,
+      "height": 735,
+      "words": 99,
+      "media": 0,
+      "middle": 0,
+      "heading": {
+       "text": "Computer Engineering",
+       "size": 20,
+       "tag": "h3"
+      },
+      "left": 16,
+      "right": 18,
+      "textLeft": 16,
+      "textRight": 18,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section#vision.px-4.md:px-12",
+      "tag": "section",
+      "top": 4264,
+      "height": 434,
+      "words": 26,
+      "media": 0,
+      "middle": 0,
+      "heading": {
+       "text": "\"I enjoy building things that sit between engineer",
+       "size": 24,
+       "tag": "blockquote"
+      },
+      "left": 23,
+      "right": 23,
+      "textLeft": 23,
+      "textRight": 23,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section#contact.px-4.md:px-12",
+      "tag": "section",
+      "top": 4698,
+      "height": 680,
+      "words": 6,
+      "media": 0,
+      "middle": 0,
+      "heading": {
+       "text": "Contact",
+       "size": 24,
+       "tag": "h2"
+      },
+      "left": 16,
+      "right": 16,
+      "textLeft": 16,
+      "textRight": 78,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "footer.flex.flex-col",
+      "tag": "footer",
+      "top": 5378,
+      "height": 179,
+      "words": 15,
+      "media": 0,
+      "middle": 0,
+      "heading": null,
+      "left": 43,
+      "right": 43,
+      "textLeft": 43,
+      "textRight": 43,
+      "fullBleed": false,
+      "footer": true,
+      "hero": false,
+      "continues": false,
+      "pinned": false
+     }
+    ],
+    "gaps": [],
+    "h1s": [
+     {
+      "text": "MOHAMAD ALI",
+      "size": 48,
+      "top": 306,
+      "firstScreen": true
+     }
+    ],
+    "edgeText": [],
+    "edges": [
+     {
+      "x": 16,
+      "n": 16
+     }
+    ],
+    "leftBlocks": 16,
+    "bodySize": 14,
+    "stage": false,
+    "explains": true,
+    "slivers": [],
+    "voidShare": 0,
+    "voidBox": null
+   },
+   "app": null,
+   "consoleErrors": [
+    "Uncaught TurnstileError: [Cloudflare Turnstile] Error: 110200."
+   ]
+  }
+ ],
+ "findings": [
+  {
+   "level": "WARN",
+   "id": "statement-length",
+   "width": 1440,
+   "message": "1 large-set statement(s) run past 3 lines at 1440px: \"\"I ENJOY BUILDING THINGS THAT SIT BETWEE…\" → 4 lines at 36px",
+   "fix": "A statement set large is about 30 words. Cut it, or set the rest as ordinary body text.",
+   "alsoAt": [
+    390
+   ]
+  },
+  {
+   "level": "FAIL",
+   "id": "eyebrow",
+   "width": 1440,
+   "message": "7 eyebrow/kicker label(s) above headings: \"IDENTITY / 001\" above \"MOHAMAD ALI\"; \"PROJECT_01\" above \"WILDFIRE PREDICTION SYSTEM\"; \"PROJECT_02\" above \"LUTOF\"; \"PROJECT_03\" above \"PPG VISION\"; \"PROJECT_04\" above \"LKWANO\"",
+   "fix": "Delete them. If the label carried real information, fold it into the headline or the supporting sentence.",
+   "alsoAt": [
+    768,
+    390
+   ]
+  },
+  {
+   "level": "FAIL",
+   "id": "mono",
+   "width": 1440,
+   "message": "Monospace type outside code: Material Symbols Outlined — e.g. \"north_east\", \"north_east\", \"north_east\", \"north_east\"",
+   "fix": "Set it in the text face. Monospace is for literal code inside <pre>/<code> only.",
+   "alsoAt": [
+    768,
+    390
+   ]
+  },
+  {
+   "level": "FAIL",
+   "id": "micro-label",
+   "width": 1440,
+   "message": "25 tiny uppercase letter-spaced labels (e.g. \"IDENTITY / 001\", \"SYSTEM STATE: ACTIVE\", \"LOC: 41.213° N, 32.654° E\", \"PHILOSOPHY\").",
+   "fix": "Use sentence-case text at a readable size, or delete the label.",
+   "alsoAt": [
+    768,
+    390
+   ]
+  },
+  {
+   "level": "FAIL",
+   "id": "hairline",
+   "width": 1440,
+   "message": "15 thin rule(s)/divider line(s): nav.sticky.top-0 1200px | section.px-4.md:px-12 1200px | section.px-4.md:px-12 1200px | section#skills.px-4.md:px-12 1200px",
+   "fix": "Delete. Separate with space, a tone change, or scale. Lines are only for real tables and form fields.",
+   "alsoAt": [
+    768,
+    390
+   ]
+  },
+  {
+   "level": "WARN",
+   "id": "outlined-box",
+   "width": 1440,
+   "message": "2 box(es) drawn with a 1px outline.",
+   "fix": "Prefer a filled surface or no box.",
+   "alsoAt": [
+    768,
+    390
+   ]
+  },
+  {
+   "level": "WARN",
+   "id": "card-rows",
+   "width": 1440,
+   "message": "3 rows of identical boxed cards.",
+   "fix": "Vary the composition; not every section is a card grid.",
+   "alsoAt": [
+    768
+   ]
+  },
+  {
+   "level": "FAIL",
+   "id": "contrast",
+   "width": 1440,
+   "message": "Unreadable text: \"north_east\" 1.9:1 (#484848 on #191a1a); \"north_east\" 1.9:1 (#484848 on #191a1a); \"north_east\" 1.9:1 (#484848 on #191a1a); \"north_east\" 1.9:1 (#484848 on #191a1a)",
+   "fix": "Raise contrast to at least 4.5:1 for text, 3:1 for large display.",
+   "alsoAt": [
+    768,
+    390
+   ]
+  },
+  {
+   "level": "FAIL",
+   "id": "body-size",
+   "width": 1440,
+   "message": "Body text is 14px (the size most of the running text is set in).",
+   "fix": "Body copy 16–20px. Map small sizes from blueprints onto your body step.",
+   "alsoAt": [
+    768,
+    390
+   ]
+  },
+  {
+   "level": "FAIL",
+   "id": "few-pictures",
+   "width": 1440,
+   "message": "Only 1 picture(s) on the page (1 photographs, footage or raster images, 0 interface fragments). Drawings in SVG do not count.",
+   "fix": "Find real pictures of the subject's world with scripts/assets.mjs (photographs, archival images, maps, engravings, footage), download them to assets/ and give them room: a hero picture, one per section that has a subject, a full-width band. At least four, usually six to twelve."
+  },
+  {
+   "level": "WARN",
+   "id": "no-footage",
+   "width": 1440,
+   "message": "No video anywhere on the page.",
+   "fix": "Look for one honest clip with scripts/assets.mjs --video (the place, the material, the process) and use it as a muted loop with a poster frame. Defend its absence only if no clip fits the subject."
+  },
+  {
+   "level": "FAIL",
+   "id": "small-text",
+   "width": 1440,
+   "message": "19 text blocks under 13px.",
+   "fix": "Nothing meant to be read goes below 13px.",
+   "alsoAt": [
+    768,
+    390
+   ]
+  },
+  {
+   "level": "WARN",
+   "id": "hero-void",
+   "width": 1440,
+   "message": "30% of the first screen is one empty block (1080×360px at 360,120).",
+   "fix": "Place the void on purpose or fill it: move the picture, the film or one fact into it, grow the headline to meet it, or shrink the screen to its content. A void reads as placed only when something closes it on the far side and it is the screen's one rest."
+  },
+  {
+   "level": "FAIL",
+   "id": "still-page",
+   "width": 1440,
+   "message": "Only 3 element(s) moved while the page loaded and scrolled.",
+   "fix": "Build the motion layer (SKILL.md step 9, references/motion.md): the signature move, an entrance for the parts of every section, feedback on every control, and one moving picture. Transform and opacity only, with a reduced-motion fallback."
+  },
+  {
+   "level": "FAIL",
+   "id": "headline-lines",
+   "width": 768,
+   "message": "1 headline(s) wrap past two lines at 768px: \"\"I ENJOY BUILDING THINGS THAT SIT BETWEEN ENGINE\" → 4 lines (24 words, 36px, a paragraph set above 32px)",
+   "fix": "Cut words first (a headline is a title, not a sentence). Then give it a wider measure. Lower the size only as a last resort and never below the scale you chose. A real statement paragraph belongs in a <p> or <blockquote> at 32px or less."
+  },
+  {
+   "level": "WARN",
+   "id": "font-count",
+   "width": 390,
+   "message": "3 typefaces in use (Inter, Space Grotesk, Material Symbols Outlined).",
+   "fix": "Two at most."
+  },
+  {
+   "level": "WARN",
+   "id": "first-action",
+   "width": 390,
+   "message": "No visible button in the first phone screen.",
+   "fix": "On a phone the first screen still holds the headline, the supporting sentence and the action; move navigation into one row or a menu so it does not push them down."
+  }
+ ],
+ "images": [
+  {
+   "viewport": "desktop",
+   "width": 1440,
+   "fold": "C:\\Users\\alimo\\Desktop\\mohamada-li\\.taste-skill\\before\\desktop-fold.jpg",
+   "pages": [
+    "C:\\Users\\alimo\\Desktop\\mohamada-li\\.taste-skill\\before\\desktop-page-01.jpg",
+    "C:\\Users\\alimo\\Desktop\\mohamada-li\\.taste-skill\\before\\desktop-page-02.jpg"
+   ],
+   "film": []
+  },
+  {
+   "viewport": "tablet",
+   "width": 768,
+   "fold": "C:\\Users\\alimo\\Desktop\\mohamada-li\\.taste-skill\\before\\tablet-fold.jpg",
+   "pages": [
+    "C:\\Users\\alimo\\Desktop\\mohamada-li\\.taste-skill\\before\\tablet-page-01.jpg"
+   ],
+   "film": []
+  },
+  {
+   "viewport": "mobile",
+   "width": 390,
+   "fold": "C:\\Users\\alimo\\Desktop\\mohamada-li\\.taste-skill\\before\\mobile-fold.jpg",
+   "pages": [
+    "C:\\Users\\alimo\\Desktop\\mohamada-li\\.taste-skill\\before\\mobile-page-01.jpg"
+   ],
+   "film": []
+  }
+ ]
+}

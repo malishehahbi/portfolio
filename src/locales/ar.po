@@ -11,346 +11,818 @@ msgstr ""
 msgid "Language"
 msgstr "اللغة"
 
-#: src/routes/[locale=locale]/+page.svelte
-msgid "Web Dev"
-msgstr "تطوير الويب"
+#~ msgid "Web Dev"
+#~ msgstr "تطوير الويب"
 
-#: src/routes/[locale=locale]/+page.svelte
+#: src/lib/components/Toolkit.svelte
 msgid "React / Next.js"
 msgstr "React / Next.js"
 
-#: src/routes/[locale=locale]/+page.svelte
-#: src/routes/[locale=locale]/+page.svelte
+#: src/lib/components/Toolkit.svelte
 msgid "TypeScript"
 msgstr "TypeScript"
 
-#: src/routes/[locale=locale]/+page.svelte
-#: src/routes/[locale=locale]/+page.svelte
+#: src/lib/components/Toolkit.svelte
 msgid "SvelteKit"
 msgstr "SvelteKit"
 
-#: src/routes/[locale=locale]/+page.svelte
+#: src/lib/components/Toolkit.svelte
 msgid "WebGL / Three.js"
 msgstr "WebGL / Three.js"
 
-#: src/routes/[locale=locale]/+page.svelte
+#: src/lib/components/Toolkit.svelte
 msgid "Backend"
 msgstr "البرمجة الخلفية"
 
-#: src/routes/[locale=locale]/+page.svelte
+#: src/lib/components/Toolkit.svelte
 msgid "Node.js"
 msgstr "Node.js"
 
-#: src/routes/[locale=locale]/+page.svelte
+#: src/lib/components/Toolkit.svelte
 msgid "PostgreSQL"
 msgstr "PostgreSQL"
 
-#: src/routes/[locale=locale]/+page.svelte
+#: src/lib/components/Toolkit.svelte
 msgid "Redis"
 msgstr "Redis"
 
-#: src/routes/[locale=locale]/+page.svelte
+#: src/lib/components/Toolkit.svelte
 msgid "Python"
 msgstr "Python"
 
-#: src/routes/[locale=locale]/+page.svelte
+#: src/lib/components/Toolkit.svelte
 msgid "Tools"
 msgstr "الأدوات"
 
-#: src/routes/[locale=locale]/+page.svelte
+#: src/lib/components/Toolkit.svelte
 msgid "Docker"
 msgstr "Docker"
 
-#: src/routes/[locale=locale]/+page.svelte
+#: src/lib/components/Toolkit.svelte
 msgid "Git / CI/CD"
 msgstr "Git / CI/CD"
 
-#: src/routes/[locale=locale]/+page.svelte
+#: src/lib/components/Toolkit.svelte
 msgid "Figma Arch"
 msgstr "Figma Arch"
 
-#: src/routes/[locale=locale]/+page.svelte
+#: src/lib/components/Toolkit.svelte
 msgid "Terraform"
 msgstr "Terraform"
 
-#: src/routes/[locale=locale]/+page.svelte
+#: src/lib/components/Toolkit.svelte
 msgid "Interests"
 msgstr "الاهتمامات"
 
-#: src/routes/[locale=locale]/+page.svelte
+#: src/lib/components/Toolkit.svelte
 msgid "AI-assisted products"
 msgstr "منتجات مدعومة بالذكاء الاصطناعي"
 
-#: src/routes/[locale=locale]/+page.svelte
+#: src/lib/components/Toolkit.svelte
 msgid "Fintech & infrastructure"
 msgstr "التكنولوجيا المالية والبنية التحتية"
 
-#: src/routes/[locale=locale]/+page.svelte
+#: src/lib/components/Toolkit.svelte
 msgid "Color science & imaging"
 msgstr "علوم الألوان والتصوير"
 
-#: src/routes/[locale=locale]/+page.svelte
+#: src/lib/components/Toolkit.svelte
 msgid "SaaS systems"
 msgstr "أنظمة SaaS"
 
-#: src/routes/[locale=locale]/+page.svelte
+#: src/lib/components/Toolkit.svelte
 msgid "UX engineering"
 msgstr "هندسة تجربة المستخدم"
 
-#: src/routes/[locale=locale]/+page.svelte
+#: src/lib/components/Hero.svelte
+#: src/lib/components/Work.svelte
 msgid "Wildfire Prediction System"
 msgstr ""
 
-#: src/routes/[locale=locale]/+page.svelte
+#: src/lib/components/Work.svelte
 msgid "An AI-assisted environmental monitoring platform designed to predict wildfire risks using satellite imagery, weather patterns, and real-time sensor analysis."
 msgstr "منصة رصد بيئي مدعومة بالذكاء الاصطناعي مصممة للتنبؤ بمخاطر الحرائق باستخدام صور الأقمار الصناعية، وأنماط الطقس، وتحليل أجهزة الاستشعار في الوقت الفعلي."
 
-#: src/routes/[locale=locale]/+page.svelte
-msgid "Machine Learning"
-msgstr "تعلم الآلة"
+#~ msgid "Machine Learning"
+#~ msgstr "تعلم الآلة"
 
-#: src/routes/[locale=locale]/+page.svelte
-msgid "Remote Sensing"
-msgstr "الاستشعار عن بعد"
+#~ msgid "Remote Sensing"
+#~ msgstr "الاستشعار عن بعد"
 
-#: src/routes/[locale=locale]/+page.svelte
-msgid "Environmental AI"
-msgstr "الذكاء الاصطناعي البيئي"
+#~ msgid "Environmental AI"
+#~ msgstr "الذكاء الاصطناعي البيئي"
 
-#: src/routes/[locale=locale]/+page.svelte
-msgid "Prediction Systems"
-msgstr "أنظمة التنبؤ"
+#~ msgid "Prediction Systems"
+#~ msgstr "أنظمة التنبؤ"
 
-#: src/routes/[locale=locale]/+page.svelte
+#: src/lib/components/Hero.svelte
+#: src/lib/components/Work.svelte
 msgid "Lutof"
 msgstr "Lutof"
 
-#: src/routes/[locale=locale]/+page.svelte
+#: src/lib/components/Work.svelte
 msgid "A web-based LUT comparison and color grading toolkit focused on cinematic workflows, real-time previews, and professional color transformation pipelines."
 msgstr "مجموعة أدوات قائمة على الويب لمقارنة الـ LUT وتصحيح الألوان، تركز على سير العمل السينمائي، والمعاينة المباشرة، ومسارات تحويل الألوان الاحترافية."
 
-#: src/routes/[locale=locale]/+page.svelte
-msgid "WebGL"
-msgstr "WebGL"
+#~ msgid "WebGL"
+#~ msgstr "WebGL"
 
-#: src/routes/[locale=locale]/+page.svelte
-msgid "Color Science"
-msgstr "علوم الألوان"
+#~ msgid "Color Science"
+#~ msgstr "علوم الألوان"
 
-#: src/routes/[locale=locale]/+page.svelte
+#: src/lib/components/Hero.svelte
+#: src/lib/components/Work.svelte
 msgid "PPG Vision"
 msgstr "PPG Vision"
 
-#: src/routes/[locale=locale]/+page.svelte
+#: src/lib/components/Work.svelte
 msgid "A camera-based photoplethysmography system that analyzes subtle visual signals to generate health-related biometric insights."
 msgstr "نظام تصوير نبضي يعتمد على الكاميرا يقوم بتحليل الإشارات البصرية الدقيقة لتوليد رؤى بيومترية متعلقة بالصحة."
 
-#: src/routes/[locale=locale]/+page.svelte
-msgid "Computer Vision"
-msgstr "الرؤية الحاسوبية"
+#~ msgid "Computer Vision"
+#~ msgstr "الرؤية الحاسوبية"
 
-#: src/routes/[locale=locale]/+page.svelte
-msgid "Signal Processing"
-msgstr "معالجة الإشارات"
+#~ msgid "Signal Processing"
+#~ msgstr "معالجة الإشارات"
 
-#: src/routes/[locale=locale]/+page.svelte
+#: src/lib/components/Work.svelte
 msgid "A structured academic library system built for university students to access organized course files, PDFs, and materials through a clean web interface."
 msgstr "نظام مكتبة أكاديمية منظم تم بناؤه لطلاب الجامعات للوصول إلى ملفات المناهج المنسقة والمواد التعليمية عبر واجهة ويب بسيطة."
 
-#: src/routes/[locale=locale]/+page.svelte
-msgid "Minimalism"
-msgstr "تبسيط"
+#~ msgid "Minimalism"
+#~ msgstr "تبسيط"
 
-#: src/routes/[locale=locale]/+page.svelte
-msgid "Educational Tools"
-msgstr "أدوات تعليمية"
+#~ msgid "Educational Tools"
+#~ msgstr "أدوات تعليمية"
 
-#: src/routes/[locale=locale]/+page.svelte
-msgid "Computer Engineering"
-msgstr "هندسة الحاسوب"
+#~ msgid "Computer Engineering"
+#~ msgstr "هندسة الحاسوب"
 
-#: src/routes/[locale=locale]/+page.svelte
-msgid "Karabuk University"
-msgstr "جامعة كارابوك"
+#~ msgid "Karabuk University"
+#~ msgstr "جامعة كارابوك"
 
-#: src/routes/[locale=locale]/+page.svelte
-msgid "Currently studying computer engineering with interests in software architecture, distributed systems, and practical product engineering."
-msgstr "أدرس حالياً هندسة الحاسوب مع اهتمام بهندسة البرمجيات، الأنظمة الموزعة، وهندسة المنتجات التقنية."
+#~ msgid "Currently studying computer engineering with interests in software architecture, distributed systems, and practical product engineering."
+#~ msgstr "أدرس حالياً هندسة الحاسوب مع اهتمام بهندسة البرمجيات، الأنظمة الموزعة، وهندسة المنتجات التقنية."
 
-#: src/routes/[locale=locale]/+page.svelte
-msgid "Independent Software Engineer"
-msgstr "مهندس برمجيات مستقل"
+#~ msgid "Independent Software Engineer"
+#~ msgstr "مهندس برمجيات مستقل"
 
-#: src/routes/[locale=locale]/+page.svelte
+#: src/lib/components/Timeline.svelte
 msgid "Freelance / Remote"
 msgstr "عمل حر / عن بعد"
 
-#: src/routes/[locale=locale]/+page.svelte
-msgid "Building websites, tools, templates, and internal systems for clients and personal projects. Mostly focused on WordPress ecosystems, frontend development, and product-oriented web experiences."
-msgstr "أقوم ببناء المواقع، الأدوات، القوالب، والأنظمة الداخلية للعملاء والمشاريع الشخصية. أركز غالباً على بيئة WordPress، وتطوير الواجهات الأمامية، وتجارب الويب الموجهة نحو المنتجات."
+#~ msgid "Building websites, tools, templates, and internal systems for clients and personal projects. Mostly focused on WordPress ecosystems, frontend development, and product-oriented web experiences."
+#~ msgstr "أقوم ببناء المواقع، الأدوات، القوالب، والأنظمة الداخلية للعملاء والمشاريع الشخصية. أركز غالباً على بيئة WordPress، وتطوير الواجهات الأمامية، وتجارب الويب الموجهة نحو المنتجات."
 
-#: src/routes/[locale=locale]/+page.svelte
-msgid "Exploring AI & tech infrastructure"
-msgstr "استكشاف الذكاء الاصطناعي والبنية التحتية التقنية"
+#~ msgid "Exploring AI & tech infrastructure"
+#~ msgstr "استكشاف الذكاء الاصطناعي والبنية التحتية التقنية"
 
-#: src/routes/[locale=locale]/+page.svelte
+#: src/lib/components/Timeline.svelte
 msgid "Tech Monolith Inc."
 msgstr "مستقل"
 
-#: src/routes/[locale=locale]/+page.svelte
-msgid "Working on projects related to computer vision, environmental prediction systems, realtime rendering, and imaging workflows."
-msgstr "أعمل على مشاريع تتعلق بالرؤية الحاسوبية، أنظمة التنبؤ البيئي، الرندرة المباشرة، وسير عمل التصوير الرقمي."
+#~ msgid "Working on projects related to computer vision, environmental prediction systems, realtime rendering, and imaging workflows."
+#~ msgstr "أعمل على مشاريع تتعلق بالرؤية الحاسوبية، أنظمة التنبؤ البيئي، الرندرة المباشرة، وسير عمل التصوير الرقمي."
 
-#: src/routes/[locale=locale]/+page.svelte
-msgid "Skills"
-msgstr "المهارات"
+#~ msgid "Skills"
+#~ msgstr "المهارات"
 
-#: src/routes/[locale=locale]/+page.svelte
-msgid "Projects"
-msgstr "المشاريع"
+#~ msgid "Projects"
+#~ msgstr "المشاريع"
 
-#: src/routes/[locale=locale]/+page.svelte
-msgid "Experience"
-msgstr "الخبرة"
+#~ msgid "Experience"
+#~ msgstr "الخبرة"
 
-#: src/routes/[locale=locale]/+page.svelte
-msgid "Vision"
-msgstr "الرؤية"
+#~ msgid "Vision"
+#~ msgstr "الرؤية"
 
-#: src/routes/[locale=locale]/+page.svelte
-msgid "Toggle menu"
-msgstr "تبديل القائمة"
+#~ msgid "Toggle menu"
+#~ msgstr "تبديل القائمة"
 
-#: src/routes/[locale=locale]/+page.svelte
-#: src/routes/[locale=locale]/+page.svelte
-msgid "CONTACT"
-msgstr "تواصل"
+#~ msgid "CONTACT"
+#~ msgstr "تواصل"
 
-#: src/routes/[locale=locale]/+page.svelte
-msgid "Mohammad Ali - Computer Engineer"
-msgstr "محمد علي - مهندس الحاسوب"
+#~ msgid "Mohammad Ali - Computer Engineer"
+#~ msgstr "محمد علي - مهندس الحاسوب"
 
-#: src/routes/[locale=locale]/+page.svelte
-msgid "IDENTITY / 001"
-msgstr "الهوية / 001"
+#~ msgid "IDENTITY / 001"
+#~ msgstr "الهوية / 001"
 
+#: src/lib/components/Hero.svelte
 #: src/routes/+page.svelte
 #: src/routes/+page.svelte
-#: src/routes/[locale=locale]/+page.svelte
 msgid "Mohamad Ali"
 msgstr "محمد علي"
 
-#: src/routes/[locale=locale]/+page.svelte
-msgid "4th Year <0>Computer engineering</0> student, independent builder, and web developer based in Türkiye."
-msgstr "طالب <0>هندسة حاسوب</0> في السنة الرابعة، مطور مستقل، ومبرمج ويب مقيم في تركيا."
+#~ msgid "4th Year <0>Computer engineering</0> student, independent builder, and web developer based in Türkiye."
+#~ msgstr "طالب <0>هندسة حاسوب</0> في السنة الرابعة، مطور مستقل، ومبرمج ويب مقيم في تركيا."
 
-#: src/routes/[locale=locale]/+page.svelte
-msgid "SYSTEM STATE: ACTIVE"
-msgstr "حالة النظام: نشط"
+#~ msgid "SYSTEM STATE: ACTIVE"
+#~ msgstr "حالة النظام: نشط"
 
-#: src/routes/[locale=locale]/+page.svelte
-msgid "LOC: 41.213° N, 32.654° E"
-msgstr "41.213° شمالاً، 32.654° شرقاً"
+#~ msgid "LOC: 41.213° N, 32.654° E"
+#~ msgstr "41.213° شمالاً، 32.654° شرقاً"
 
-#: src/routes/[locale=locale]/+page.svelte
-msgid "PHILOSOPHY"
-msgstr "الفلسفة"
+#~ msgid "PHILOSOPHY"
+#~ msgstr "الفلسفة"
 
-#: src/routes/[locale=locale]/+page.svelte
-msgid "Software that feels clear"
-msgstr "برمجيات تتسم بالوضوح"
+#~ msgid "Software that feels clear"
+#~ msgstr "برمجيات تتسم بالوضوح"
 
-#: src/routes/[locale=locale]/+page.svelte
-msgid "I build modern web products, experimental tools, and systems around AI, fintech, visual workflows, and developer experience. Most of my work starts from curiosity — trying to understand how something works deeply enough to recreate it in a simpler or more usable way."
-msgstr "أقوم ببناء منتجات ويب حديثة، وأدوات تجريبية، وأنظمة تتمحور حول الذكاء الاصطناعي، التكنولوجيا المالية، وسير العمل البصري، وتجربة المطورين. معظم أعمالي تبدأ من الفضول — محاولة فهم كيفية عمل الأشياء بعمق كافٍ لإعادة بنائها بطريقة أبسط وأكثر سهولة في الاستخدام."
+#~ msgid "I build modern web products, experimental tools, and systems around AI, fintech, visual workflows, and developer experience. Most of my work starts from curiosity — trying to understand how something works deeply enough to recreate it in a simpler or more usable way."
+#~ msgstr "أقوم ببناء منتجات ويب حديثة، وأدوات تجريبية، وأنظمة تتمحور حول الذكاء الاصطناعي، التكنولوجيا المالية، وسير العمل البصري، وتجربة المطورين. معظم أعمالي تبدأ من الفضول — محاولة فهم كيفية عمل الأشياء بعمق كافٍ لإعادة بنائها بطريقة أبسط وأكثر سهولة في الاستخدام."
 
-#: src/routes/[locale=locale]/+page.svelte
-msgid "Not everything needs to become a massive framework or an overengineered system. Sometimes the best solution is the one that stays understandable six months later, performs well, and lets people focus on what they actually want to do."
-msgstr "ليس كل شيء بحاجة ليتحول إلى إطار عمل ضخم أو نظام مبالغ في هندسته. أحياناً يكون الحل الأفضل هو الحل الذي يظل مفهوماً بعد ستة أشهر، يعمل بكفاءة، ويتيح للناس التركيز على ما يريدون فعله."
+#~ msgid "Not everything needs to become a massive framework or an overengineered system. Sometimes the best solution is the one that stays understandable six months later, performs well, and lets people focus on what they actually want to do."
+#~ msgstr "ليس كل شيء بحاجة ليتحول إلى إطار عمل ضخم أو نظام مبالغ في هندسته. أحياناً يكون الحل الأفضل هو الحل الذي يظل مفهوماً بعد ستة أشهر، يعمل بكفاءة، ويتيح للناس التركيز على ما يريدون فعله."
 
-#: src/routes/[locale=locale]/+page.svelte
-msgid "CAPABILITIES / CORE"
-msgstr "القدرات / الأساسية"
+#~ msgid "CAPABILITIES / CORE"
+#~ msgstr "القدرات / الأساسية"
 
-#: src/routes/[locale=locale]/+page.svelte
-msgid "WORKS / INDEX"
-msgstr "الأعمال / الفهرس"
+#~ msgid "WORKS / INDEX"
+#~ msgstr "الأعمال / الفهرس"
 
-#: src/routes/[locale=locale]/+page.svelte
-msgid "north_east"
-msgstr ""
+#~ msgid "north_east"
+#~ msgstr ""
 
-#: src/routes/[locale=locale]/+page.svelte
-msgid "CHRONOLOGY"
-msgstr "التسلسل الزمني"
+#~ msgid "CHRONOLOGY"
+#~ msgstr "التسلسل الزمني"
 
-#: src/routes/[locale=locale]/+page.svelte
-msgid "THE VISION"
-msgstr "الرؤية"
+#~ msgid "THE VISION"
+#~ msgstr "الرؤية"
 
-#: src/routes/[locale=locale]/+page.svelte
-msgid "\"I enjoy building things that sit between engineering and design: tools that are technically solid but still feel clean, fast, and human to use.\""
-msgstr "\"أستمتع ببناء الأشياء التي تقع بين الهندسة والتصميم: أدوات متينة تقنياً ولكنها لا تزال تبدو نظيفة، سريعة، وسلسة للاستخدام البشري.\""
+#~ msgid "\"I enjoy building things that sit between engineering and design: tools that are technically solid but still feel clean, fast, and human to use.\""
+#~ msgstr "\"أستمتع ببناء الأشياء التي تقع بين الهندسة والتصميم: أدوات متينة تقنياً ولكنها لا تزال تبدو نظيفة، سريعة، وسلسة للاستخدام البشري.\""
 
-#: src/routes/[locale=locale]/+page.svelte
-msgid "TRANSMISSION"
-msgstr "أرسل رسالة"
+#~ msgid "TRANSMISSION"
+#~ msgstr "أرسل رسالة"
 
-#: src/routes/[locale=locale]/+page.svelte
+#: src/lib/components/Contact.svelte
+#: src/lib/components/Footer.svelte
 msgid "Contact"
 msgstr "تواصل معي"
 
-#: src/routes/[locale=locale]/+page.svelte
-msgid "SENDER_NAME"
-msgstr "اسم_المرسل"
+#~ msgid "SENDER_NAME"
+#~ msgstr "اسم_المرسل"
 
-#: src/routes/[locale=locale]/+page.svelte
-msgid "Enter Name"
-msgstr "أدخل الاسم"
+#~ msgid "Enter Name"
+#~ msgstr "أدخل الاسم"
 
-#: src/routes/[locale=locale]/+page.svelte
-msgid "SENDER_EMAIL"
-msgstr "بريد_المرسل"
+#~ msgid "SENDER_EMAIL"
+#~ msgstr "بريد_المرسل"
 
-#: src/routes/[locale=locale]/+page.svelte
-msgid "Enter Email"
-msgstr "أدخل البريد الإلكتروني"
+#~ msgid "Enter Email"
+#~ msgstr "أدخل البريد الإلكتروني"
 
-#: src/routes/[locale=locale]/+page.svelte
-msgid "MESSAGE_PAYLOAD"
-msgstr "محتوى_الرسالة"
+#~ msgid "MESSAGE_PAYLOAD"
+#~ msgstr "محتوى_الرسالة"
 
-#: src/routes/[locale=locale]/+page.svelte
-msgid "Describe the Mission"
-msgstr "صف المهمة"
+#~ msgid "Describe the Mission"
+#~ msgstr "صف المهمة"
 
-#: src/routes/[locale=locale]/+page.svelte
-msgid "SEND_TRANSMISSION"
-msgstr "إرسال"
+#~ msgid "SEND_TRANSMISSION"
+#~ msgstr "إرسال"
 
 #~ msgid "© 2026 ALL RIGHTS RESERVED."
 #~ msgstr "© 2026 جميع الحقوق محفوظة."
 
-#: src/routes/[locale=locale]/+page.svelte
-msgid "GITHUB"
-msgstr "GITHUB"
+#~ msgid "GITHUB"
+#~ msgstr "GITHUB"
 
-#: src/routes/[locale=locale]/+page.svelte
-msgid "LINKEDIN"
-msgstr "LINKEDIN"
+#~ msgid "LINKEDIN"
+#~ msgstr "LINKEDIN"
 
-#: src/routes/[locale=locale]/+page.svelte
-msgid "SOURCE"
-msgstr "المصدر"
+#~ msgid "SOURCE"
+#~ msgstr "المصدر"
 
-#: src/routes/[locale=locale]/+page.svelte
-msgid "Copyleft 2026 BUILt WITH \"IHSAN\" NO RIGHTS RESERVED. Sharing is caring."
-msgstr "2026 — نُفذ بـ \"إحسان\". لا قيود على الحقوق. المشاركة تعني الاهتمام."
+#~ msgid "Copyleft 2026 BUILt WITH \"IHSAN\" NO RIGHTS RESERVED. Sharing is caring."
+#~ msgstr "2026 — نُفذ بـ \"إحسان\". لا قيود على الحقوق. المشاركة تعني الاهتمام."
 
-#: src/routes/+error.svelte
-msgid "Back to home"
-msgstr ""
+#~ msgid "Back to home"
+#~ msgstr ""
 
 #: src/routes/+page.svelte
 msgid "Enter"
+msgstr ""
+
+#: src/lib/LanguageToggle.svelte
+msgid "English"
+msgstr ""
+
+#: src/lib/LanguageToggle.svelte
+msgid "العربية"
+msgstr ""
+
+#: src/routes/[locale=locale]/+page.svelte
+msgid "Mohamad Ali — computer engineer and independent builder"
+msgstr ""
+
+#: src/routes/[locale=locale]/+page.svelte
+msgid "Mohamad Ali is a computer engineering student and independent software engineer in Safranbolu, Türkiye. He builds tools that turn satellite heat, camera colour and a live pulse into something you can read."
+msgstr ""
+
+#: src/routes/+error.svelte
+msgid "Page not found"
+msgstr ""
+
+#: src/routes/+error.svelte
+msgid "This page is not on the sheet."
+msgstr ""
+
+#: src/routes/+error.svelte
+msgid "Back to the work"
+msgstr ""
+
+#: src/lib/components/Header.svelte
+msgid "Mohamad Ali, home"
+msgstr ""
+
+#: src/lib/components/Hero.svelte
+msgid "Europe seen from the International Space Station, with wide brown scars of cleared forest"
+msgstr ""
+
+#: src/lib/components/Hero.svelte
+#: src/lib/components/Work.svelte
+msgid "Safranbolu seen from the hillside: white plaster houses under red tile roofs"
+msgstr ""
+
+#: src/lib/components/Hero.svelte
+#: src/lib/components/Work.svelte
+msgid "A pulse oximeter clipped to a finger and strapped to a wrist"
+msgstr ""
+
+#: src/lib/components/Hero.svelte
+#: src/lib/components/Work.svelte
+msgid "The reading room of a university library in 1897, with long tables and shelves of books"
+msgstr ""
+
+#: src/lib/components/Hero.svelte
+msgid "Fire risk read from orbit"
+msgstr ""
+
+#: src/lib/components/Hero.svelte
+msgid "Colour graded from a camera"
+msgstr ""
+
+#: src/lib/components/Hero.svelte
+msgid "Pulse measured through a lens"
+msgstr ""
+
+#: src/lib/components/Hero.svelte
+msgid "Course files, in one library"
+msgstr ""
+
+#: src/lib/components/About.svelte
+#: src/lib/components/Contact.svelte
+#: src/lib/components/Hero.svelte
+msgid "Safranbolu, Karabük, Türkiye"
+msgstr ""
+
+#: src/lib/components/About.svelte
+#: src/lib/components/Hero.svelte
+msgid "Computer engineering at Karabük University"
+msgstr ""
+
+#: src/lib/components/Hero.svelte
+msgid "Freelance and shipping since 2022"
+msgstr ""
+
+#~ msgid "Computer engineer and independent builder in Türkiye. I build tools that turn satellite heat, camera colour and a live pulse into something you can read."
+#~ msgstr ""
+
+#: src/lib/components/Hero.svelte
+msgid "What I build"
+msgstr ""
+
+#: src/lib/components/Hero.svelte
+msgid "Where and when"
+msgstr ""
+
+#: src/lib/components/Hero.svelte
+msgid "See the work"
+msgstr ""
+
+#: src/lib/components/Contact.svelte
+#: src/lib/components/Hero.svelte
+msgid "GitHub"
+msgstr ""
+
+#: src/lib/components/Contact.svelte
+#: src/lib/components/Hero.svelte
+msgid "LinkedIn"
+msgstr ""
+
+#: src/lib/components/Contact.svelte
+#: src/lib/components/Hero.svelte
+msgid "Senior project report, PDF"
+msgstr ""
+
+#: src/lib/components/About.svelte
+msgid "Where"
+msgstr ""
+
+#: src/lib/components/About.svelte
+msgid "Studying"
+msgstr ""
+
+#: src/lib/components/About.svelte
+msgid "Working"
+msgstr ""
+
+#: src/lib/components/About.svelte
+msgid "Freelance and remote, since 2022"
+msgstr ""
+
+#: src/lib/components/About.svelte
+msgid "How I work"
+msgstr ""
+
+#: src/lib/components/About.svelte
+msgid "Mohamad Ali, photographed in profile indoors"
+msgstr ""
+
+#: src/lib/components/About.svelte
+msgid "<0/> Most of my work starts from curiosity: understanding a thing deeply enough to rebuild it in a simpler, more usable form."
+msgstr ""
+
+#: src/lib/components/About.svelte
+msgid "I build modern web products, experimental tools and systems around AI, fintech, visual workflows and developer experience. Not everything needs to become a massive framework or an overengineered system. Sometimes the best solution is the one that stays understandable six months later, performs well, and lets people focus on what they actually want to do."
+msgstr ""
+
+#: src/lib/components/Toolkit.svelte
+msgid "Web"
+msgstr ""
+
+#: src/lib/components/Toolkit.svelte
+msgid "Product front ends, server rendering, routing"
+msgstr ""
+
+#: src/lib/components/Toolkit.svelte
+msgid "Types across the whole stack, not just the edges"
+msgstr ""
+
+#: src/lib/components/Toolkit.svelte
+msgid "The stack this site is built on"
+msgstr ""
+
+#: src/lib/components/Toolkit.svelte
+msgid "Real-time graphics in the browser"
+msgstr ""
+
+#: src/lib/components/Toolkit.svelte
+msgid "APIs, queues, build tooling"
+msgstr ""
+
+#: src/lib/components/Toolkit.svelte
+msgid "Relational data with constraints worth keeping"
+msgstr ""
+
+#: src/lib/components/Toolkit.svelte
+msgid "Caching and job state"
+msgstr ""
+
+#: src/lib/components/Toolkit.svelte
+msgid "Data work and model glue"
+msgstr ""
+
+#: src/lib/components/Toolkit.svelte
+msgid "Environments that run the same on every machine"
+msgstr ""
+
+#: src/lib/components/Toolkit.svelte
+msgid "Builds and deploys on every push"
+msgstr ""
+
+#: src/lib/components/Toolkit.svelte
+msgid "Interface architecture, worked out with the design"
+msgstr ""
+
+#: src/lib/components/Toolkit.svelte
+msgid "Infrastructure described as code"
+msgstr ""
+
+#: src/lib/components/Toolkit.svelte
+msgid "Software that does the first reading for you"
+msgstr ""
+
+#: src/lib/components/Toolkit.svelte
+msgid "Systems other people have to depend on"
+msgstr ""
+
+#: src/lib/components/Toolkit.svelte
+msgid "Colour treated as a measurable thing"
+msgstr ""
+
+#: src/lib/components/Toolkit.svelte
+msgid "Products that outlive the launch"
+msgstr ""
+
+#: src/lib/components/Toolkit.svelte
+msgid "The craft between the two disciplines"
+msgstr ""
+
+#: src/lib/components/Footer.svelte
+#: src/lib/components/Toolkit.svelte
+msgid "Toolkit"
+msgstr ""
+
+#: src/lib/components/Toolkit.svelte
+msgid "Everything here is in daily use."
+msgstr ""
+
+#: src/lib/components/LiveGrade.svelte
+msgid "Lutof compares .cube LUTs side by side, in the browser."
+msgstr ""
+
+#: src/lib/components/LiveGrade.svelte
+msgid "The grade runs on the GPU: a 17-cube .cube file, interpolated per pixel."
+msgstr ""
+
+#: src/lib/components/LiveGrade.svelte
+msgid "The frame is Safranbolu, photographed from the ridge above the old quarter."
+msgstr ""
+
+#: src/lib/components/LiveGrade.svelte
+msgid "Lutof is the tool this page borrows from. The file it reads is a real .cube 3D LUT, parsed in the browser and applied to every pixel with trilinear interpolation on the GPU. Drag the strength and the town changes temperature."
+msgstr ""
+
+#: src/lib/components/LiveGrade.svelte
+msgid "Safranbolu traditional houses by Uğur Başak, CC BY-SA 3.0, via Wikimedia Commons."
+msgstr ""
+
+#: src/lib/components/Work.svelte
+msgid "Remote sensing and machine learning"
+msgstr ""
+
+#: src/lib/components/Work.svelte
+msgid "Machine Learning, Remote Sensing, Environmental AI, Prediction Systems"
+msgstr ""
+
+#: src/lib/components/Work.svelte
+msgid "Frames: fire and smoke over forest, from orbit and from the ground."
+msgstr ""
+
+#: src/lib/components/Work.svelte
+msgid "A column of smoke rising from a forest fire"
+msgstr ""
+
+#: src/lib/components/Work.svelte
+msgid "Europe photographed from the International Space Station, with wide brown scars of cleared forest"
+msgstr ""
+
+#: src/lib/components/Work.svelte
+msgid "Fire burning across the Balkan peninsula, seen from the Aqua satellite"
+msgstr ""
+
+#: src/lib/components/Work.svelte
+msgid "Wildfire smoke spreading across the sky over a city"
+msgstr ""
+
+#: src/lib/components/Work.svelte
+msgid "Colour grading"
+msgstr ""
+
+#: src/lib/components/Work.svelte
+msgid "TypeScript, WebGL, WASM, Color Science"
+msgstr ""
+
+#: src/lib/components/Work.svelte
+msgid "Frames: Safranbolu, and the colour plates he grades."
+msgstr ""
+
+#: src/lib/components/Work.svelte
+msgid "Grade a frame yourself"
+msgstr ""
+
+#: src/lib/components/Work.svelte
+msgid "An Ishihara colour blindness test plate displayed on a wall in London, 1948"
+msgstr ""
+
+#: src/lib/components/Work.svelte
+msgid "The Safranbolu arasta, the old copper bazaar street, with its workshops"
+msgstr ""
+
+#~ msgid "A wide view over the roofs of Safranbolu"
+#~ msgstr ""
+
+#~ msgid "Safranbolu in 1945, the old quarter before the war"
+#~ msgstr ""
+
+#: src/lib/components/Work.svelte
+msgid "Eight Ishihara colour plates for testing colour blindness, printed between 1917 and 1959"
+msgstr ""
+
+#: src/lib/components/Work.svelte
+msgid "Computer vision"
+msgstr ""
+
+#: src/lib/components/Work.svelte
+msgid "Computer Vision, AI, Signal Processing"
+msgstr ""
+
+#: src/lib/components/Work.svelte
+msgid "Frames: pulse measurement, and a beat-detection trace."
+msgstr ""
+
+#: src/lib/components/Work.svelte
+msgid "An electrocardiogram trace with the intervals marked, from the ECGpedia collection"
+msgstr ""
+
+#: src/lib/components/Work.svelte
+msgid "A photoplethysmography trace, with one beat picked out in red"
+msgstr ""
+
+#: src/lib/components/Work.svelte
+msgid "A 1916 handbook of disorders of the heart beat, open to a plate of pulse traces"
+msgstr ""
+
+#: src/lib/components/Work.svelte
+msgid "Educational tools"
+msgstr ""
+
+#: src/lib/components/Work.svelte
+msgid "SvelteKit, Minimalism, Educational Tools"
+msgstr ""
+
+#: src/lib/components/Work.svelte
+msgid "Frames: university reading rooms, 1897 and 1944."
+msgstr ""
+
+#: src/lib/components/Work.svelte
+msgid "Female students studying at a university library in 1944"
+msgstr ""
+
+#: src/lib/components/Work.svelte
+msgid "Rows of books on open library shelves"
+msgstr ""
+
+#: src/lib/components/Work.svelte
+msgid "Four instruments"
+msgstr ""
+
+#: src/lib/components/Footer.svelte
+#: src/lib/components/Timeline.svelte
+msgid "Work"
+msgstr ""
+
+#: src/lib/components/Timeline.svelte
+msgid "Independent software engineer"
+msgstr ""
+
+#: src/lib/components/Timeline.svelte
+msgid "Building websites, tools, templates and internal systems for clients. Mostly WordPress ecosystems, frontend work, and product-shaped web experiences."
+msgstr ""
+
+#: src/lib/components/Timeline.svelte
+msgid "Exploring AI and tech infrastructure"
+msgstr ""
+
+#: src/lib/components/Timeline.svelte
+msgid "Ongoing"
+msgstr ""
+
+#: src/lib/components/Timeline.svelte
+msgid "Computer vision, environmental prediction systems, realtime rendering and imaging workflows."
+msgstr ""
+
+#: src/lib/components/Timeline.svelte
+msgid "Study"
+msgstr ""
+
+#: src/lib/components/Timeline.svelte
+msgid "Computer engineering"
+msgstr ""
+
+#: src/lib/components/Timeline.svelte
+msgid "Karabük University"
+msgstr ""
+
+#: src/lib/components/Timeline.svelte
+msgid "Software architecture, distributed systems, and the parts of the job that only show up once you have shipped something."
+msgstr ""
+
+#: src/lib/components/Footer.svelte
+#: src/lib/components/Timeline.svelte
+msgid "Since 2022"
+msgstr ""
+
+#: src/lib/components/Timeline.svelte
+msgid "Three things running at once: a degree, a freelance practice, and a set of projects that do not fit in either."
+msgstr ""
+
+#: src/lib/components/Footer.svelte
+msgid "Live grade"
+msgstr ""
+
+#: src/lib/components/Footer.svelte
+msgid "Copyleft 2026. Built with ihsan. No rights reserved, sharing is caring."
+msgstr ""
+
+#: src/lib/components/Footer.svelte
+msgid "Everything on this page is his own work unless the credits below say otherwise."
+msgstr ""
+
+#: src/lib/components/Footer.svelte
+msgid "Sections"
+msgstr ""
+
+#: src/lib/components/Footer.svelte
+msgid "Safranbolu, Türkiye"
+msgstr ""
+
+#: src/lib/components/Footer.svelte
+msgid "mohamada.li"
+msgstr ""
+
+#: src/lib/components/Footer.svelte
+msgid "Built and hosted on GitHub Pages."
+msgstr ""
+
+#: src/lib/components/Footer.svelte
+msgid "Let's build it"
+msgstr ""
+
+#: src/lib/components/Footer.svelte
+msgid "Pictures and footage: <0>“Safranbolu traditional houses”</0> by Uğur Başak, <1>CC BY-SA 3.0</1>, via Wikimedia Commons; <2>“Safranbolu arasta”</2> by Makalp, <3>CC BY-SA 3.0</3>, via Wikimedia Commons; <4>“Safranbolu general view”</4> by Makalp, <5>CC BY-SA 3.0</5>, via Wikimedia Commons; <6>“Safranbolu 1945”</6> by Ray Swi-hymn, <7>CC BY-SA 2.0</7>, via Wikimedia Commons; <8>“Balkan Fires from the Aqua satellite”</8>, <9>public domain</9>, via NASA; <10>“Deforestation in central Europe”</10> by Alexander Gerst, <11>CC BY-SA 2.0</11>, via Wikimedia Commons; <12>“Smoke rising from a forest fire”</12> by the US Fish and Wildlife Service, <13>public domain</13>, via Wikimedia Commons; <14>“Wildfire smoke in Saskatoon”</14> by Ericamack1986, <15>CC0</15>, via Wikimedia Commons; <16>“Eight Ishihara charts”</16>, <17>CC BY 4.0</17>, via the Wellcome Collection; <18>“Ishihara test, London 1948”</18>, <19>CC BY 4.0</19>, via the Wellcome Collection; <20>“Wrist-oximeter”</20> by UusiAjaja, <21>CC0</21>, via Wikimedia Commons; <22>“Clinical disorders of the heart beat” (1916)</22>, <23>no known copyright restrictions</23>, via Internet Archive Book Images; <24>“E29 (CardioNetworks ECGpedia)”</24> by Michael Rosengarten, <25>CC BY-SA 3.0</25>, via Wikimedia Commons; <26>“Photoplethysmography beat detection”</26> by Peterhcharlton, <27>CC BY 4.0</27>, via Wikimedia Commons; <28>“Library in Old Main Building” (1897)</28>, <29>public domain</29>, via Wikimedia Commons; <30>“Students study at the library” (1944)</30>, <31>public domain</31>, via Wikimedia Commons; <32>“Library shelves”</32>, <33>CC0</33>, via rawpixel; <34>“Goodnight Earth”</34> by NASA JSC, <35>public domain</35>, via the NASA Image and Video Library."
+msgstr ""
+
+#: src/lib/components/Contact.svelte
+msgid "Tell me what you want to measure, read or ship."
+msgstr ""
+
+#: src/lib/components/Contact.svelte
+msgid "I read every message and answer with what I would actually build, including the parts I would cut."
+msgstr ""
+
+#: src/lib/components/Contact.svelte
+msgid "Your name"
+msgstr ""
+
+#: src/lib/components/Contact.svelte
+msgid "Enter name"
+msgstr ""
+
+#: src/lib/components/Contact.svelte
+msgid "Your email"
+msgstr ""
+
+#: src/lib/components/Contact.svelte
+msgid "Enter email"
+msgstr ""
+
+#: src/lib/components/Contact.svelte
+msgid "Message"
+msgstr ""
+
+#: src/lib/components/Contact.svelte
+msgid "Describe the mission"
+msgstr ""
+
+#: src/lib/components/Contact.svelte
+msgid "Send message"
+msgstr ""
+
+#: src/lib/components/Contact.svelte
+msgid "The old copper bazaar street of Safranbolu"
+msgstr ""
+
+#: src/lib/components/Contact.svelte
+#: src/lib/components/Hero.svelte
+msgid "Elsewhere"
+msgstr ""
+
+#: src/lib/components/Contact.svelte
+msgid "Source of this site"
+msgstr ""
+
+#: src/lib/components/LutBoard.svelte
+msgid "Grade it yourself"
+msgstr ""
+
+#: src/lib/components/LutBoard.svelte
+#: src/lib/components/LutBoard.svelte
+msgid "Strength"
+msgstr ""
+
+#: src/lib/components/LutBoard.svelte
+msgid "Enable JavaScript to grade the frame."
+msgstr ""
+
+#: src/lib/components/Hero.svelte
+msgid "Computer engineer and independent builder in Türkiye. I make tools that read a signal and show it."
+msgstr ""
+
+#: src/lib/components/About.svelte
+msgid "Safranbolu in 1945, the old quarter of the town before the war"
+msgstr ""
+
+#: src/lib/components/About.svelte
+msgid "Safranbolu, 1945."
+msgstr ""
+
+#: src/lib/components/Timeline.svelte
+msgid "A wide view over the red tile roofs of Safranbolu"
+msgstr ""
+
+#: src/lib/components/Timeline.svelte
+msgid "Safranbolu, where it all happens."
 msgstr ""

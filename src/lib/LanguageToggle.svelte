@@ -4,27 +4,24 @@
 
 	type Locale = 'en' | 'ar';
 
-	let { locale = 'ar' }: { locale?: Locale } = $props();
+	let { locale = 'en' }: { locale?: Locale } = $props();
 
-	const labels: Record<Locale, string> = {
-		en: 'EN',
-		ar: 'AR'
-	};
-
+	const toggleOptions: Locale[] = ['en', 'ar'];
+	const toggleNames: Record<Locale, string> = { en: 'English', ar: 'العربية' };
 	const storageKey = 'preferred-locale';
 
-	function switchLocale(nextLocale: Locale) {
-		if (nextLocale === locale) return;
+	function switchLocale(next: Locale) {
+		if (next === locale) return;
 
-		localStorage.setItem(storageKey, nextLocale);
+		localStorage.setItem(storageKey, next);
 
 		const url = new URL(page.url);
 		const segments = url.pathname.split('/').filter(Boolean);
 
 		if (segments[0] === 'en' || segments[0] === 'ar') {
-			segments[0] = nextLocale;
+			segments[0] = next;
 		} else {
-			segments.unshift(nextLocale);
+			segments.unshift(next);
 		}
 
 		goto(`/${segments.join('/')}${url.search}${url.hash}`, {
@@ -34,23 +31,53 @@
 	}
 </script>
 
-<div
-	class="inline-grid grid-cols-2 border border-outline-variant/40 bg-surface-container-low text-[11px] font-headline font-bold uppercase tracking-widest"
-	aria-label="Language"
->
-	{#each ['en', 'ar'] as option}
+<div class="toggle" role="group" aria-label="Language">
+	{#each toggleOptions as option (option)}
 		<button
 			type="button"
-			class={[
-				'min-h-[38px] min-w-12 px-3 transition-colors',
-				locale === option
-					? 'bg-primary text-on-primary'
-					: 'text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface'
-			]}
+			class="toggle__option"
+			class:is-current={locale === option}
 			aria-pressed={locale === option}
-			onclick={() => switchLocale(option as Locale)}
+			aria-label={toggleNames[option]}
+			onclick={() => switchLocale(option)}
 		>
-			{labels[option as Locale]}
+			{option.toUpperCase()}
 		</button>
 	{/each}
 </div>
+
+<style>
+	.toggle {
+		display: inline-flex;
+		gap: 0.85rem;
+		align-items: baseline;
+	}
+
+	.toggle__option {
+		background: none;
+		border: 0;
+		padding: 0.35rem 0;
+		font: inherit;
+		font-size: var(--text-small);
+		letter-spacing: 0.04em;
+		color: var(--color-muted);
+		cursor: pointer;
+		text-decoration: underline;
+		text-decoration-color: transparent;
+		text-underline-offset: 0.2em;
+		text-decoration-thickness: 0.07em;
+		transition: color var(--t-hover) ease, text-decoration-color var(--t-hover) ease;
+	}
+
+	.toggle__option.is-current {
+		color: var(--color-ink);
+		text-decoration-color: currentColor;
+	}
+
+	@media (hover: hover) and (pointer: fine) {
+		.toggle__option:hover {
+			color: var(--color-ink);
+			text-decoration-color: currentColor;
+		}
+	}
+</style>
