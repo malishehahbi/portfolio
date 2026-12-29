@@ -2,6 +2,8 @@
 	import { onMount } from 'svelte';
 
 	let sectionEl: HTMLElement | undefined = $state();
+	let portraitEl: HTMLElement | undefined = $state();
+	let portraitSeen = $state(true);
 	let progress = $state(1);
 
 	const statement =
@@ -41,8 +43,24 @@
 		window.addEventListener('scroll', onScroll, { passive: true });
 		window.addEventListener('resize', onScroll, { passive: true });
 
+		let io: IntersectionObserver | undefined;
+		if (portraitEl) {
+			portraitSeen = false;
+			io = new IntersectionObserver(
+				(entries) => {
+					if (entries.some((e) => e.isIntersecting)) {
+						portraitSeen = true;
+						io?.disconnect();
+					}
+				},
+				{ threshold: 0.2 }
+			);
+			io.observe(portraitEl);
+		}
+
 		return () => {
 			if (raf) cancelAnimationFrame(raf);
+			io?.disconnect();
 			window.removeEventListener('scroll', onScroll);
 			window.removeEventListener('resize', onScroll);
 		};
@@ -69,7 +87,10 @@
 
 		<div class="mt-16 grid grid-cols-1 gap-10 border-t border-[var(--ink-line)] pt-14 lg:mt-24 lg:grid-cols-12 lg:items-start lg:gap-14">
 			<div class="lg:col-span-5">
-				<div class="group aspect-[4/5] w-full max-w-[440px] overflow-hidden border border-[var(--ink-line-strong)] bg-[var(--ink-surface)]">
+				<div
+					bind:this={portraitEl}
+					class="group aspect-[4/5] w-full max-w-[440px] overflow-hidden border border-[var(--ink-line-strong)] bg-[var(--ink-surface)]"
+				>
 					<img
 						src="/personal.png"
 						alt="Mohamad Ali Alchihabi portrait"
@@ -77,7 +98,8 @@
 						height="1100"
 						loading="lazy"
 						decoding="async"
-						class="media-zoom h-full w-full object-cover object-top grayscale contrast-[1.08]"
+						data-seen={portraitSeen}
+						class="portrait-settle media-zoom h-full w-full object-cover object-top grayscale contrast-[1.08]"
 					/>
 				</div>
 			</div>

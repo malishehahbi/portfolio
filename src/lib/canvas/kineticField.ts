@@ -98,6 +98,9 @@ export function createKineticEngine(canvas: HTMLCanvasElement): KineticEngine | 
 	let targetYaw = -0.52;
 	let targetPitch = 0.54;
 	let fanAmount = 1.0;
+	let activeMode: HeroCanvasMode = 'terrain';
+	let prevMode: HeroCanvasMode = 'terrain';
+	let modeBlend = 1.0;
 
 	const nodes: NodeState[] = new Array(COUNT);
 	for (let i = 0; i < COUNT; i++) {
@@ -231,6 +234,17 @@ export function createKineticEngine(canvas: HTMLCanvasElement): KineticEngine | 
 		render(input: KineticInput) {
 			const dt = clamp(input.dt, 0.004, 0.045);
 			const t = input.time;
+
+			// Smooth wireframe crossfade when switching 3D geometries (never hard-cut)
+			if (input.mode !== activeMode) {
+				prevMode = activeMode;
+				activeMode = input.mode;
+				modeBlend = 0.0;
+			}
+			if (modeBlend < 1.0) {
+				modeBlend = Math.min(1.0, modeBlend + dt * 3.2);
+			}
+			const easeBlend = 1 - Math.pow(1 - modeBlend, 3);
 
 			// Base background: pure black (#0a0a0a)
 			ctx.fillStyle = '#0a0a0a';
@@ -414,129 +428,133 @@ export function createKineticEngine(canvas: HTMLCanvasElement): KineticEngine | 
 			}
 			ctx.stroke();
 
-			// Mode-specific architectural wireframes & vertex rendering
-			if (input.mode === 'terrain') {
-				// Crisp horizontal & vertical topographic grid lines
-				for (let row = 0; row < GRID; row++) {
-					const isMajor = row % 6 === 0;
-					ctx.beginPath();
-					for (let col = 0; col < GRID; col++) {
-						const n = nodes[row * GRID + col];
-						if (col === 0) ctx.moveTo(n.sx, n.sy);
-						else ctx.lineTo(n.sx, n.sy);
-					}
-					ctx.strokeStyle = isMajor ? 'rgba(255, 255, 255, 0.26)' : 'rgba(255, 255, 255, 0.09)';
-					ctx.lineWidth = isMajor ? 0.9 : 0.6;
-					ctx.stroke();
-				}
+			// Render mode-specific wireframes & vertex clouds with smooth blend on switch
+			function drawModeLayer(layerMode: HeroCanvasMode, layerAlpha: number) {
+				if (layerAlpha <= 0.01) return;
+				ctx!.save();
+				ctx!.globalAlpha = layerAlpha;
 
-				for (let col = 0; col < GRID; col += 2) {
-					const isMajor = col % 6 === 0;
-					ctx.beginPath();
+				if (layerMode === 'terrain') {
 					for (let row = 0; row < GRID; row++) {
-						const n = nodes[row * GRID + col];
-						if (row === 0) ctx.moveTo(n.sx, n.sy);
-						else ctx.lineTo(n.sx, n.sy);
-					}
-					ctx.strokeStyle = isMajor ? 'rgba(255, 255, 255, 0.18)' : 'rgba(255, 255, 255, 0.05)';
-					ctx.lineWidth = 0.6;
-					ctx.stroke();
-				}
-
-				// Vertices illuminated pure monochrome white on peaks & pointer crest
-				for (let i = 0; i < COUNT; i++) {
-					const n = nodes[i];
-					const elev = clamp((n.y + 0.35) / 0.85, 0, 1);
-					const hot = clamp(n.heat * 1.15 + Math.max(0, elev - 0.72) * 0.9, 0, 1);
-					if (hot > 0.08) {
-						ctx.fillStyle = `rgba(255, 255, 255, ${(0.32 + hot * 0.68).toFixed(3)})`;
-						const r = 1.2 + hot * 2.2;
-						ctx.fillRect(n.sx - r * 0.5, n.sy - r * 0.5, r, r);
-					} else if (n.gx % 2 === 0 && n.gz % 2 === 0) {
-						const alpha = (0.14 + elev * 0.28).toFixed(3);
-						ctx.fillStyle = `rgba(255, 255, 255, ${alpha})`;
-						ctx.fillRect(n.sx - 0.75, n.sy - 0.75, 1.5, 1.5);
-					}
-				}
-			} else if (input.mode === 'lut') {
-				drawCubeEdges(cosY, sinY, cosP, sinP, fov, camDist, cx, cy);
-
-				// Sort by camera depth back-to-front
-				sortOrder.sort((a, b) => nodes[b].depth - nodes[a].depth);
-
-				for (let k = 0; k < COUNT; k++) {
-					const n = nodes[sortOrder[k]];
-					if (!n.activeLut) continue;
-					const size = clamp((7.5 / n.depth) * (1 + n.heat * 1.2), 1.3, 6.2);
-					const alpha = clamp(1.38 - n.depth * 0.22 + n.heat * 0.25, 0.24, 0.98);
-					if (n.heat > 0.5) {
-						ctx.fillStyle = `rgba(255, 255, 255, ${alpha.toFixed(3)})`;
-					} else {
-						ctx.fillStyle = `rgba(${n.luma}, ${n.luma}, ${n.luma}, ${alpha.toFixed(3)})`;
-					}
-					ctx.fillRect(n.sx - size * 0.5, n.sy - size * 0.5, size, size);
-				}
-			} else {
-				// Vector mode: draw 4 stacked isometric document plates back-to-front
-				for (let pl = 0; pl < PLATES; pl++) {
-					const baseIdx = pl * PCELL;
-					const isTop = pl === PLATES - 1;
-					const edgeAlpha = isTop ? 0.56 : 0.14 + pl * 0.08;
-
-					// Outer page perimeter frame
-					const c0 = nodes[baseIdx];
-					const c1 = nodes[baseIdx + (PGRID - 1)];
-					const c2 = nodes[baseIdx + (PGRID - 1) * PGRID + (PGRID - 1)];
-					const c3 = nodes[baseIdx + (PGRID - 1) * PGRID];
-
-					ctx.beginPath();
-					ctx.moveTo(c0.sx, c0.sy);
-					ctx.lineTo(c1.sx, c1.sy);
-					ctx.lineTo(c2.sx, c2.sy);
-					ctx.lineTo(c3.sx, c3.sy);
-					ctx.closePath();
-					ctx.fillStyle = isTop ? 'rgba(20, 20, 20, 0.78)' : 'rgba(10, 10, 10, 0.48)';
-					ctx.fill();
-					ctx.strokeStyle = isTop
-						? 'rgba(255, 255, 255, 0.56)'
-						: `rgba(255, 255, 255, ${edgeAlpha.toFixed(3)})`;
-					ctx.lineWidth = isTop ? 1.1 : 0.7;
-					ctx.stroke();
-
-					// Structured typesetting horizontal column lines inside each plate
-					for (let py = 2; py < PGRID - 1; py += 2) {
-						ctx.beginPath();
-						const left = nodes[baseIdx + py * PGRID + 2];
-						const mid = nodes[baseIdx + py * PGRID + (py === 2 ? 10 : PGRID - 3)];
-						ctx.moveTo(left.sx, left.sy);
-						ctx.lineTo(mid.sx, mid.sy);
-						ctx.strokeStyle = isTop
-							? left.heat > 0.25
-								? 'rgba(255, 255, 255, 0.92)'
-								: 'rgba(255, 255, 255, 0.24)'
-							: 'rgba(255, 255, 255, 0.08)';
-						ctx.lineWidth = py === 2 && isTop ? 1.6 : 0.7;
-						ctx.stroke();
+						const isMajor = row % 6 === 0;
+						ctx!.beginPath();
+						for (let col = 0; col < GRID; col++) {
+							const n = nodes[row * GRID + col];
+							if (col === 0) ctx!.moveTo(n.sx, n.sy);
+							else ctx!.lineTo(n.sx, n.sy);
+						}
+						ctx!.strokeStyle = isMajor ? 'rgba(255, 255, 255, 0.26)' : 'rgba(255, 255, 255, 0.09)';
+						ctx!.lineWidth = isMajor ? 0.9 : 0.6;
+						ctx!.stroke();
 					}
 
-					// Registration corner nodes & pure white scanline hits
-					for (let pi = 0; pi < PCELL; pi++) {
-						const n = nodes[baseIdx + pi];
-						const isCorner =
-							(n.px === 0 || n.px === PGRID - 1) && (n.py === 0 || n.py === PGRID - 1);
-						if (n.heat > 0.14) {
-							ctx.fillStyle = `rgba(255, 255, 255, ${(0.35 + n.heat * 0.65).toFixed(3)})`;
-							ctx.fillRect(n.sx - 1.5, n.sy - 1.5, 3, 3);
-						} else if (isCorner && isTop) {
-							ctx.fillStyle = '#ffffff';
-							ctx.fillRect(n.sx - 2, n.sy - 2, 4, 4);
-						} else if (isTop && n.px % 3 === 0 && n.py % 3 === 0) {
-							ctx.fillStyle = 'rgba(255, 255, 255, 0.18)';
-							ctx.fillRect(n.sx - 0.75, n.sy - 0.75, 1.5, 1.5);
+					for (let col = 0; col < GRID; col += 2) {
+						const isMajor = col % 6 === 0;
+						ctx!.beginPath();
+						for (let row = 0; row < GRID; row++) {
+							const n = nodes[row * GRID + col];
+							if (row === 0) ctx!.moveTo(n.sx, n.sy);
+							else ctx!.lineTo(n.sx, n.sy);
+						}
+						ctx!.strokeStyle = isMajor ? 'rgba(255, 255, 255, 0.18)' : 'rgba(255, 255, 255, 0.05)';
+						ctx!.lineWidth = 0.6;
+						ctx!.stroke();
+					}
+
+					for (let i = 0; i < COUNT; i++) {
+						const n = nodes[i];
+						const elev = clamp((n.y + 0.35) / 0.85, 0, 1);
+						const hot = clamp(n.heat * 1.15 + Math.max(0, elev - 0.72) * 0.9, 0, 1);
+						if (hot > 0.08) {
+							ctx!.fillStyle = `rgba(255, 255, 255, ${(0.32 + hot * 0.68).toFixed(3)})`;
+							const r = 1.2 + hot * 2.2;
+							ctx!.fillRect(n.sx - r * 0.5, n.sy - r * 0.5, r, r);
+						} else if (n.gx % 2 === 0 && n.gz % 2 === 0) {
+							const alpha = (0.14 + elev * 0.28).toFixed(3);
+							ctx!.fillStyle = `rgba(255, 255, 255, ${alpha})`;
+							ctx!.fillRect(n.sx - 0.75, n.sy - 0.75, 1.5, 1.5);
+						}
+					}
+				} else if (layerMode === 'lut') {
+					drawCubeEdges(cosY, sinY, cosP, sinP, fov, camDist, cx, cy);
+					sortOrder.sort((a, b) => nodes[b].depth - nodes[a].depth);
+
+					for (let k = 0; k < COUNT; k++) {
+						const n = nodes[sortOrder[k]];
+						if (!n.activeLut) continue;
+						const size = clamp((7.5 / n.depth) * (1 + n.heat * 1.2), 1.3, 6.2);
+						const alpha = clamp(1.38 - n.depth * 0.22 + n.heat * 0.25, 0.24, 0.98);
+						if (n.heat > 0.5) {
+							ctx!.fillStyle = `rgba(255, 255, 255, ${alpha.toFixed(3)})`;
+						} else {
+							ctx!.fillStyle = `rgba(${n.luma}, ${n.luma}, ${n.luma}, ${alpha.toFixed(3)})`;
+						}
+						ctx!.fillRect(n.sx - size * 0.5, n.sy - size * 0.5, size, size);
+					}
+				} else {
+					for (let pl = 0; pl < PLATES; pl++) {
+						const baseIdx = pl * PCELL;
+						const isTop = pl === PLATES - 1;
+						const edgeAlpha = isTop ? 0.56 : 0.14 + pl * 0.08;
+
+						const c0 = nodes[baseIdx];
+						const c1 = nodes[baseIdx + (PGRID - 1)];
+						const c2 = nodes[baseIdx + (PGRID - 1) * PGRID + (PGRID - 1)];
+						const c3 = nodes[baseIdx + (PGRID - 1) * PGRID];
+
+						ctx!.beginPath();
+						ctx!.moveTo(c0.sx, c0.sy);
+						ctx!.lineTo(c1.sx, c1.sy);
+						ctx!.lineTo(c2.sx, c2.sy);
+						ctx!.lineTo(c3.sx, c3.sy);
+						ctx!.closePath();
+						ctx!.fillStyle = isTop ? 'rgba(20, 20, 20, 0.78)' : 'rgba(10, 10, 10, 0.48)';
+						ctx!.fill();
+						ctx!.strokeStyle = isTop
+							? 'rgba(255, 255, 255, 0.56)'
+							: `rgba(255, 255, 255, ${edgeAlpha.toFixed(3)})`;
+						ctx!.lineWidth = isTop ? 1.1 : 0.7;
+						ctx!.stroke();
+
+						for (let py = 2; py < PGRID - 1; py += 2) {
+							ctx!.beginPath();
+							const left = nodes[baseIdx + py * PGRID + 2];
+							const mid = nodes[baseIdx + py * PGRID + (py === 2 ? 10 : PGRID - 3)];
+							ctx!.moveTo(left.sx, left.sy);
+							ctx!.lineTo(mid.sx, mid.sy);
+							ctx!.strokeStyle = isTop
+								? left.heat > 0.25
+									? 'rgba(255, 255, 255, 0.92)'
+									: 'rgba(255, 255, 255, 0.24)'
+								: 'rgba(255, 255, 255, 0.08)';
+							ctx!.lineWidth = py === 2 && isTop ? 1.6 : 0.7;
+							ctx!.stroke();
+						}
+
+						for (let pi = 0; pi < PCELL; pi++) {
+							const n = nodes[baseIdx + pi];
+							const isCorner =
+								(n.px === 0 || n.px === PGRID - 1) && (n.py === 0 || n.py === PGRID - 1);
+							if (n.heat > 0.14) {
+								ctx!.fillStyle = `rgba(255, 255, 255, ${(0.35 + n.heat * 0.65).toFixed(3)})`;
+								ctx!.fillRect(n.sx - 1.5, n.sy - 1.5, 3, 3);
+							} else if (isCorner && isTop) {
+								ctx!.fillStyle = '#ffffff';
+								ctx!.fillRect(n.sx - 2, n.sy - 2, 4, 4);
+							} else if (isTop && n.px % 3 === 0 && n.py % 3 === 0) {
+								ctx!.fillStyle = 'rgba(255, 255, 255, 0.18)';
+								ctx!.fillRect(n.sx - 0.75, n.sy - 0.75, 1.5, 1.5);
+							}
 						}
 					}
 				}
+				ctx!.restore();
 			}
+
+			if (easeBlend < 0.995 && prevMode !== input.mode) {
+				drawModeLayer(prevMode, 1 - easeBlend);
+			}
+			drawModeLayer(input.mode, easeBlend);
 
 			// Calm editorial vignette on text side & bottom so giant display type reads cleanly
 			const textSideGrad = ctx.createLinearGradient(

@@ -1,14 +1,41 @@
 <script lang="ts">
+	import { onDestroy } from 'svelte';
+
 	type ProjectId = 'wildfire' | 'fastpdf' | 'novaijournal' | 'diwan' | 'lutof' | 'livecss';
 	type FireLayerId = 'viirs' | 'landcover' | 'moisture' | 'precip';
 	type PdfTabId = 'browser' | 'node';
 	type LutPresetId = 'warm' | 'rec709' | 'cool';
 
+	// Decoupled click expansion vs hover preview (zero layout jump on hover)
 	let activeProject = $state<ProjectId>('wildfire');
+	let hoverProject = $state<ProjectId | null>(null);
+	let hoverTimer: ReturnType<typeof setTimeout> | null = null;
+
 	let activeFireLayer = $state<FireLayerId>('viirs');
 	let activePdfTab = $state<PdfTabId>('browser');
 	let lutPreset = $state<LutPresetId>('warm');
 	let lutSplit = $state(58);
+
+	const displayedProject = $derived(hoverProject ?? activeProject);
+
+	function scheduleHoverPreview(id: ProjectId) {
+		if (hoverTimer) clearTimeout(hoverTimer);
+		hoverTimer = setTimeout(() => {
+			hoverProject = id;
+		}, 90);
+	}
+
+	function clearHoverPreview() {
+		if (hoverTimer) {
+			clearTimeout(hoverTimer);
+			hoverTimer = null;
+		}
+		hoverProject = null;
+	}
+
+	onDestroy(() => {
+		if (hoverTimer) clearTimeout(hoverTimer);
+	});
 
 	const projects: {
 		id: ProjectId;
@@ -98,7 +125,8 @@
 			id: 'landcover',
 			label: 'Land cover',
 			source: 'Google Earth Engine',
-			detail: 'Vegetation class separation across forest, shrubland, agricultural borders, and bare ground.'
+			detail:
+				'Vegetation class separation across forest, shrubland, agricultural borders, and bare ground.'
 		},
 		{
 			id: 'moisture',
@@ -110,7 +138,8 @@
 			id: 'precip',
 			label: 'Precipitation',
 			source: 'Multi-source weather',
-			detail: 'Rainfall deficit, temperature, and humidity fused into the real-time Flask feature service.'
+			detail:
+				'Rainfall deficit, temperature, and humidity fused into the real-time Flask feature service.'
 		}
 	];
 
@@ -169,7 +198,9 @@ console.log(doc.metadata(), doc.bookmarks());`;
 	class="border-b border-[var(--paper-line)] bg-[var(--paper)] py-20 text-[var(--paper-text)] md:py-28 lg:py-32"
 >
 	<div class="site-wrap">
-		<div class="mb-12 flex flex-col justify-between gap-4 border-b border-[var(--paper-line-strong)] pb-8 md:mb-16 md:flex-row md:items-end">
+		<div
+			class="mb-12 flex flex-col justify-between gap-4 border-b border-[var(--paper-line-strong)] pb-8 md:mb-16 md:flex-row md:items-end"
+		>
 			<h2
 				class="font-display text-[clamp(2.5rem,6vw,4.75rem)] font-medium leading-[0.96] tracking-[-0.04em] text-[var(--paper-text)]"
 			>
@@ -179,25 +210,37 @@ console.log(doc.metadata(), doc.bookmarks());`;
 		</div>
 
 		<div class="grid grid-cols-1 gap-12 lg:grid-cols-12 lg:items-start lg:gap-14">
-			<!-- Left/Start: Razor-sharp Architectural Index -->
-			<div class="divide-y divide-[var(--paper-line)] border-b border-[var(--paper-line)] lg:col-span-7">
+			<!-- Left/Start: Razor-sharp Architectural Index (smooth CSS Grid dossier accordion) -->
+			<div
+				class="divide-y divide-[var(--paper-line)] border-b border-[var(--paper-line)] antialiased lg:col-span-7"
+				onmouseleave={clearHoverPreview}
+				role="list"
+			>
 				{#each projects as project}
-					{@const isActive = activeProject === project.id}
+					{@const isExpanded = activeProject === project.id}
+					{@const isPreviewed = displayedProject === project.id}
 					<article
 						class="py-6 transition-colors duration-150 md:py-7"
-						onmouseenter={() => (activeProject = project.id)}
+						onmouseenter={() => scheduleHoverPreview(project.id)}
 					>
 						<button
 							type="button"
-							aria-expanded={isActive}
-							onclick={() => (activeProject = project.id)}
-							class="flex w-full cursor-pointer items-baseline justify-between gap-4 text-start"
+							data-project-btn={project.id}
+							aria-expanded={isExpanded}
+							onclick={() => {
+								activeProject = project.id;
+								hoverProject = null;
+							}}
+							class={[
+								'flex w-full cursor-pointer items-center justify-between gap-4 text-start',
+								isExpanded ? 'plus-open' : ''
+							]}
 						>
 							<div class="flex items-baseline gap-4 md:gap-6">
 								<span
 									class={[
-										'font-mono-tech shrink-0 text-[13px]',
-										isActive ? 'font-medium text-[var(--paper-text)]' : 'text-[var(--paper-muted)]'
+										'font-mono-tech shrink-0 text-[13px] transition-colors duration-150',
+										isPreviewed ? 'font-medium text-[var(--paper-text)]' : 'text-[var(--paper-muted)]'
 									]}
 									dir="ltr"
 								>
@@ -206,8 +249,10 @@ console.log(doc.metadata(), doc.bookmarks());`;
 								<div>
 									<h3
 										class={[
-											'font-display text-[clamp(1.25rem,2.3vw,2rem)] font-medium leading-[1.15] tracking-[-0.025em] transition-colors',
-											isActive ? 'text-[var(--paper-text)]' : 'text-[var(--paper-secondary)] hover:text-[var(--paper-text)]'
+											'font-display text-[clamp(1.25rem,2.3vw,2rem)] font-medium leading-[1.15] tracking-[-0.025em] transition-colors duration-150',
+											isPreviewed
+												? 'text-[var(--paper-text)]'
+												: 'text-[var(--paper-secondary)] hover:text-[var(--paper-text)]'
 										]}
 									>
 										{project.title}
@@ -218,326 +263,425 @@ console.log(doc.metadata(), doc.bookmarks());`;
 								</div>
 							</div>
 
-							<span
+							<!-- Dual-hairline SVG cross that rotates smoothly into minus -->
+							<svg
 								class={[
-									'font-mono-tech shrink-0 text-[18px] leading-none',
-									isActive ? 'font-medium text-[var(--paper-text)]' : 'text-[var(--paper-muted)]'
+									'h-3.5 w-3.5 shrink-0 transition-colors duration-150',
+									isExpanded ? 'text-[var(--paper-text)]' : 'text-[var(--paper-muted)]'
 								]}
+								viewBox="0 0 14 14"
+								fill="none"
+								stroke="currentColor"
+								stroke-width="1.35"
 								aria-hidden="true"
 							>
-								{isActive ? '−' : '+'}
-							</span>
+								<line x1="1" y1="7" x2="13" y2="7" />
+								<line class="plus-vert" x1="7" y1="1" x2="7" y2="13" />
+							</svg>
 						</button>
 
-						{#if isActive}
-							<div class="mt-4 ps-8 md:ps-11">
-								<p class="max-w-[58ch] text-[16px] leading-relaxed text-[var(--paper-secondary)]">
-									{project.description}
-								</p>
-								<p class="font-mono-tech mt-4 text-[12px] leading-relaxed text-[var(--paper-muted)]" dir="ltr">
-									{project.stack}
-								</p>
-								{#if project.linkHref && project.linkLabel}
-									<a
-										href={project.linkHref}
-										target="_blank"
-										rel="noopener noreferrer"
-										class="link-editorial mt-4 inline-flex text-[14px] font-medium text-[var(--paper-text)]"
+						<div class="dossier-grid" data-open={isExpanded}>
+							<div class="dossier-clip">
+								<div class="dossier-inner pt-4 ps-8 md:ps-11" inert={!isExpanded}>
+									<p class="max-w-[58ch] text-[16px] leading-relaxed text-[var(--paper-secondary)]">
+										{project.description}
+									</p>
+									<p
+										class="font-mono-tech mt-4 text-[12px] leading-relaxed text-[var(--paper-muted)]"
+										dir="ltr"
 									>
-										<span>{project.linkLabel}</span>
-										<span class="text-[var(--paper-text)]" aria-hidden="true">↗</span>
-									</a>
-								{/if}
+										{project.stack}
+									</p>
+									{#if project.linkHref && project.linkLabel}
+										<a
+											href={project.linkHref}
+											target="_blank"
+											rel="noopener noreferrer"
+											class="link-editorial mt-4 inline-flex text-[14px] font-medium text-[var(--paper-text)]"
+										>
+											<span>{project.linkLabel}</span>
+											<span class="text-[var(--paper-text)]" aria-hidden="true">↗</span>
+										</a>
+									{/if}
+								</div>
 							</div>
-						{/if}
+						</div>
 					</article>
 				{/each}
 			</div>
 
-			<!-- Right/End: Sticky High-Contrast Pitch Ink Specimen Plate -->
+			<!-- Right/End: Sticky High-Contrast Pure Black Specimen Plate (fixed min-height prevents layout jump) -->
 			<aside
-				class="border border-[var(--paper-text)] bg-[var(--ink-bg)] p-6 text-[var(--ink-text)] md:p-8 lg:sticky lg:top-24 lg:col-span-5"
+				class="flex min-h-[660px] flex-col border border-[var(--paper-text)] bg-[var(--ink-bg)] p-6 text-[var(--ink-text)] md:p-8 lg:sticky lg:top-24 lg:col-span-5 lg:min-h-[660px]"
 				aria-live="polite"
 			>
-				<div class="mb-6 flex items-center justify-between border-b border-[var(--ink-line)] pb-4">
-					<span class="font-mono-tech text-[12px] text-[var(--ink-muted)]" dir="ltr">
-						SPECIMEN / {projects.find((p) => p.id === activeProject)?.num}
-					</span>
-					<span class="font-mono-tech text-[12px] text-[var(--ink-text)]" dir="ltr">
-						{activeProject.toUpperCase()}
-					</span>
-				</div>
-
-				{#if activeProject === 'wildfire'}
-					<div class="flex flex-col gap-6">
-						<!-- Tabular Evaluation Ledger -->
-						<dl class="divide-y divide-[var(--ink-line)] border-y border-[var(--ink-line)] text-[14px]">
-							<div class="flex items-center justify-between py-2.5">
-								<dt class="text-[var(--ink-secondary)]">Dataset size</dt>
-								<dd class="font-mono-tech text-[var(--ink-text)]" dir="ltr">30,000 records</dd>
-							</div>
-							<div class="flex items-center justify-between py-2.5">
-								<dt class="text-[var(--ink-secondary)]">Test accuracy</dt>
-								<dd class="font-mono-tech text-[var(--ink-text)]" dir="ltr">86.35%</dd>
-							</div>
-							<div class="flex items-center justify-between py-2.5">
-								<dt class="text-[var(--ink-secondary)]">Fire recall</dt>
-								<dd class="font-mono-tech font-medium text-[var(--ink-text)]" dir="ltr">89.82%</dd>
-							</div>
-							<div class="flex items-center justify-between py-2.5">
-								<dt class="text-[var(--ink-secondary)]">F1-score</dt>
-								<dd class="font-mono-tech text-[var(--ink-text)]" dir="ltr">86.80%</dd>
-							</div>
-							<div class="flex items-center justify-between py-2.5">
-								<dt class="text-[var(--ink-secondary)]">ROC-AUC</dt>
-								<dd class="font-mono-tech text-[var(--ink-text)]" dir="ltr">0.9396</dd>
-							</div>
-						</dl>
-
-						<!-- Crisp Inline SVG ROC Curve -->
-						<div class="border border-[var(--ink-line)] bg-[var(--ink-surface)] p-4">
-							<div class="font-mono-tech mb-2 flex justify-between text-[11px] text-[var(--ink-muted)]" dir="ltr">
-								<span>ROC CURVE</span>
-								<span>AUC 0.9396</span>
-							</div>
-							<svg viewBox="0 0 240 110" class="h-[110px] w-full" aria-hidden="true">
-								<line x1="0" y1="108" x2="240" y2="2" stroke="rgba(255,255,255,0.18)" stroke-dasharray="3 3" stroke-width="1" />
-								<path
-									d="M 0 108 C 6 42, 22 14, 72 8 C 122 3, 182 2, 240 2"
-									fill="none"
-									stroke="var(--ink-text)"
-									stroke-width="2"
-								/>
-								<circle cx="24" cy="24" r="3.5" fill="var(--ink-text)" />
-							</svg>
+				{#key displayedProject}
+					<div class="specimen-reveal">
+						<div
+							class="mb-6 flex items-center justify-between border-b border-[var(--ink-line)] pb-4"
+						>
+							<span class="font-mono-tech text-[12px] text-[var(--ink-muted)]" dir="ltr">
+								SPECIMEN / {projects.find((p) => p.id === displayedProject)?.num}
+							</span>
+							<span class="font-mono-tech text-[12px] text-[var(--ink-text)]" dir="ltr">
+								{displayedProject.toUpperCase()}
+							</span>
 						</div>
 
-						<!-- Environmental Layer Selector -->
-						<div>
-							<div class="flex flex-wrap gap-x-4 gap-y-2 border-b border-[var(--ink-line)] pb-3" role="group" aria-label="Environmental data layers">
-								{#each fireLayers as layer}
+						{#if displayedProject === 'wildfire'}
+							<div class="flex flex-col gap-6">
+								<dl
+									class="divide-y divide-[var(--ink-line)] border-y border-[var(--ink-line)] text-[14px]"
+								>
+									<div class="flex items-center justify-between py-2.5">
+										<dt class="text-[var(--ink-secondary)]">Dataset size</dt>
+										<dd class="font-mono-tech text-[var(--ink-text)]" dir="ltr">30,000 records</dd>
+									</div>
+									<div class="flex items-center justify-between py-2.5">
+										<dt class="text-[var(--ink-secondary)]">Test accuracy</dt>
+										<dd class="font-mono-tech text-[var(--ink-text)]" dir="ltr">86.35%</dd>
+									</div>
+									<div class="flex items-center justify-between py-2.5">
+										<dt class="text-[var(--ink-secondary)]">Fire recall</dt>
+										<dd class="font-mono-tech font-medium text-[var(--ink-text)]" dir="ltr">
+											89.82%
+										</dd>
+									</div>
+									<div class="flex items-center justify-between py-2.5">
+										<dt class="text-[var(--ink-secondary)]">F1-score</dt>
+										<dd class="font-mono-tech text-[var(--ink-text)]" dir="ltr">86.80%</dd>
+									</div>
+									<div class="flex items-center justify-between py-2.5">
+										<dt class="text-[var(--ink-secondary)]">ROC-AUC</dt>
+										<dd class="font-mono-tech text-[var(--ink-text)]" dir="ltr">0.9396</dd>
+									</div>
+								</dl>
+
+								<div class="border border-[var(--ink-line)] bg-[var(--ink-surface)] p-4">
+									<div
+										class="font-mono-tech mb-2 flex justify-between text-[11px] text-[var(--ink-muted)]"
+										dir="ltr"
+									>
+										<span>ROC CURVE</span>
+										<span>AUC 0.9396</span>
+									</div>
+									<svg viewBox="0 0 240 110" class="h-[110px] w-full" aria-hidden="true">
+										<line
+											x1="0"
+											y1="108"
+											x2="240"
+											y2="2"
+											stroke="rgba(255,255,255,0.18)"
+											stroke-dasharray="3 3"
+											stroke-width="1"
+										/>
+										<path
+											class="roc-path-draw"
+											d="M 0 108 C 6 42, 22 14, 72 8 C 122 3, 182 2, 240 2"
+											fill="none"
+											stroke="var(--ink-text)"
+											stroke-width="2"
+										/>
+										<circle class="roc-dot-pop" cx="24" cy="24" r="3.5" fill="var(--ink-text)" />
+									</svg>
+								</div>
+
+								<div>
+									<div
+										class="flex flex-wrap gap-x-4 gap-y-2 border-b border-[var(--ink-line)] pb-3"
+										role="group"
+										aria-label="Environmental data layers"
+									>
+										{#each fireLayers as layer}
+											<button
+												type="button"
+												aria-pressed={activeFireLayer === layer.id}
+												onclick={() => (activeFireLayer = layer.id)}
+												class={[
+													'font-mono-tech cursor-pointer border-b pb-0.5 text-[12px] transition-colors duration-200',
+													activeFireLayer === layer.id
+														? 'border-[var(--ink-text)] text-[var(--ink-text)]'
+														: 'border-transparent text-[var(--ink-muted)] hover:text-[var(--ink-text)]'
+												]}
+											>
+												{layer.label}
+											</button>
+										{/each}
+									</div>
+									{#key activeFireLayer}
+										<div class="specimen-reveal">
+											<p class="font-mono-tech mt-3 text-[12px] text-[var(--ink-text)]" dir="ltr">
+												{activeLayerData.source}
+											</p>
+											<p class="mt-1.5 text-[14px] leading-relaxed text-[var(--ink-secondary)]">
+												{activeLayerData.detail}
+											</p>
+										</div>
+									{/key}
+								</div>
+							</div>
+						{:else if displayedProject === 'fastpdf'}
+							<div class="flex flex-col gap-5">
+								<div
+									class="flex gap-5 border-b border-[var(--ink-line)] pb-3"
+									role="tablist"
+									aria-label="FastPDF runtime examples"
+								>
 									<button
 										type="button"
-										aria-pressed={activeFireLayer === layer.id}
-										onclick={() => (activeFireLayer = layer.id)}
+										role="tab"
+										aria-selected={activePdfTab === 'browser'}
+										onclick={() => (activePdfTab = 'browser')}
 										class={[
-											'font-mono-tech cursor-pointer border-b pb-0.5 text-[12px] transition-colors',
-											activeFireLayer === layer.id
+											'font-mono-tech cursor-pointer border-b pb-0.5 text-[12px] transition-colors duration-200',
+											activePdfTab === 'browser'
 												? 'border-[var(--ink-text)] text-[var(--ink-text)]'
 												: 'border-transparent text-[var(--ink-muted)] hover:text-[var(--ink-text)]'
 										]}
 									>
-										{layer.label}
+										Browser (WASM)
 									</button>
-								{/each}
-							</div>
-							<p class="font-mono-tech mt-3 text-[12px] text-[var(--ink-text)]" dir="ltr">
-								{activeLayerData.source}
-							</p>
-							<p class="mt-1.5 text-[14px] leading-relaxed text-[var(--ink-secondary)]">
-								{activeLayerData.detail}
-							</p>
-						</div>
-					</div>
-				{:else if activeProject === 'fastpdf'}
-					<div class="flex flex-col gap-5">
-						<div class="flex gap-5 border-b border-[var(--ink-line)] pb-3" role="tablist" aria-label="FastPDF runtime examples">
-							<button
-								type="button"
-								role="tab"
-								aria-selected={activePdfTab === 'browser'}
-								onclick={() => (activePdfTab = 'browser')}
-								class={[
-									'font-mono-tech cursor-pointer border-b pb-0.5 text-[12px]',
-									activePdfTab === 'browser'
-										? 'border-[var(--ink-text)] text-[var(--ink-text)]'
-										: 'border-transparent text-[var(--ink-muted)] hover:text-[var(--ink-text)]'
-								]}
-							>
-								Browser (WASM)
-							</button>
-							<button
-								type="button"
-								role="tab"
-								aria-selected={activePdfTab === 'node'}
-								onclick={() => (activePdfTab = 'node')}
-								class={[
-									'font-mono-tech cursor-pointer border-b pb-0.5 text-[12px]',
-									activePdfTab === 'node'
-										? 'border-[var(--ink-text)] text-[var(--ink-text)]'
-										: 'border-transparent text-[var(--ink-muted)] hover:text-[var(--ink-text)]'
-								]}
-							>
-								Node.js
-							</button>
-						</div>
-
-						<div dir="ltr" class="overflow-x-auto border border-[var(--ink-line)] bg-[var(--ink-surface)] p-4 text-left">
-							<pre class="font-mono-tech m-0 text-[12.5px] leading-[1.7] text-[var(--ink-text)]"><code>{activePdfTab === 'browser' ? fastPdfCodeBrowser : fastPdfCodeNode}</code></pre>
-						</div>
-
-						<dl class="grid grid-cols-2 gap-x-4 gap-y-2 border-t border-[var(--ink-line)] pt-4 text-[13px]">
-							<div class="text-[var(--ink-secondary)]">Rendering</div>
-							<div class="text-[var(--ink-secondary)]">Text selection</div>
-							<div class="text-[var(--ink-secondary)]">Full-text search</div>
-							<div class="text-[var(--ink-secondary)]">Annotations</div>
-							<div class="text-[var(--ink-secondary)]">Bookmarks</div>
-							<div class="text-[var(--ink-secondary)]">Forms &amp; metadata</div>
-						</dl>
-					</div>
-				{:else if activeProject === 'novaijournal'}
-					<div class="flex flex-col gap-5">
-						<div class="border-b border-[var(--ink-line)] pb-4">
-							<div class="font-mono-tech text-[12px] text-[var(--ink-muted)]" dir="ltr">
-								novaijournal.com
-							</div>
-							<div class="mt-1 text-[18px] font-medium text-[var(--ink-text)]">
-								Multi-tenant publishing workflow
-							</div>
-						</div>
-						<ol class="divide-y divide-[var(--ink-line)] border-b border-[var(--ink-line)] text-[14px]">
-							<li class="flex items-center justify-between py-3">
-								<span class="text-[var(--ink-text)]">Manuscript submission</span>
-								<span class="font-mono-tech text-[12px] text-[var(--ink-muted)]" dir="ltr">01</span>
-							</li>
-							<li class="flex items-center justify-between py-3">
-								<span class="text-[var(--ink-text)]">Peer review assignments</span>
-								<span class="font-mono-tech text-[12px] text-[var(--ink-muted)]" dir="ltr">02</span>
-							</li>
-							<li class="flex items-center justify-between py-3">
-								<span class="text-[var(--ink-text)]">Editorial decisions</span>
-								<span class="font-mono-tech text-[12px] text-[var(--ink-muted)]" dir="ltr">03</span>
-							</li>
-							<li class="flex items-center justify-between py-3">
-								<span class="text-[var(--ink-text)]">Journal publication</span>
-								<span class="font-mono-tech text-[12px] font-medium text-[var(--ink-text)]" dir="ltr">04</span>
-							</li>
-						</ol>
-						<p class="font-mono-tech text-[12px] text-[var(--ink-muted)]" dir="ltr">
-							React · TypeScript · Node.js/Express · Supabase
-						</p>
-					</div>
-				{:else if activeProject === 'diwan'}
-					<div class="flex flex-col gap-5">
-						<dl class="divide-y divide-[var(--ink-line)] border-y border-[var(--ink-line)] text-[14px]">
-							<div class="flex items-center justify-between py-2.5">
-								<dt class="text-[var(--ink-secondary)]">Formats</dt>
-								<dd class="font-mono-tech text-[var(--ink-text)]" dir="ltr">PDF · Markdown · EPUB</dd>
-							</div>
-							<div class="flex items-center justify-between py-2.5">
-								<dt class="text-[var(--ink-secondary)]">Accounts</dt>
-								<dd class="font-mono-tech text-[var(--ink-text)]">None required</dd>
-							</div>
-							<div class="flex items-center justify-between py-2.5">
-								<dt class="text-[var(--ink-secondary)]">Telemetry</dt>
-								<dd class="font-mono-tech font-medium text-[var(--ink-text)]">Zero</dd>
-							</div>
-							<div class="flex items-center justify-between py-2.5">
-								<dt class="text-[var(--ink-secondary)]">Translation</dt>
-								<dd class="font-mono-tech text-[var(--ink-text)]" dir="ltr">Offline OPUS-MT</dd>
-							</div>
-						</dl>
-						<div class="border-s-2 border-[var(--ink-text)] bg-[var(--ink-surface)] p-4">
-							<p class="text-[14px] leading-relaxed text-[var(--ink-secondary)]">
-								Highlights, notes, ink, and shapes are written directly into the PDF file so every
-								annotation opens in standard readers.
-							</p>
-						</div>
-					</div>
-				{:else if activeProject === 'lutof'}
-					<div class="flex flex-col gap-5">
-						<div class="flex flex-wrap items-center justify-between gap-2 border-b border-[var(--ink-line)] pb-3">
-							<div class="flex flex-wrap gap-4" role="group" aria-label="LUT presets">
-								{#each lutPresets as preset}
 									<button
 										type="button"
-										aria-pressed={lutPreset === preset.id}
-										onclick={() => (lutPreset = preset.id)}
+										role="tab"
+										aria-selected={activePdfTab === 'node'}
+										onclick={() => (activePdfTab = 'node')}
 										class={[
-											'font-mono-tech cursor-pointer border-b pb-0.5 text-[12px]',
-											lutPreset === preset.id
+											'font-mono-tech cursor-pointer border-b pb-0.5 text-[12px] transition-colors duration-200',
+											activePdfTab === 'node'
 												? 'border-[var(--ink-text)] text-[var(--ink-text)]'
 												: 'border-transparent text-[var(--ink-muted)] hover:text-[var(--ink-text)]'
 										]}
 									>
-										{preset.label}
+										Node.js
 									</button>
-								{/each}
+								</div>
+
+								{#key activePdfTab}
+									<div
+										dir="ltr"
+										class="specimen-reveal overflow-x-auto border border-[var(--ink-line)] bg-[var(--ink-surface)] p-4 text-left"
+									>
+										<pre class="font-mono-tech m-0 text-[12.5px] leading-[1.7] text-[var(--ink-text)]"><code>{activePdfTab === 'browser' ? fastPdfCodeBrowser : fastPdfCodeNode}</code></pre>
+									</div>
+								{/key}
+
+								<dl
+									class="grid grid-cols-2 gap-x-4 gap-y-2 border-t border-[var(--ink-line)] pt-4 text-[13px]"
+								>
+									<div class="text-[var(--ink-secondary)]">Rendering</div>
+									<div class="text-[var(--ink-secondary)]">Text selection</div>
+									<div class="text-[var(--ink-secondary)]">Full-text search</div>
+									<div class="text-[var(--ink-secondary)]">Annotations</div>
+									<div class="text-[var(--ink-secondary)]">Bookmarks</div>
+									<div class="text-[var(--ink-secondary)]">Forms &amp; metadata</div>
+								</dl>
 							</div>
-							<span class="font-mono-tech text-[11px] text-[var(--ink-muted)]" dir="ltr">
-								{activeLut.domain}
-							</span>
-						</div>
+						{:else if displayedProject === 'novaijournal'}
+							<div class="flex flex-col gap-5">
+								<div class="border-b border-[var(--ink-line)] pb-4">
+									<div class="font-mono-tech text-[12px] text-[var(--ink-muted)]" dir="ltr">
+										novaijournal.com
+									</div>
+									<div class="mt-1 text-[18px] font-medium text-[var(--ink-text)]">
+										Multi-tenant publishing workflow
+									</div>
+								</div>
+								<ol
+									class="divide-y divide-[var(--ink-line)] border-b border-[var(--ink-line)] text-[14px]"
+								>
+									<li class="flex items-center justify-between py-3">
+										<span class="text-[var(--ink-text)]">Manuscript submission</span>
+										<span class="font-mono-tech text-[12px] text-[var(--ink-muted)]" dir="ltr">
+											01
+										</span>
+									</li>
+									<li class="flex items-center justify-between py-3">
+										<span class="text-[var(--ink-text)]">Peer review assignments</span>
+										<span class="font-mono-tech text-[12px] text-[var(--ink-muted)]" dir="ltr">
+											02
+										</span>
+									</li>
+									<li class="flex items-center justify-between py-3">
+										<span class="text-[var(--ink-text)]">Editorial decisions</span>
+										<span class="font-mono-tech text-[12px] text-[var(--ink-muted)]" dir="ltr">
+											03
+										</span>
+									</li>
+									<li class="flex items-center justify-between py-3">
+										<span class="text-[var(--ink-text)]">Journal publication</span>
+										<span
+											class="font-mono-tech text-[12px] font-medium text-[var(--ink-text)]"
+											dir="ltr"
+										>
+											04
+										</span>
+									</li>
+								</ol>
+								<p class="font-mono-tech text-[12px] text-[var(--ink-muted)]" dir="ltr">
+									React · TypeScript · Node.js/Express · Supabase
+								</p>
+							</div>
+						{:else if displayedProject === 'diwan'}
+							<div class="flex flex-col gap-5">
+								<dl
+									class="divide-y divide-[var(--ink-line)] border-y border-[var(--ink-line)] text-[14px]"
+								>
+									<div class="flex items-center justify-between py-2.5">
+										<dt class="text-[var(--ink-secondary)]">Formats</dt>
+										<dd class="font-mono-tech text-[var(--ink-text)]" dir="ltr">
+											PDF · Markdown · EPUB
+										</dd>
+									</div>
+									<div class="flex items-center justify-between py-2.5">
+										<dt class="text-[var(--ink-secondary)]">Accounts</dt>
+										<dd class="font-mono-tech text-[var(--ink-text)]">None required</dd>
+									</div>
+									<div class="flex items-center justify-between py-2.5">
+										<dt class="text-[var(--ink-secondary)]">Telemetry</dt>
+										<dd class="font-mono-tech font-medium text-[var(--ink-text)]">Zero</dd>
+									</div>
+									<div class="flex items-center justify-between py-2.5">
+										<dt class="text-[var(--ink-secondary)]">Translation</dt>
+										<dd class="font-mono-tech text-[var(--ink-text)]" dir="ltr">Offline OPUS-MT</dd>
+									</div>
+								</dl>
+								<div class="border-s-2 border-[var(--ink-text)] bg-[var(--ink-surface)] p-4">
+									<p class="text-[14px] leading-relaxed text-[var(--ink-secondary)]">
+										Highlights, notes, ink, and shapes are written directly into the PDF file so
+										every annotation opens in standard readers.
+									</p>
+								</div>
+							</div>
+						{:else if displayedProject === 'lutof'}
+							<div class="flex flex-col gap-5">
+								<div
+									class="flex flex-wrap items-center justify-between gap-2 border-b border-[var(--ink-line)] pb-3"
+								>
+									<div class="flex flex-wrap gap-4" role="group" aria-label="LUT presets">
+										{#each lutPresets as preset}
+											<button
+												type="button"
+												aria-pressed={lutPreset === preset.id}
+												onclick={() => (lutPreset = preset.id)}
+												class={[
+													'font-mono-tech cursor-pointer border-b pb-0.5 text-[12px] transition-colors duration-200',
+													lutPreset === preset.id
+														? 'border-[var(--ink-text)] text-[var(--ink-text)]'
+														: 'border-transparent text-[var(--ink-muted)] hover:text-[var(--ink-text)]'
+												]}
+											>
+												{preset.label}
+											</button>
+										{/each}
+									</div>
+									<span class="font-mono-tech text-[11px] text-[var(--ink-muted)]" dir="ltr">
+										{activeLut.domain}
+									</span>
+								</div>
 
-						<!-- Interactive Split-Curtain Color Comparison -->
-						<div class="relative h-28 w-full overflow-hidden border border-[var(--ink-line)]" dir="ltr">
-							<!-- Raw neutral log base -->
-							<div
-								class="absolute inset-0"
-								style="background: linear-gradient(90deg, #161616 0%, #5e5e5e 42%, #9a9a9a 74%, #d6d6d6 100%);"
-							></div>
-							<!-- Graded .cube LUT overlay clipped to split slider -->
-							<div
-								class="absolute inset-0"
-								style="background: {activeLut.gradient}; clip-path: inset(0 {100 - lutSplit}% 0 0);"
-							></div>
-							<div
-								class="absolute inset-y-0 w-[2px] bg-[var(--ink-text)]"
-								style="left: {lutSplit}%;"
-								aria-hidden="true"
-							></div>
-							<span class="font-mono-tech absolute start-2 top-2 bg-[var(--ink-bg)]/80 px-1.5 py-0.5 text-[11px] text-[var(--ink-text)]">
-								LUT
-							</span>
-							<span class="font-mono-tech absolute end-2 top-2 bg-[var(--ink-bg)]/80 px-1.5 py-0.5 text-[11px] text-[var(--ink-secondary)]">
-								LOG
-							</span>
-						</div>
+								<div
+									class="relative h-28 w-full overflow-hidden border border-[var(--ink-line)]"
+									dir="ltr"
+								>
+									<div
+										class="absolute inset-0"
+										style="background: linear-gradient(90deg, #161616 0%, #5e5e5e 42%, #9a9a9a 74%, #d6d6d6 100%);"
+									></div>
+									<div
+										class="absolute inset-0 transition-[background] duration-200"
+										style="background: {activeLut.gradient}; clip-path: inset(0 {100 - lutSplit}% 0 0);"
+									></div>
+									<div
+										class="absolute inset-y-0 w-[2px] bg-[var(--ink-text)]"
+										style="left: {lutSplit}%;"
+										aria-hidden="true"
+									></div>
+									<span
+										class="font-mono-tech absolute start-2 top-2 bg-[var(--ink-bg)]/80 px-1.5 py-0.5 text-[11px] text-[var(--ink-text)]"
+									>
+										LUT
+									</span>
+									<span
+										class="font-mono-tech absolute end-2 top-2 bg-[var(--ink-bg)]/80 px-1.5 py-0.5 text-[11px] text-[var(--ink-secondary)]"
+									>
+										LOG
+									</span>
+								</div>
 
-						<div class="flex items-center gap-4">
-							<label for="lut-split-range" class="font-mono-tech text-[12px] text-[var(--ink-muted)]">
-								Split
-							</label>
-							<input
-								id="lut-split-range"
-								type="range"
-								min="0"
-								max="100"
-								bind:value={lutSplit}
-								class="h-[2px] w-full cursor-pointer appearance-none bg-[var(--ink-line-strong)] accent-[var(--ink-text)]"
-							/>
-							<span class="font-mono-tech w-10 text-end text-[12px] text-[var(--ink-text)]" dir="ltr">
-								{lutSplit}%
-							</span>
-						</div>
+								<div class="flex items-center gap-4">
+									<label
+										for="lut-split-range"
+										class="font-mono-tech text-[12px] text-[var(--ink-muted)]"
+									>
+										Split
+									</label>
+									<input
+										id="lut-split-range"
+										type="range"
+										min="0"
+										max="100"
+										bind:value={lutSplit}
+										class="h-[2px] w-full cursor-pointer appearance-none bg-[var(--ink-line-strong)] accent-[var(--ink-text)]"
+									/>
+									<span
+										class="font-mono-tech w-10 text-end text-[12px] text-[var(--ink-text)]"
+										dir="ltr"
+									>
+										{lutSplit}%
+									</span>
+								</div>
 
-						<svg viewBox="0 0 240 80" class="h-[80px] w-full border border-[var(--ink-line)] bg-[var(--ink-surface)] p-2" aria-hidden="true">
-							<line x1="0" y1="78" x2="240" y2="2" stroke="rgba(255,255,255,0.2)" stroke-width="1" />
-							<path d={activeLut.curve} fill="none" stroke="var(--ink-text)" stroke-width="2" />
-						</svg>
+								<svg
+									viewBox="0 0 240 80"
+									class="h-[80px] w-full border border-[var(--ink-line)] bg-[var(--ink-surface)] p-2"
+									aria-hidden="true"
+								>
+									<line
+										x1="0"
+										y1="78"
+										x2="240"
+										y2="2"
+										stroke="rgba(255,255,255,0.2)"
+										stroke-width="1"
+									/>
+									<path
+										d={activeLut.curve}
+										fill="none"
+										stroke="var(--ink-text)"
+										stroke-width="2"
+										style="transition: d 240ms var(--ease-out-expo);"
+									/>
+								</svg>
+							</div>
+						{:else}
+							<dl
+								class="divide-y divide-[var(--ink-line)] border-y border-[var(--ink-line)] text-[14px]"
+							>
+								<div class="py-3">
+									<dt class="font-medium text-[var(--ink-text)]">LiveCSS plugin</dt>
+									<dd class="font-mono-tech mt-1 text-[12px] text-[var(--ink-muted)]" dir="ltr">
+										RISEXELLENCE YAZILIM · 2025 · PHP / JS / Bricks
+									</dd>
+								</div>
+								<div class="py-3">
+									<dt class="font-medium text-[var(--ink-text)]">
+										Client websites &amp; data structures
+									</dt>
+									<dd class="font-mono-tech mt-1 text-[12px] text-[var(--ink-muted)]" dir="ltr">
+										Bricks Builder · Elementor Pro · ACF
+									</dd>
+								</div>
+								<div class="py-3">
+									<dt class="font-medium text-[var(--ink-text)]">Custom extension concepts</dt>
+									<dd class="font-mono-tech mt-1 text-[12px] text-[var(--ink-muted)]">
+										Animation, media/CDN workflows, text rendering
+									</dd>
+								</div>
+							</dl>
+						{/if}
 					</div>
-				{:else}
-					<dl class="divide-y divide-[var(--ink-line)] border-y border-[var(--ink-line)] text-[14px]">
-						<div class="py-3">
-							<dt class="font-medium text-[var(--ink-text)]">LiveCSS plugin</dt>
-							<dd class="font-mono-tech mt-1 text-[12px] text-[var(--ink-muted)]" dir="ltr">
-								RISEXELLENCE YAZILIM · 2025 · PHP / JS / Bricks
-							</dd>
-						</div>
-						<div class="py-3">
-							<dt class="font-medium text-[var(--ink-text)]">Client websites &amp; data structures</dt>
-							<dd class="font-mono-tech mt-1 text-[12px] text-[var(--ink-muted)]" dir="ltr">
-								Bricks Builder · Elementor Pro · ACF
-							</dd>
-						</div>
-						<div class="py-3">
-							<dt class="font-medium text-[var(--ink-text)]">Custom extension concepts</dt>
-							<dd class="font-mono-tech mt-1 text-[12px] text-[var(--ink-muted)]">
-								Animation, media/CDN workflows, text rendering
-							</dd>
-						</div>
-					</dl>
-				{/if}
+				{/key}
 			</aside>
 		</div>
 	</div>

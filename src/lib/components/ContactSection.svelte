@@ -94,10 +94,30 @@
 						<button
 							type="button"
 							onclick={copyEmail}
-							class="font-mono-tech min-h-[38px] cursor-pointer border border-[var(--ink-line-strong)] px-3 text-[12px] text-[var(--ink-secondary)] transition-colors hover:border-[var(--ink-text)] hover:text-[var(--ink-text)]"
+							class="font-mono-tech inline-flex min-h-[38px] min-w-[78px] cursor-pointer items-center justify-center gap-1.5 border border-[var(--ink-line-strong)] px-3 text-[12px] text-[var(--ink-secondary)] transition-colors duration-150 hover:border-[var(--ink-text)] hover:text-[var(--ink-text)]"
 							aria-label="Copy email address"
+							aria-live="polite"
 						>
-							{copiedEmail ? 'Copied' : 'Copy'}
+							{#if copiedEmail}
+								<svg
+									class="h-3.5 w-3.5 text-[var(--ink-text)]"
+									viewBox="0 0 16 16"
+									fill="none"
+									stroke="currentColor"
+									stroke-width="1.8"
+									aria-hidden="true"
+								>
+									<path
+										class="check-draw"
+										d="M3 8.5l3 3 7-7"
+										stroke-linecap="round"
+										stroke-linejoin="round"
+									/>
+								</svg>
+								<span class="text-[var(--ink-text)]">Copied</span>
+							{:else}
+								<span>Copy</span>
+							{/if}
 						</button>
 					</div>
 
@@ -127,7 +147,7 @@
 					method="POST"
 					onsubmit={handleSubmit}
 				>
-					<div class="border-b border-[var(--ink-line-strong)] pb-2 focus-within:border-[var(--ink-text)]">
+					<div class="field-wrap border-b border-[var(--ink-line-strong)] pb-2">
 						<label
 							for="contact-name"
 							class="font-mono-tech mb-2 block text-[12px] text-[var(--ink-muted)]"
@@ -143,9 +163,10 @@
 							placeholder="Full name"
 							class="min-h-[48px] w-full border-none bg-transparent px-0 text-[18px] text-[var(--ink-text)] placeholder:text-[var(--ink-muted)]/60 focus:ring-0"
 						/>
+						<span class="field-line" aria-hidden="true"></span>
 					</div>
 
-					<div class="border-b border-[var(--ink-line-strong)] pb-2 focus-within:border-[var(--ink-text)]">
+					<div class="field-wrap border-b border-[var(--ink-line-strong)] pb-2">
 						<label
 							for="contact-email"
 							class="font-mono-tech mb-2 block text-[12px] text-[var(--ink-muted)]"
@@ -162,9 +183,10 @@
 							placeholder="name@company.com"
 							class="min-h-[48px] w-full border-none bg-transparent px-0 text-[18px] text-[var(--ink-text)] placeholder:text-[var(--ink-muted)]/60 focus:ring-0"
 						/>
+						<span class="field-line" aria-hidden="true"></span>
 					</div>
 
-					<div class="border-b border-[var(--ink-line-strong)] pb-2 focus-within:border-[var(--ink-text)] sm:col-span-2">
+					<div class="field-wrap border-b border-[var(--ink-line-strong)] pb-2 sm:col-span-2">
 						<label
 							for="contact-message"
 							class="font-mono-tech mb-2 block text-[12px] text-[var(--ink-muted)]"
@@ -179,6 +201,7 @@
 							placeholder="Share details about the role, project scope, or timeline."
 							class="w-full resize-y border-none bg-transparent px-0 py-2 text-[18px] leading-relaxed text-[var(--ink-text)] placeholder:text-[var(--ink-muted)]/60 focus:ring-0"
 						></textarea>
+						<span class="field-line" aria-hidden="true"></span>
 					</div>
 
 					{#if turnstileSiteKey}
@@ -202,17 +225,19 @@
 							class="btn-block w-full sm:w-auto"
 							disabled={!turnstileVerified}
 						>
-							<span>Send message</span>
-							<svg
-								class="m-arrow h-4 w-4"
-								viewBox="0 0 16 16"
-								fill="none"
-								stroke="currentColor"
-								stroke-width="1.6"
-								aria-hidden="true"
-							>
-								<path d="M3 8h10M9 4l4 4-4 4" stroke-linecap="round" stroke-linejoin="round" />
-							</svg>
+							<span class="btn-inner">
+								<span>Send message</span>
+								<svg
+									class="m-arrow h-4 w-4"
+									viewBox="0 0 16 16"
+									fill="none"
+									stroke="currentColor"
+									stroke-width="1.6"
+									aria-hidden="true"
+								>
+									<path d="M3 8h10M9 4l4 4-4 4" stroke-linecap="round" stroke-linejoin="round" />
+								</svg>
+							</span>
 						</button>
 
 						<p class="font-mono-tech text-[12px] text-[var(--ink-muted)]" role="status">
