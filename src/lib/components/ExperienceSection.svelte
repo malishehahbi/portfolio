@@ -1,11 +1,25 @@
 <script lang="ts">
-	const experiences = [
+	const experiences: {
+		period: string;
+		role: string;
+		org: string;
+		orgHref?: string;
+		summary: string;
+	}[] = [
 		{
 			period: '2026–',
 			role: 'Software Engineer',
 			org: 'Poltem Akademi',
 			summary:
 				'Software engineer on the team building novaijournal.com, a multi-tenant academic journal publishing and peer-review platform covering submission, review, editorial decisions, and publication (React, TypeScript, Node.js/Express, Supabase). Developed the Poltem Akademi website and conducted R&D for the Poltem Anket platform.'
+		},
+		{
+			period: 'Present',
+			role: 'Founder & Engineer',
+			org: 'neorw',
+			orgHref: 'https://neorw.com',
+			summary:
+				'Independent software studio shipping single-purpose desktop and web tools: Diwan, Argo, Lutof, and Foldora, alongside pipeline releases BarDesk (native barcode studio with AI MCP server) and WooKit (headless SvelteKit WooCommerce storefront engine).'
 		},
 		{
 			period: '2025',
@@ -63,7 +77,20 @@
 						<h3 class="font-display text-[22px] font-medium leading-tight tracking-[-0.02em] text-[var(--paper-text)]">
 							{exp.role}
 						</h3>
-						<p class="mt-1 text-[14px] font-medium text-[var(--paper-secondary)]">{exp.org}</p>
+						{#if exp.orgHref}
+							<a
+								href={exp.orgHref}
+								target="_blank"
+								rel="noopener noreferrer"
+								class="link-editorial mt-1 inline-flex text-[14px] font-medium text-[var(--paper-text)]"
+								dir="ltr"
+							>
+								<span>{exp.org}</span>
+								<span aria-hidden="true">↗</span>
+							</a>
+						{:else}
+							<p class="mt-1 text-[14px] font-medium text-[var(--paper-secondary)]">{exp.org}</p>
+						{/if}
 					</div>
 					<p class="max-w-[54ch] text-[15px] leading-relaxed text-[var(--paper-secondary)] lg:col-span-5">
 						{exp.summary}

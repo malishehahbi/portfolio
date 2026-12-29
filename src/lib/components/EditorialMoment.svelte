@@ -107,13 +107,31 @@
 			<div class="flex flex-col justify-between gap-10 lg:col-span-7">
 				<p class="max-w-[54ch] text-[clamp(1.0625rem,1.8vw,1.35rem)] leading-[1.55] text-[var(--ink-secondary)]">
 					Currently on the software engineering team at Poltem Akademi building academic publishing
-					infrastructure, while developing an open-source Rust and WebAssembly PDF engine, a
-					local-first desktop document reader, and a color-management tool for colorists. Completed
-					a Türkiye-wide wildfire risk prediction system integrating satellite data, machine
-					learning, REST APIs, interactive mapping, and an LLM assistant.
+					infrastructure, while running neorw (neorw.com), an independent studio shipping
+					single-purpose desktop and web tools including Diwan, Argo, Lutof, Foldora, BarDesk, and
+					WooKit, alongside an open-source Rust and WebAssembly PDF engine and a Türkiye-wide
+					wildfire risk prediction system.
 				</p>
 
 				<dl class="divide-y divide-[var(--ink-line)] border-y border-[var(--ink-line)] text-[15px]">
+					<div class="grid grid-cols-1 gap-1 py-4 sm:grid-cols-3 sm:gap-4">
+						<dt class="font-mono-tech text-[12px] text-[var(--ink-muted)]">Studio</dt>
+						<dd class="flex flex-wrap items-baseline gap-x-4 gap-y-1 text-[var(--ink-text)] sm:col-span-2">
+							<a
+								href="https://neorw.com"
+								target="_blank"
+								rel="noopener noreferrer"
+								class="link-editorial font-mono-tech text-[13px] font-medium text-[var(--ink-text)]"
+								dir="ltr"
+							>
+								<span>neorw.com</span>
+								<span aria-hidden="true">↗</span>
+							</a>
+							<span class="text-[14px] text-[var(--ink-secondary)]" dir="ltr">
+								Diwan · Argo · Lutof · Foldora · BarDesk · WooKit
+							</span>
+						</dd>
+					</div>
 					<div class="grid grid-cols-1 gap-1 py-4 sm:grid-cols-3 sm:gap-4">
 						<dt class="font-mono-tech text-[12px] text-[var(--ink-muted)]">Location</dt>
 						<dd class="text-[var(--ink-text)] sm:col-span-2">Karabük, Türkiye</dd>

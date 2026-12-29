@@ -20,6 +20,15 @@
 			<nav class="flex flex-wrap items-center gap-x-8 gap-y-2 text-[14px]" aria-label="Footer links">
 				<a
 					class="link-editorial min-h-[44px] text-[var(--ink-secondary)] hover:text-[var(--ink-text)]"
+					href="https://neorw.com"
+					target="_blank"
+					rel="noopener noreferrer"
+					dir="ltr"
+				>
+					neorw.com
+				</a>
+				<a
+					class="link-editorial min-h-[44px] text-[var(--ink-secondary)] hover:text-[var(--ink-text)]"
 					href="https://github.com/malishehahbi"
 					target="_blank"
 					rel="noopener noreferrer"

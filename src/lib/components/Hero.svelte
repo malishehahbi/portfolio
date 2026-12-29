@@ -72,10 +72,20 @@
 			style="--hero-delay: 40ms"
 		>
 			<div
-				class="hero-fade flex flex-col gap-1 text-[13px] leading-snug sm:flex-row sm:items-center sm:gap-5"
+				class="hero-fade flex flex-col gap-1 text-[13px] leading-snug sm:flex-row sm:flex-wrap sm:items-center sm:gap-x-4 sm:gap-y-1"
 				style="--hero-delay: 60ms"
 			>
 				<span class="font-medium text-[var(--ink-text)]">Software Engineer, Poltem Akademi</span>
+				<span class="hidden text-[var(--ink-muted)] sm:inline" aria-hidden="true">/</span>
+				<a
+					href="https://neorw.com"
+					target="_blank"
+					rel="noopener noreferrer"
+					class="link-editorial text-[var(--ink-secondary)] hover:text-[var(--ink-text)]"
+				>
+					<span>Founder, neorw</span>
+					<span aria-hidden="true">↗</span>
+				</a>
 				<span class="hidden text-[var(--ink-muted)] sm:inline" aria-hidden="true">/</span>
 				<span class="font-mono-tech text-[12px] text-[var(--ink-secondary)]">Karabük, Türkiye</span>
 			</div>
