@@ -1669,7 +1669,7 @@ msgstr "Rainfall deficit, temperature, and humidity fused into the real-time Fla
 msgid "Selected work"
 msgstr "Selected work"
 
-#. 0: projects.find((p) => p.id === activeProject)?.num
+#. 0: projects.find((p) => p.id === displayedProject)?.num
 #: src/lib/components/ProjectsSection.svelte
 msgid "SPECIMEN / {0}"
 msgstr "SPECIMEN / {0}"
