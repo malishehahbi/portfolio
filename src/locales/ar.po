@@ -675,9 +675,6 @@ msgstr ""
 #~ msgid "mohamada.li"
 #~ msgstr ""
 
-#~ msgid "Built and hosted on GitHub Pages."
-#~ msgstr ""
-
 #~ msgid "Let's build it"
 #~ msgstr ""
 

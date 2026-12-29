@@ -8,8 +8,7 @@ Personal portfolio website for Mohamad Ali, built with SvelteKit. The site prese
 - Localized routes for English and Arabic
 - RTL support for Arabic pages
 - Project, skills, experience, vision, and contact sections
-- Static build output for GitHub Pages
-- GitHub Actions deployment workflow
+- Static build output for Cloudflare Pages
 
 ## Tech stack
 
@@ -18,7 +17,7 @@ Personal portfolio website for Mohamad Ali, built with SvelteKit. The site prese
 - [TypeScript](https://www.typescriptlang.org/)
 - [Tailwind CSS](https://tailwindcss.com/)
 - [Wuchale](https://wuchale.dev/) for localization
-- GitHub Pages for deployment
+- Cloudflare Pages for deployment
 
 ## Getting started
 
@@ -63,15 +62,10 @@ Locale configuration lives in `wuchale.config.js` and `src/locales/data.js`. Tra
 
 ## Deployment
 
-The site is configured as a static SvelteKit app and deploys to GitHub Pages through `.github/workflows/deploy.yml`.
+The site is configured as a static SvelteKit app using `@sveltejs/adapter-static` and deploys to Cloudflare Pages.
 
-The SvelteKit base path is set in `svelte.config.js`:
-
-```js
-base: '/portfolio'
-```
-
-Change this value if the repository name or hosting path changes.
+- Build command: `npm run build`
+- Build output directory: `build`
 
 ## Project structure
 
@@ -93,9 +87,6 @@ src/
     +layout.ts
 static/
   personal.png
-.github/
-  workflows/
-    deploy.yml
 ```
 
 ## Author

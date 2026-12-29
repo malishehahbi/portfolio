@@ -675,9 +675,6 @@ msgstr "Three things running at once: a degree, a freelance practice, and a set 
 #~ msgid "mohamada.li"
 #~ msgstr "mohamada.li"
 
-#~ msgid "Built and hosted on GitHub Pages."
-#~ msgstr "Built and hosted on GitHub Pages."
-
 #~ msgid "Let's build it"
 #~ msgstr "Let's build it"
 
