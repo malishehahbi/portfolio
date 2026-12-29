@@ -1,5 +1,5 @@
 <svelte:head>
-	<title>Mohamad Ali</title>
+	<title>Mohamad Ali Alchihabi: Computer Engineer</title>
 	<link rel="canonical" href="/ar/" />
 	<script>
 		{
@@ -17,14 +17,9 @@
 	</noscript>
 </svelte:head>
 
-<main class="min-h-screen bg-surface text-on-surface px-4">
-	<section class="min-h-screen flex flex-col items-center justify-center gap-6 text-center">
-		<h1 class="font-headline text-4xl font-bold tracking-tighter">Mohamad Ali</h1>
-		<a
-			class="technical-label text-on-surface-variant hover:text-primary transition-colors"
-			href="/ar/"
-		>
-			Enter
-		</a>
+<main class="min-h-screen bg-[var(--ink-bg)] px-6 text-[var(--ink-text)]">
+	<section class="flex min-h-screen flex-col items-center justify-center gap-6 text-center">
+		<h1 class="font-display text-4xl font-medium tracking-[-0.035em]">Mohamad Ali Alchihabi</h1>
+		<a class="btn-outline" href="/ar/">Enter</a>
 	</section>
 </main>
