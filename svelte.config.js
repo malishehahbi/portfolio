@@ -8,12 +8,7 @@ const config = {
 			assets: 'build',
 			precompress: false,
 			strict: true
-		}),
-		paths: {
-			// Change this to your GitHub repo name if not using custom domain
-			// e.g., base: '/repo-name'
-			base: ''
-		}
+		})
 	}
 };
 
