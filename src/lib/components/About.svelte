@@ -17,17 +17,6 @@
 					<dd>{fact.value}</dd>
 				</div>
 			{/each}
-			<figure class="about__photo">
-				<img
-					src="/media/safranbolu-1945.jpg"
-					alt="Safranbolu in 1945, the old quarter of the town before the war"
-					width="1200"
-					height="800"
-					loading="lazy"
-					decoding="async"
-				/>
-				<figcaption class="small">Safranbolu, 1945.</figcaption>
-			</figure>
 		</dl>
 	</div>
 
@@ -43,8 +32,7 @@
 					loading="lazy"
 					decoding="async"
 				/>
-				Most of my work starts from curiosity: understanding a thing deeply enough to rebuild it in a
-				simpler, more usable form.
+				Most of my work starts with curiosity: rebuilding a thing in a simpler, more usable form.
 			</p>
 			<p class="body about__paragraph">
 				I build modern web products, experimental tools and systems around AI, fintech, visual workflows
@@ -53,6 +41,18 @@
 				months later, performs well, and lets people focus on what they actually want to do.
 			</p>
 		</div>
+
+		<figure class="about__photo">
+			<img
+				src="/media/safranbolu-1945.jpg"
+				alt="Safranbolu in 1945, the old quarter of the town before the war"
+				width="1200"
+				height="800"
+				loading="lazy"
+				decoding="async"
+			/>
+			<figcaption class="small">Safranbolu, 1945.</figcaption>
+		</figure>
 	</div>
 </section>
 
@@ -93,13 +93,15 @@
 	}
 
 	.about__photo {
-		margin: 0.5rem 0 0;
+		grid-column: 9 / -1;
+		margin: 0;
 	}
 
 	.about__photo img {
 		width: 100%;
-		aspect-ratio: 3 / 2;
+		aspect-ratio: 4 / 5;
 		object-fit: cover;
+		object-position: 50% 40%;
 		background: var(--color-surface);
 	}
 

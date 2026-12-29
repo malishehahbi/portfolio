@@ -126,15 +126,6 @@
 		</form>
 
 		<div class="contact__elsewhere">
-			<img
-				class="contact__photo"
-				src="/media/safranbolu-arasta.jpg"
-				alt="The old copper bazaar street of Safranbolu"
-				width="600"
-				height="400"
-				loading="lazy"
-				decoding="async"
-			/>
 			<p class="contact__question">Elsewhere</p>
 			<ul class="contact__links">
 				<li><a class="link" href="https://github.com/malishehahbi" target="_blank" rel="noreferrer">GitHub</a></li>
@@ -228,6 +219,7 @@
 	.contact__question {
 		font-size: var(--text-body);
 		color: var(--color-ink);
+		margin-top: 0.5rem;
 	}
 
 	.contact__links {

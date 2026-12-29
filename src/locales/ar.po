@@ -440,9 +440,8 @@ msgstr ""
 msgid "Mohamad Ali, photographed in profile indoors"
 msgstr ""
 
-#: src/lib/components/About.svelte
-msgid "<0/> Most of my work starts from curiosity: understanding a thing deeply enough to rebuild it in a simpler, more usable form."
-msgstr ""
+#~ msgid "<0/> Most of my work starts from curiosity: understanding a thing deeply enough to rebuild it in a simpler, more usable form."
+#~ msgstr ""
 
 #: src/lib/components/About.svelte
 msgid "I build modern web products, experimental tools and systems around AI, fintech, visual workflows and developer experience. Not everything needs to become a massive framework or an overengineered system. Sometimes the best solution is the one that stays understandable six months later, performs well, and lets people focus on what they actually want to do."
@@ -781,9 +780,8 @@ msgstr ""
 msgid "Send message"
 msgstr ""
 
-#: src/lib/components/Contact.svelte
-msgid "The old copper bazaar street of Safranbolu"
-msgstr ""
+#~ msgid "The old copper bazaar street of Safranbolu"
+#~ msgstr ""
 
 #: src/lib/components/Contact.svelte
 #: src/lib/components/Hero.svelte
@@ -825,4 +823,12 @@ msgstr ""
 
 #: src/lib/components/Timeline.svelte
 msgid "Safranbolu, where it all happens."
+msgstr ""
+
+#: src/lib/components/About.svelte
+msgid "<0/> Most of my work starts with curiosity: rebuilding a thing in a simpler, more usable form."
+msgstr ""
+
+#: src/lib/components/Toolkit.svelte
+msgid "The Safranbolu arasta, the old copper bazaar street, with the workshops still trading"
 msgstr ""

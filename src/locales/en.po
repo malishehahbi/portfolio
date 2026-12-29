@@ -440,9 +440,8 @@ msgstr "How I work"
 msgid "Mohamad Ali, photographed in profile indoors"
 msgstr "Mohamad Ali, photographed in profile indoors"
 
-#: src/lib/components/About.svelte
-msgid "<0/> Most of my work starts from curiosity: understanding a thing deeply enough to rebuild it in a simpler, more usable form."
-msgstr "<0/> Most of my work starts from curiosity: understanding a thing deeply enough to rebuild it in a simpler, more usable form."
+#~ msgid "<0/> Most of my work starts from curiosity: understanding a thing deeply enough to rebuild it in a simpler, more usable form."
+#~ msgstr "<0/> Most of my work starts from curiosity: understanding a thing deeply enough to rebuild it in a simpler, more usable form."
 
 #: src/lib/components/About.svelte
 msgid "I build modern web products, experimental tools and systems around AI, fintech, visual workflows and developer experience. Not everything needs to become a massive framework or an overengineered system. Sometimes the best solution is the one that stays understandable six months later, performs well, and lets people focus on what they actually want to do."
@@ -781,9 +780,8 @@ msgstr "Describe the mission"
 msgid "Send message"
 msgstr "Send message"
 
-#: src/lib/components/Contact.svelte
-msgid "The old copper bazaar street of Safranbolu"
-msgstr "The old copper bazaar street of Safranbolu"
+#~ msgid "The old copper bazaar street of Safranbolu"
+#~ msgstr "The old copper bazaar street of Safranbolu"
 
 #: src/lib/components/Contact.svelte
 #: src/lib/components/Hero.svelte
@@ -826,3 +824,11 @@ msgstr "A wide view over the red tile roofs of Safranbolu"
 #: src/lib/components/Timeline.svelte
 msgid "Safranbolu, where it all happens."
 msgstr "Safranbolu, where it all happens."
+
+#: src/lib/components/About.svelte
+msgid "<0/> Most of my work starts with curiosity: rebuilding a thing in a simpler, more usable form."
+msgstr "<0/> Most of my work starts with curiosity: rebuilding a thing in a simpler, more usable form."
+
+#: src/lib/components/Toolkit.svelte
+msgid "The Safranbolu arasta, the old copper bazaar street, with the workshops still trading"
+msgstr "The Safranbolu arasta, the old copper bazaar street, with the workshops still trading"

@@ -77,6 +77,17 @@
 			</div>
 		{/each}
 	</div>
+
+	<figure class="toolkit__band">
+		<img
+			src="/media/safranbolu-arasta.jpg"
+			alt="The Safranbolu arasta, the old copper bazaar street, with the workshops still trading"
+			width="1920"
+			height="640"
+			loading="lazy"
+			decoding="async"
+		/>
+	</figure>
 </section>
 
 <style>
@@ -152,6 +163,18 @@
 		text-decoration-color: currentColor;
 	}
 
+	.toolkit__band {
+		margin: clamp(2.5rem, 5vw, 4.5rem) calc(-1 * var(--margin)) 0;
+	}
+
+	.toolkit__band img {
+		width: 100%;
+		height: clamp(220px, 26vw, 360px);
+		object-fit: cover;
+		object-position: 50% 55%;
+		background: var(--color-surface);
+	}
+
 	@media (max-width: 900px) {
 		.toolkit__title {
 			grid-column: 1 / span 6;
@@ -173,7 +196,11 @@
 		}
 
 		.toolkit__col {
-			grid-column: 1 / -1;
+			grid-column: span 6;
+		}
+
+		.toolkit__list {
+			gap: 0.35rem;
 		}
 	}
 </style>

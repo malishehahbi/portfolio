@@ -227,8 +227,8 @@
 	}
 
 	@media (max-width: 480px) {
-		.sheetrow__cell {
-			grid-column: span 12;
+		.band__list {
+			font-size: 0.9375rem;
 		}
 	}
 </style>

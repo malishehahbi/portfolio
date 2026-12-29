@@ -22,12 +22,7 @@
 		{ col: 1, row: 3, kind: 'fact' },
 		{ col: 3, row: 2, kind: 'control' }
 	];
-	const narrowFlat = [
-		{ col: 0, row: 0, kind: 'head' },
-		{ col: 2, row: 0, kind: 'fact' },
-		{ col: 0, row: 3, kind: 'fact' },
-		{ col: 2, row: 4, kind: 'fact' }
-	];
+	const narrowFlat = [{ col: 0, row: 0, kind: 'head' }];
 
 	const boardFlat = $derived(narrow ? narrowFlat : desktopFlat);
 	const flatKind = $derived((col: number, row: number) => boardFlat.find((f) => f.col === col && f.row === row)?.kind);
@@ -300,6 +295,11 @@ void main() {
 </div>
 
 {#if narrow}
+	<ul class="board__facts">
+		{#each facts as fact (fact)}
+			<li>{fact}</li>
+		{/each}
+	</ul>
 	<div class="board__control">
 		<label class="label" for="lut-strength-mobile">Strength</label>
 		<svg class="board__curve" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true">
@@ -401,6 +401,18 @@ void main() {
 		margin-top: 1rem;
 		background: var(--color-accent);
 		padding: 1rem;
+	}
+
+	.board__facts {
+		list-style: none;
+		margin: 1.25rem 0 0;
+		padding: 0;
+		display: flex;
+		flex-direction: column;
+		gap: 0.6rem;
+		font-size: var(--text-body);
+		line-height: 1.4;
+		color: var(--color-ink);
 	}
 
 	.board__curve {

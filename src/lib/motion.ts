@@ -1,10 +1,26 @@
 /** Adds `is-in` to anything marked for a reveal, once, when it enters the viewport. */
 export function initReveals(root: ParentNode = document) {
-	const targets = root.querySelectorAll('[data-reveal], [data-stagger], [data-line]');
+	const targets = Array.from(root.querySelectorAll('[data-reveal], [data-stagger], [data-line]'));
 	if (!targets.length) return;
 
+	const reveal = (el: Element) => el.classList.add('is-in');
+
+	// A scroll pass as well as the observer: a section taller than the screen, or a page
+	// jumped past it, must never be left hidden.
+	const sweep = () => {
+		for (const el of targets) {
+			if (el.classList.contains('is-in')) continue;
+			const r = el.getBoundingClientRect();
+			if (r.top < window.innerHeight * 0.95) reveal(el);
+		}
+	};
+
+	sweep();
+	window.addEventListener('scroll', sweep, { passive: true });
+	window.addEventListener('resize', sweep, { passive: true });
+
 	if (!('IntersectionObserver' in window)) {
-		targets.forEach((el) => el.classList.add('is-in'));
+		targets.forEach(reveal);
 		return;
 	}
 
@@ -12,11 +28,11 @@ export function initReveals(root: ParentNode = document) {
 		(entries) => {
 			for (const entry of entries) {
 				if (!entry.isIntersecting) continue;
-				entry.target.classList.add('is-in');
+				reveal(entry.target);
 				io.unobserve(entry.target);
 			}
 		},
-		{ rootMargin: '0px 0px -10% 0px', threshold: 0.08 }
+		{ rootMargin: '0px 0px -8% 0px', threshold: 0.01 }
 	);
 
 	targets.forEach((el) => io.observe(el));

@@ -1,6 +1,6 @@
 {
  "url": "http://127.0.0.1:5173/en/",
- "at": "2026-10-20T22:24:37.377Z",
+ "at": "2026-10-20T22:37:15.052Z",
  "allow": [],
  "viewports": [
   {
@@ -10,17 +10,17 @@
    "screens": 12,
    "filled": [
     0.46,
-    0.19,
-    0.52,
+    0.21,
+    0.2,
     0.73,
-    0.66,
+    0.73,
     0.7,
-    0.54,
-    0.88,
-    0.08,
-    0.15,
-    0.48,
-    0.6
+    0.7,
+    0.63,
+    0.44,
+    0.44,
+    0.18,
+    0.36
    ],
    "motion": {
     "elements": 17,
@@ -36,9 +36,9 @@
      "h": 900
     },
     "page": {
-     "height": 10754,
-     "screens": 11.9,
-     "words": 859,
+     "height": 11763,
+     "screens": 13.1,
+     "words": 861,
      "img": 23,
      "video": 1,
      "canvas": 1,
@@ -56,10 +56,10 @@
       "safranbolu-houses.jpg",
       "wrist-oximeter.jpg",
       "library-1897.jpg",
+      "safranbolu-1945.jpg",
       "forest-fire-smoke.jpg",
       "deforestation-iss.jpg",
-      "balkan-fires.jpg",
-      "wildfire-smoke-in-saskatoon.jpg"
+      "balkan-fires.jpg"
      ],
      "blendText": 0,
      "sideScrollers": 3,
@@ -160,9 +160,9 @@
       "kind": "heading"
      },
      {
-      "text": "Most of my work starts from curiosity: understanding a thing deeply enough to rebuild it in a simpler, more usable form.",
-      "words": 21,
-      "chars": 120,
+      "text": "Most of my work starts with curiosity: rebuilding a thing in a simpler, more usable form.",
+      "words": 16,
+      "chars": 89,
       "lines": 2,
       "size": 30.6,
       "vw": 2.1,
@@ -197,7 +197,7 @@
       "align": "left",
       "position": "center",
       "widthRatio": 0.96,
-      "top": 2010,
+      "top": 2603,
       "tag": "h2",
       "kind": "heading"
      },
@@ -218,7 +218,7 @@
       "align": "left",
       "position": "left",
       "widthRatio": 0.39,
-      "top": 2150,
+      "top": 2742,
       "tag": "h3",
       "kind": "heading"
      },
@@ -239,7 +239,7 @@
       "align": "left",
       "position": "left",
       "widthRatio": 0.39,
-      "top": 3084,
+      "top": 3677,
       "tag": "h3",
       "kind": "heading"
      },
@@ -260,7 +260,7 @@
       "align": "left",
       "position": "left",
       "widthRatio": 0.39,
-      "top": 4041,
+      "top": 4634,
       "tag": "h3",
       "kind": "heading"
      },
@@ -281,7 +281,7 @@
       "align": "left",
       "position": "left",
       "widthRatio": 0.39,
-      "top": 4956,
+      "top": 5548,
       "tag": "h3",
       "kind": "heading"
      },
@@ -302,7 +302,7 @@
       "align": "left",
       "position": "left",
       "widthRatio": 0.13,
-      "top": 6153,
+      "top": 6745,
       "tag": "h2",
       "kind": "heading"
      },
@@ -323,7 +323,7 @@
       "align": "left",
       "position": "left",
       "widthRatio": 0.31,
-      "top": 7437,
+      "top": 8029,
       "tag": "h2",
       "kind": "heading"
      },
@@ -344,7 +344,7 @@
       "align": "left",
       "position": "left",
       "widthRatio": 0.31,
-      "top": 8058,
+      "top": 9082,
       "tag": "h2",
       "kind": "heading"
      },
@@ -365,7 +365,7 @@
       "align": "left",
       "position": "left",
       "widthRatio": 0.31,
-      "top": 8926,
+      "top": 9950,
       "tag": "h2",
       "kind": "heading"
      },
@@ -386,12 +386,12 @@
       "align": "left",
       "position": "left",
       "widthRatio": 0.19,
-      "top": 8972,
+      "top": 9996,
       "tag": "p",
       "kind": "statement"
      },
      {
-      "text": "01:24",
+      "text": "01:37",
       "words": 1,
       "chars": 5,
       "lines": 1,
@@ -407,7 +407,7 @@
       "align": "left",
       "position": "right",
       "widthRatio": 0.12,
-      "top": 9784,
+      "top": 10793,
       "tag": "p",
       "kind": "statement"
      },
@@ -428,7 +428,7 @@
       "align": "left",
       "position": "right",
       "widthRatio": 0.32,
-      "top": 9850,
+      "top": 10858,
       "tag": "a",
       "kind": "heading"
      }
@@ -470,7 +470,7 @@
       "leading": 1.55,
       "weight": 400,
       "tracking": 0,
-      "contrast": 6.4
+      "contrast": 7.5
      },
      "measureChars": 78,
      "max": {
@@ -503,7 +503,7 @@
      "sectionBgs": [
       {
        "color": "#1b1917",
-       "top": 2223,
+       "top": 2815,
        "hsl": {
         "h": 30,
         "s": 0.08,
@@ -513,8 +513,8 @@
      ],
      "textColors": [
       {
-       "color": "#9b948a",
-       "share": 0.63
+       "color": "#a8a199",
+       "share": 0.64
       },
       {
        "color": "#e7e5e0",
@@ -564,7 +564,7 @@
      "blurred": 0,
      "roundedBoxes": 0,
      "boxRadius": 0,
-     "squareMedia": 29,
+     "squareMedia": 31,
      "roundedMedia": 0,
      "mediaRadius": 0,
      "textShadow": 0,
@@ -573,7 +573,7 @@
        "count": 4,
        "iconTopped": false,
        "rounded": false,
-       "top": 6072
+       "top": 6664
       }
      ]
     },
@@ -594,7 +594,7 @@
      "w": 1440,
      "h": 900
     },
-    "pageH": 10754,
+    "pageH": 11763,
     "margins": {
      "left": 27,
      "right": 27
@@ -627,9 +627,9 @@
       "sel": "section#about.sheet.about",
       "tag": "section",
       "top": 1037,
-      "height": 815,
-      "words": 98,
-      "media": 0,
+      "height": 1407,
+      "words": 96,
+      "media": 1,
       "middle": 0,
       "heading": {
        "text": "How I work",
@@ -637,7 +637,7 @@
        "tag": "h2"
       },
       "left": 27,
-      "right": 109,
+      "right": 27,
       "textLeft": 27,
       "textRight": 109,
       "fullBleed": false,
@@ -649,7 +649,7 @@
      {
       "sel": "article.run.s-7RZiCLn7jtOZ",
       "tag": "article",
-      "top": 2150,
+      "top": 2742,
       "height": 819,
       "words": 53,
       "media": 5,
@@ -672,11 +672,11 @@
      {
       "sel": "article.run.s-7RZiCLn7jtOZ",
       "tag": "article",
-      "top": 3084,
+      "top": 3677,
       "height": 842,
       "words": 45,
-      "media": 6,
-      "middle": 357,
+      "media": 4,
+      "middle": 7,
       "heading": {
        "text": "Lutof",
        "size": 31,
@@ -695,7 +695,7 @@
      {
       "sel": "article.run.s-7RZiCLn7jtOZ",
       "tag": "article",
-      "top": 4041,
+      "top": 4634,
       "height": 799,
       "words": 36,
       "media": 4,
@@ -718,7 +718,7 @@
      {
       "sel": "article.run.s-7RZiCLn7jtOZ",
       "tag": "article",
-      "top": 4956,
+      "top": 5548,
       "height": 799,
       "words": 39,
       "media": 3,
@@ -741,7 +741,7 @@
      {
       "sel": "section#grade.sheet.grade",
       "tag": "section",
-      "top": 5914,
+      "top": 6506,
       "height": 1365,
       "words": 94,
       "media": 20,
@@ -764,10 +764,10 @@
      {
       "sel": "section#toolkit.sheet.toolkit",
       "tag": "section",
-      "top": 7278,
-      "height": 621,
+      "top": 7871,
+      "height": 1053,
       "words": 43,
-      "media": 0,
+      "media": 1,
       "middle": 247,
       "heading": {
        "text": "Toolkit",
@@ -778,7 +778,7 @@
       "right": 159,
       "textLeft": 27,
       "textRight": 159,
-      "fullBleed": false,
+      "fullBleed": true,
       "footer": false,
       "hero": false,
       "continues": true,
@@ -787,10 +787,10 @@
      {
       "sel": "section#experience.sheet.timeline",
       "tag": "section",
-      "top": 7899,
+      "top": 8924,
       "height": 869,
-      "words": 102,
-      "media": 0,
+      "words": 107,
+      "media": 1,
       "middle": 263,
       "heading": {
        "text": "Since 2022",
@@ -810,10 +810,10 @@
      {
       "sel": "section#contact.sheet.contact",
       "tag": "section",
-      "top": 8768,
-      "height": 775,
+      "top": 9792,
+      "height": 759,
       "words": 51,
-      "media": 1,
+      "media": 0,
       "middle": 42,
       "heading": {
        "text": "Tell me what you want to measure, read or ship.",
@@ -821,7 +821,7 @@
        "tag": "p"
       },
       "left": 27,
-      "right": 27,
+      "right": 144,
       "textLeft": 27,
       "textRight": 144,
       "fullBleed": false,
@@ -833,13 +833,13 @@
      {
       "sel": "footer.sheet.footer",
       "tag": "footer",
-      "top": 9543,
+      "top": 10551,
       "height": 1211,
       "words": 271,
       "media": 1,
       "middle": 105,
       "heading": {
-       "text": "01:24",
+       "text": "01:37",
        "size": 32,
        "tag": "p"
       },
@@ -860,23 +860,23 @@
       "height": 312
      },
      {
-      "top": 1692,
+      "top": 2284,
       "height": 316
      },
      {
-      "top": 5752,
+      "top": 6344,
       "height": 320
      },
      {
-      "top": 7116,
+      "top": 7708,
       "height": 316
      },
      {
-      "top": 7740,
-      "height": 316
+      "top": 8768,
+      "height": 312
      },
      {
-      "top": 8592,
+      "top": 9616,
       "height": 332
      }
     ],
@@ -934,17 +934,20 @@
    "width": 768,
    "height": 1024,
    "load": "load",
-   "screens": 9,
+   "screens": 12,
    "filled": [
     0.43,
-    0.58,
-    0.5,
-    0.67,
-    0.61,
-    0.15,
-    0.29,
+    0.37,
+    0.84,
+    0.59,
+    0.59,
     0.72,
-    0.9
+    0.73,
+    0.53,
+    0.28,
+    0.45,
+    0.31,
+    0.88
    ],
    "motion": {
     "elements": 17,
@@ -960,9 +963,9 @@
      "h": 1024
     },
     "page": {
-     "height": 8936,
-     "screens": 8.7,
-     "words": 859,
+     "height": 12671,
+     "screens": 12.4,
+     "words": 861,
      "img": 23,
      "video": 1,
      "canvas": 1,
@@ -972,7 +975,7 @@
      "overflowCulprits": [],
      "uiFragments": 0,
      "uiAbuse": false,
-     "realPictures": 9,
+     "realPictures": 23,
      "videoCount": 1,
      "uiPictures": 0,
      "pictureSamples": [
@@ -980,13 +983,13 @@
       "safranbolu-houses.jpg",
       "wrist-oximeter.jpg",
       "library-1897.jpg",
-      "safranbolu-houses.jpg",
-      "wrist-oximeter.jpg",
-      "library-1897.jpg",
-      "safranbolu-arasta.jpg"
+      "safranbolu-1945.jpg",
+      "forest-fire-smoke.jpg",
+      "deforestation-iss.jpg",
+      "balkan-fires.jpg"
      ],
      "blendText": 0,
-     "sideScrollers": 4,
+     "sideScrollers": 0,
      "brokenImages": [],
      "emoji": [],
      "videosNoPoster": 0
@@ -1079,7 +1082,7 @@
       "align": "left",
       "position": "center",
       "widthRatio": 0.96,
-      "top": 1518,
+      "top": 1810,
       "tag": "h2",
       "kind": "heading"
      },
@@ -1100,7 +1103,7 @@
       "align": "left",
       "position": "left",
       "widthRatio": 0.47,
-      "top": 5139,
+      "top": 8186,
       "tag": "h2",
       "kind": "heading"
      },
@@ -1121,7 +1124,7 @@
       "align": "left",
       "position": "center",
       "widthRatio": 0.96,
-      "top": 5797,
+      "top": 9104,
       "tag": "h2",
       "kind": "heading"
      },
@@ -1142,12 +1145,12 @@
       "align": "left",
       "position": "center",
       "widthRatio": 0.96,
-      "top": 6642,
+      "top": 10377,
       "tag": "h2",
       "kind": "heading"
      },
      {
-      "text": "01:24",
+      "text": "01:37",
       "words": 1,
       "chars": 5,
       "lines": 1,
@@ -1163,7 +1166,7 @@
       "align": "left",
       "position": "center",
       "widthRatio": 0.91,
-      "top": 7826,
+      "top": 11561,
       "tag": "p",
       "kind": "statement"
      },
@@ -1184,7 +1187,7 @@
       "align": "left",
       "position": "center",
       "widthRatio": 0.96,
-      "top": 8188,
+      "top": 11923,
       "tag": "a",
       "kind": "heading"
      }
@@ -1226,7 +1229,7 @@
       "leading": 1.55,
       "weight": 400,
       "tracking": 0,
-      "contrast": 6.4
+      "contrast": 7.5
      },
      "measureChars": 78,
      "max": {
@@ -1256,11 +1259,21 @@
       "l": 0.06
      },
      "dark": true,
-     "sectionBgs": [],
+     "sectionBgs": [
+      {
+       "color": "#1b1917",
+       "top": 2254,
+       "hsl": {
+        "h": 30,
+        "s": 0.08,
+        "l": 0.1
+       }
+      }
+     ],
      "textColors": [
       {
-       "color": "#9b948a",
-       "share": 0.63
+       "color": "#a8a199",
+       "share": 0.64
       },
       {
        "color": "#e7e5e0",
@@ -1310,7 +1323,7 @@
      "blurred": 0,
      "roundedBoxes": 0,
      "boxRadius": 0,
-     "squareMedia": 6,
+     "squareMedia": 20,
      "roundedMedia": 0,
      "mediaRadius": 0,
      "textShadow": 0,
@@ -1333,7 +1346,7 @@
      "w": 768,
      "h": 1024
     },
-    "pageH": 8936,
+    "pageH": 12671,
     "margins": {
      "left": 16,
      "right": 16
@@ -1366,9 +1379,9 @@
       "sel": "section#about.sheet.about",
       "tag": "section",
       "top": 797,
-      "height": 636,
-      "words": 98,
-      "media": 0,
+      "height": 929,
+      "words": 96,
+      "media": 1,
       "middle": 0,
       "heading": {
        "text": "How I work",
@@ -1376,9 +1389,9 @@
        "tag": "h2"
       },
       "left": 16,
-      "right": 88,
+      "right": 16,
       "textLeft": 16,
-      "textRight": 88,
+      "textRight": 26,
       "fullBleed": false,
       "footer": false,
       "hero": false,
@@ -1388,18 +1401,18 @@
      {
       "sel": "article.run.s-7RZiCLn7jtOZ",
       "tag": "article",
-      "top": 1604,
-      "height": 604,
+      "top": 1897,
+      "height": 1480,
       "words": 53,
       "media": 5,
-      "middle": 136,
+      "middle": 0,
       "heading": {
        "text": "Wildfire Prediction System",
        "size": 25,
        "tag": "h3"
       },
       "left": 16,
-      "right": 0,
+      "right": 16,
       "textLeft": 16,
       "textRight": 16,
       "fullBleed": false,
@@ -1411,18 +1424,18 @@
      {
       "sel": "article.run.s-7RZiCLn7jtOZ",
       "tag": "article",
-      "top": 2272,
-      "height": 616,
+      "top": 3441,
+      "height": 1242,
       "words": 45,
-      "media": 6,
-      "middle": 239,
+      "media": 4,
+      "middle": 0,
       "heading": {
        "text": "Lutof",
        "size": 25,
        "tag": "h3"
       },
       "left": 16,
-      "right": 0,
+      "right": 16,
       "textLeft": 16,
       "textRight": 16,
       "fullBleed": false,
@@ -1434,18 +1447,18 @@
      {
       "sel": "article.run.s-7RZiCLn7jtOZ",
       "tag": "article",
-      "top": 2952,
-      "height": 576,
+      "top": 4747,
+      "height": 1202,
       "words": 36,
       "media": 4,
-      "middle": 32,
+      "middle": 0,
       "heading": {
        "text": "PPG Vision",
        "size": 25,
        "tag": "h3"
       },
       "left": 16,
-      "right": 0,
+      "right": 16,
       "textLeft": 16,
       "textRight": 16,
       "fullBleed": false,
@@ -1457,8 +1470,8 @@
      {
       "sel": "article.run.s-7RZiCLn7jtOZ",
       "tag": "article",
-      "top": 3592,
-      "height": 576,
+      "top": 6013,
+      "height": 1202,
       "words": 39,
       "media": 3,
       "middle": 0,
@@ -1468,7 +1481,7 @@
        "tag": "h3"
       },
       "left": 16,
-      "right": 0,
+      "right": 16,
       "textLeft": 16,
       "textRight": 16,
       "fullBleed": false,
@@ -1480,7 +1493,7 @@
      {
       "sel": "section#grade.sheet.grade",
       "tag": "section",
-      "top": 4252,
+      "top": 7299,
       "height": 802,
       "words": 94,
       "media": 1,
@@ -1503,10 +1516,10 @@
      {
       "sel": "section#toolkit.sheet.toolkit",
       "tag": "section",
-      "top": 5054,
-      "height": 658,
+      "top": 8101,
+      "height": 918,
       "words": 43,
-      "media": 0,
+      "media": 1,
       "middle": 237,
       "heading": {
        "text": "Toolkit",
@@ -1517,7 +1530,7 @@
       "right": 140,
       "textLeft": 16,
       "textRight": 140,
-      "fullBleed": false,
+      "fullBleed": true,
       "footer": false,
       "hero": false,
       "continues": true,
@@ -1526,11 +1539,11 @@
      {
       "sel": "section#experience.sheet.timeline",
       "tag": "section",
-      "top": 5712,
-      "height": 845,
-      "words": 102,
-      "media": 0,
-      "middle": 9,
+      "top": 9019,
+      "height": 1273,
+      "words": 107,
+      "media": 1,
+      "middle": 0,
       "heading": {
        "text": "Since 2022",
        "size": 28,
@@ -1549,10 +1562,10 @@
      {
       "sel": "section#contact.sheet.contact",
       "tag": "section",
-      "top": 6557,
+      "top": 10292,
       "height": 849,
       "words": 51,
-      "media": 1,
+      "media": 0,
       "middle": 0,
       "heading": {
        "text": "Contact",
@@ -1560,7 +1573,7 @@
        "tag": "h2"
       },
       "left": 16,
-      "right": 16,
+      "right": 110,
       "textLeft": 16,
       "textRight": 110,
       "fullBleed": false,
@@ -1572,13 +1585,13 @@
      {
       "sel": "footer.sheet.footer",
       "tag": "footer",
-      "top": 7406,
+      "top": 11142,
       "height": 1530,
       "words": 271,
       "media": 0,
       "middle": 0,
       "heading": {
-       "text": "01:24",
+       "text": "01:37",
        "size": 32,
        "tag": "p"
       },
@@ -1635,6 +1648,7 @@
    },
    "app": null,
    "consoleErrors": [
+    "Uncaught TurnstileError: [Cloudflare Turnstile] Error: 110200.",
     "Uncaught TurnstileError: [Cloudflare Turnstile] Error: 110200."
    ]
   },
@@ -1644,18 +1658,18 @@
    "load": "load",
    "screens": 12,
    "filled": [
-    0.33,
-    0.73,
-    0.44,
-    0.35,
-    0.67,
-    0.69,
-    0.66,
+    0.38,
     0.49,
-    0.9,
-    0.17,
-    0.21,
-    0.25
+    0.37,
+    0.57,
+    0.54,
+    0.57,
+    0.51,
+    0.91,
+    0.31,
+    0.59,
+    0.24,
+    0.32
    ],
    "motion": {
     "elements": 17,
@@ -1671,9 +1685,9 @@
      "h": 844
     },
     "page": {
-     "height": 13152,
-     "screens": 15.6,
-     "words": 859,
+     "height": 12285,
+     "screens": 14.6,
+     "words": 861,
      "img": 23,
      "video": 1,
      "canvas": 1,
@@ -1683,7 +1697,7 @@
      "overflowCulprits": [],
      "uiFragments": 0,
      "uiAbuse": false,
-     "realPictures": 23,
+     "realPictures": 22,
      "videoCount": 1,
      "uiPictures": 0,
      "pictureSamples": [
@@ -1753,27 +1767,6 @@
       "kind": "heading"
      },
      {
-      "text": "Computer engineer and independent builder in Türkiye. I make tools that read a signal and show it.",
-      "words": 17,
-      "chars": 98,
-      "lines": 8,
-      "size": 22,
-      "vw": 5.6,
-      "font": "Archivo",
-      "weight": 400,
-      "tracking": -0.012,
-      "leading": 1.32,
-      "upper": false,
-      "italic": false,
-      "mono": false,
-      "align": "left",
-      "position": "left",
-      "widthRatio": 0.39,
-      "top": 160,
-      "tag": "p",
-      "kind": "statement"
-     },
-     {
       "text": "How I work",
       "words": 3,
       "chars": 10,
@@ -1790,15 +1783,15 @@
       "align": "left",
       "position": "center",
       "widthRatio": 0.92,
-      "top": 2199,
+      "top": 1279,
       "tag": "h2",
       "kind": "heading"
      },
      {
-      "text": "Most of my work starts from curiosity: understanding a thing deeply enough to rebuild it in a simpler, more usable form.",
-      "words": 21,
-      "chars": 120,
-      "lines": 5,
+      "text": "Most of my work starts with curiosity: rebuilding a thing in a simpler, more usable form.",
+      "words": 16,
+      "chars": 89,
+      "lines": 4,
       "size": 22,
       "vw": 5.6,
       "font": "Archivo",
@@ -1811,7 +1804,7 @@
       "align": "left",
       "position": "center",
       "widthRatio": 0.92,
-      "top": 2467,
+      "top": 1547,
       "tag": "p",
       "kind": "statement"
      },
@@ -1832,7 +1825,7 @@
       "align": "left",
       "position": "center",
       "widthRatio": 0.92,
-      "top": 3023,
+      "top": 2242,
       "tag": "h2",
       "kind": "heading"
      },
@@ -1853,7 +1846,7 @@
       "align": "left",
       "position": "left",
       "widthRatio": 0.52,
-      "top": 3101,
+      "top": 2319,
       "tag": "h3",
       "kind": "heading"
      },
@@ -1874,7 +1867,7 @@
       "align": "left",
       "position": "left",
       "widthRatio": 0.52,
-      "top": 4124,
+      "top": 3342,
       "tag": "h3",
       "kind": "heading"
      },
@@ -1895,7 +1888,7 @@
       "align": "left",
       "position": "left",
       "widthRatio": 0.52,
-      "top": 5095,
+      "top": 4188,
       "tag": "h3",
       "kind": "heading"
      },
@@ -1916,7 +1909,7 @@
       "align": "left",
       "position": "left",
       "widthRatio": 0.52,
-      "top": 5875,
+      "top": 4969,
       "tag": "h3",
       "kind": "heading"
      },
@@ -1937,7 +1930,7 @@
       "align": "left",
       "position": "left",
       "widthRatio": 0.22,
-      "top": 6792,
+      "top": 5885,
       "tag": "h2",
       "kind": "heading"
      },
@@ -1958,7 +1951,7 @@
       "align": "left",
       "position": "center",
       "widthRatio": 0.92,
-      "top": 7785,
+      "top": 7061,
       "tag": "h2",
       "kind": "heading"
      },
@@ -1979,7 +1972,7 @@
       "align": "left",
       "position": "center",
       "widthRatio": 0.92,
-      "top": 8873,
+      "top": 8024,
       "tag": "h2",
       "kind": "heading"
      },
@@ -2000,7 +1993,7 @@
       "align": "left",
       "position": "center",
       "widthRatio": 0.92,
-      "top": 9824,
+      "top": 9201,
       "tag": "h2",
       "kind": "heading"
      },
@@ -2021,7 +2014,7 @@
       "align": "left",
       "position": "left",
       "widthRatio": 0.52,
-      "top": 9869,
+      "top": 9246,
       "tag": "p",
       "kind": "statement"
      },
@@ -2042,12 +2035,12 @@
       "align": "left",
       "position": "center",
       "widthRatio": 0.83,
-      "top": 11238,
+      "top": 10371,
       "tag": "p",
       "kind": "statement"
      },
      {
-      "text": "01:25",
+      "text": "01:37",
       "words": 1,
       "chars": 5,
       "lines": 1,
@@ -2063,7 +2056,7 @@
       "align": "left",
       "position": "center",
       "widthRatio": 0.83,
-      "top": 11659,
+      "top": 10792,
       "tag": "p",
       "kind": "statement"
      },
@@ -2084,18 +2077,18 @@
       "align": "left",
       "position": "center",
       "widthRatio": 0.92,
-      "top": 12021,
+      "top": 11154,
       "tag": "a",
       "kind": "heading"
      }
     ],
     "headingSummary": {
-     "count": 17,
-     "maxLines": 8,
+     "count": 16,
+     "maxLines": 4,
      "over2Lines": 0,
-     "statements": 5,
+     "statements": 4,
      "centered": 0,
-     "medianWords": 3,
+     "medianWords": 2,
      "mixedFontHeadings": 0
     },
     "type": {
@@ -2123,10 +2116,10 @@
      "body": {
       "font": "Archivo",
       "size": 17,
-      "leading": 1.55,
+      "leading": 1.32,
       "weight": 400,
-      "tracking": 0,
-      "contrast": 6.4
+      "tracking": -0.012,
+      "contrast": 15.2
      },
      "measureChars": 42,
      "max": {
@@ -2159,8 +2152,8 @@
      "sectionBgs": [],
      "textColors": [
       {
-       "color": "#9b948a",
-       "share": 0.63
+       "color": "#a8a199",
+       "share": 0.64
       },
       {
        "color": "#e7e5e0",
@@ -2186,7 +2179,7 @@
      "count": 2,
      "inHero": 1,
      "radius": 0,
-     "height": 82,
+     "height": 55,
      "withShadow": 0,
      "withGradient": 0,
      "mono": 0,
@@ -2210,7 +2203,7 @@
      "blurred": 0,
      "roundedBoxes": 0,
      "boxRadius": 0,
-     "squareMedia": 10,
+     "squareMedia": 7,
      "roundedMedia": 0,
      "mediaRadius": 0,
      "textShadow": 0,
@@ -2233,25 +2226,29 @@
      "w": 390,
      "h": 844
     },
-    "pageH": 13152,
+    "pageH": 12285,
     "margins": {
      "left": 16,
      "right": 16
     },
     "sections": [
      {
-      "sel": "div.grid12.band",
-      "tag": "div",
-      "top": 160,
-      "height": 749,
-      "words": 64,
-      "media": 0,
+      "sel": "section.sheet.hero",
+      "tag": "section",
+      "top": 72,
+      "height": 1127,
+      "words": 73,
+      "media": 4,
       "middle": 0,
-      "heading": null,
-      "left": 16,
+      "heading": {
+       "text": "Mohamad Ali",
+       "size": 48,
+       "tag": "h1"
+      },
+      "left": 15,
       "right": 16,
-      "textLeft": 16,
-      "textRight": 16,
+      "textLeft": 15,
+      "textRight": 21,
       "fullBleed": false,
       "footer": false,
       "hero": true,
@@ -2259,30 +2256,11 @@
       "pinned": false
      },
      {
-      "sel": "div.grid12.sheetrow",
-      "tag": "div",
-      "top": 909,
-      "height": 1129,
-      "words": 7,
-      "media": 4,
-      "middle": 0,
-      "heading": null,
-      "left": 16,
-      "right": 16,
-      "textLeft": 16,
-      "textRight": 176,
-      "fullBleed": false,
-      "footer": false,
-      "hero": false,
-      "continues": true,
-      "pinned": false
-     },
-     {
       "sel": "section#about.sheet.about",
       "tag": "section",
-      "top": 2119,
-      "height": 825,
-      "words": 98,
+      "top": 1199,
+      "height": 963,
+      "words": 96,
       "media": 0,
       "middle": 0,
       "heading": {
@@ -2291,9 +2269,9 @@
        "tag": "h2"
       },
       "left": 16,
-      "right": 22,
+      "right": 16,
       "textLeft": 16,
-      "textRight": 22,
+      "textRight": 25,
       "fullBleed": false,
       "footer": false,
       "hero": false,
@@ -2303,7 +2281,7 @@
      {
       "sel": "article.run.s-7RZiCLn7jtOZ",
       "tag": "article",
-      "top": 3101,
+      "top": 2319,
       "height": 959,
       "words": 53,
       "media": 5,
@@ -2326,10 +2304,10 @@
      {
       "sel": "article.run.s-7RZiCLn7jtOZ",
       "tag": "article",
-      "top": 4124,
-      "height": 907,
+      "top": 3342,
+      "height": 782,
       "words": 45,
-      "media": 6,
+      "media": 4,
       "middle": 0,
       "heading": {
        "text": "Lutof",
@@ -2349,7 +2327,7 @@
      {
       "sel": "article.run.s-7RZiCLn7jtOZ",
       "tag": "article",
-      "top": 5095,
+      "top": 4188,
       "height": 717,
       "words": 36,
       "media": 4,
@@ -2372,7 +2350,7 @@
      {
       "sel": "article.run.s-7RZiCLn7jtOZ",
       "tag": "article",
-      "top": 5875,
+      "top": 4969,
       "height": 743,
       "words": 39,
       "media": 3,
@@ -2395,8 +2373,8 @@
      {
       "sel": "section#grade.sheet.grade",
       "tag": "section",
-      "top": 6698,
-      "height": 1007,
+      "top": 5792,
+      "height": 1189,
       "words": 94,
       "media": 1,
       "middle": 0,
@@ -2406,9 +2384,9 @@
        "tag": "h2"
       },
       "left": 16,
-      "right": 10,
+      "right": 16,
       "textLeft": 16,
-      "textRight": 10,
+      "textRight": 19,
       "fullBleed": false,
       "footer": false,
       "hero": false,
@@ -2418,10 +2396,10 @@
      {
       "sel": "section#toolkit.sheet.toolkit",
       "tag": "section",
-      "top": 7705,
-      "height": 1088,
+      "top": 6981,
+      "height": 963,
       "words": 43,
-      "media": 0,
+      "media": 1,
       "middle": 0,
       "heading": {
        "text": "Toolkit",
@@ -2429,10 +2407,10 @@
        "tag": "h2"
       },
       "left": 16,
-      "right": 148,
+      "right": 16,
       "textLeft": 16,
-      "textRight": 148,
-      "fullBleed": false,
+      "textRight": 34,
+      "fullBleed": true,
       "footer": false,
       "hero": false,
       "continues": true,
@@ -2441,10 +2419,10 @@
      {
       "sel": "section#experience.sheet.timeline",
       "tag": "section",
-      "top": 8793,
-      "height": 951,
-      "words": 102,
-      "media": 0,
+      "top": 7944,
+      "height": 1176,
+      "words": 107,
+      "media": 1,
       "middle": 0,
       "heading": {
        "text": "Since 2022",
@@ -2464,10 +2442,10 @@
      {
       "sel": "section#contact.sheet.contact",
       "tag": "section",
-      "top": 9744,
-      "height": 1429,
+      "top": 9121,
+      "height": 1184,
       "words": 51,
-      "media": 1,
+      "media": 0,
       "middle": 0,
       "heading": {
        "text": "Contact",
@@ -2487,13 +2465,13 @@
      {
       "sel": "div.grid12.footer__tiles",
       "tag": "div",
-      "top": 11220,
+      "top": 10353,
       "height": 1001,
       "words": 47,
       "media": 0,
       "middle": 0,
       "heading": {
-       "text": "01:25",
+       "text": "01:37",
        "size": 32,
        "tag": "p"
       },
@@ -2510,7 +2488,7 @@
      {
       "sel": "p.credits.s-1erdp_PvG-Jl",
       "tag": "p",
-      "top": 12253,
+      "top": 11386,
       "height": 867,
       "words": 224,
       "media": 0,
@@ -2536,31 +2514,25 @@
       "firstScreen": true
      }
     ],
-    "edgeText": [
-     {
-      "text": "The frame is Safranbolu, photographed from the rid",
-      "side": "right",
-      "px": 10
-     }
-    ],
+    "edgeText": [],
     "edges": [
      {
       "x": 15,
-      "n": 20
+      "n": 19
      },
      {
       "x": 30,
-      "n": 2
+      "n": 1
      },
      {
-      "x": 274,
+      "x": 120,
       "n": 1
      }
     ],
-    "leftBlocks": 23,
+    "leftBlocks": 21,
     "bodySize": 17,
     "stage": false,
-    "explains": true,
+    "explains": false,
     "slivers": [],
     "voidShare": 0,
     "voidBox": null
@@ -2575,45 +2547,17 @@
  "findings": [
   {
    "level": "WARN",
-   "id": "grey-body",
-   "width": 1440,
-   "message": "The running text is a soft grey on its ground (6.4:1).",
-   "fix": "Set body copy in the full ink (7:1 or more). Keep the muted ink for secondary notes; pages read thin and unfinished when everything is grey.",
-   "alsoAt": [
-    768,
-    390
-   ]
-  },
-  {
-   "level": "WARN",
    "id": "side-scroll",
    "width": 1440,
    "message": "3 row(s) scroll sideways with content past their edge.",
-   "fix": "Jurors and most visitors read a row cut at the edge as clipped, not as scrollable. Wrap it onto more lines, or end it inside the grid.",
-   "alsoAt": [
-    768
-   ]
-  },
-  {
-   "level": "FAIL",
-   "id": "empty-screens",
-   "width": 1440,
-   "message": "3 of 12 desktop screens are almost empty ground (under 20% of the screen holds text, a picture or a colour field): screens 2, 9, 10.",
-   "fix": "An empty screen is a rest only once per page. Elsewhere it means the section is underbuilt: set its content larger, give it the full information, put it on a colour field, or cut it."
+   "fix": "Jurors and most visitors read a row cut at the edge as clipped, not as scrollable. Wrap it onto more lines, or end it inside the grid."
   },
   {
    "level": "WARN",
-   "id": "statement-length",
+   "id": "name-only-title",
    "width": 390,
-   "message": "2 large-set statement(s) run past 4 lines at 390px: \"Computer engineer and independent builde…\" → 8 lines at 22px; \"Most of my work starts from curiosity: u…\" → 5 lines at 22px",
-   "fix": "A statement set large is about 30 words. Cut it, or set the rest as ordinary body text."
-  },
-  {
-   "level": "FAIL",
-   "id": "edge-text",
-   "width": 390,
-   "message": "1 text block(s) sit within 12px of the screen edge: \"The frame is Safranbolu, photo\" (10px from the right)",
-   "fix": "Keep text inside the page margin (16–20px). Only display type deliberately bled past the edge may touch it."
+   "message": "The h1 is a bare name (\"Mohamad Ali\") and nothing else on the first screen says what this is.",
+   "fix": "Keep the name if it leads, and give the line under it (18px or more) the plain words: what it is, for whom, where or when. In the study of 97 Sites of the Day, first screens that named nothing lost usability and content points."
   }
  ],
  "images": [
