@@ -1609,29 +1609,24 @@ msgstr "React · TypeScript · Node.js/Express · Supabase"
 msgid "Open novaijournal.com"
 msgstr "Open novaijournal.com"
 
-#: src/lib/components/ProjectsSection.svelte
-msgid "Desktop reader, Present"
-msgstr "Desktop reader, Present"
+#~ msgid "Desktop reader, Present"
+#~ msgstr "Desktop reader, Present"
 
-#: src/lib/components/ProjectsSection.svelte
-msgid "Local-first desktop document reader for PDF, Markdown, and EPUB with zero accounts, zero telemetry, and optional offline OPUS-MT translation models. Writes highlights, notes, ink, and shapes directly into the PDF stream."
-msgstr "Local-first desktop document reader for PDF, Markdown, and EPUB with zero accounts, zero telemetry, and optional offline OPUS-MT translation models. Writes highlights, notes, ink, and shapes directly into the PDF stream."
+#~ msgid "Local-first desktop document reader for PDF, Markdown, and EPUB with zero accounts, zero telemetry, and optional offline OPUS-MT translation models. Writes highlights, notes, ink, and shapes directly into the PDF stream."
+#~ msgstr "Local-first desktop document reader for PDF, Markdown, and EPUB with zero accounts, zero telemetry, and optional offline OPUS-MT translation models. Writes highlights, notes, ink, and shapes directly into the PDF stream."
 
 #: src/lib/components/ProjectsSection.svelte
 msgid "Tauri 2 · Rust · Svelte 5 · CodeMirror 6 · OPUS-MT"
 msgstr "Tauri 2 · Rust · Svelte 5 · CodeMirror 6 · OPUS-MT"
 
-#: src/lib/components/ProjectsSection.svelte
-msgid "Color workflow, Present"
-msgstr "Color workflow, Present"
+#~ msgid "Color workflow, Present"
+#~ msgstr "Color workflow, Present"
 
-#: src/lib/components/ProjectsSection.svelte
-msgid "Desktop-oriented tool for colorists to inspect and compare LUTs, parse .cube metadata, handle input ranges, and organize color-space-aware previews."
-msgstr "Desktop-oriented tool for colorists to inspect and compare LUTs, parse .cube metadata, handle input ranges, and organize color-space-aware previews."
+#~ msgid "Desktop-oriented tool for colorists to inspect and compare LUTs, parse .cube metadata, handle input ranges, and organize color-space-aware previews."
+#~ msgstr "Desktop-oriented tool for colorists to inspect and compare LUTs, parse .cube metadata, handle input ranges, and organize color-space-aware previews."
 
-#: src/lib/components/ProjectsSection.svelte
-msgid "Desktop tool · .cube LUT parsing · Color management"
-msgstr "Desktop tool · .cube LUT parsing · Color management"
+#~ msgid "Desktop tool · .cube LUT parsing · Color management"
+#~ msgstr "Desktop tool · .cube LUT parsing · Color management"
 
 #: src/lib/components/ProjectsSection.svelte
 msgid "Open lutof.app"
@@ -1738,13 +1733,11 @@ msgstr "Formats"
 msgid "PDF · Markdown · EPUB"
 msgstr "PDF · Markdown · EPUB"
 
-#: src/lib/components/ProjectsSection.svelte
-msgid "Accounts"
-msgstr "Accounts"
+#~ msgid "Accounts"
+#~ msgstr "Accounts"
 
-#: src/lib/components/ProjectsSection.svelte
-msgid "None required"
-msgstr "None required"
+#~ msgid "None required"
+#~ msgstr "None required"
 
 #: src/lib/components/ProjectsSection.svelte
 msgid "Telemetry"
@@ -1754,13 +1747,11 @@ msgstr "Telemetry"
 msgid "Zero"
 msgstr "Zero"
 
-#: src/lib/components/ProjectsSection.svelte
-msgid "Translation"
-msgstr "Translation"
+#~ msgid "Translation"
+#~ msgstr "Translation"
 
-#: src/lib/components/ProjectsSection.svelte
-msgid "Offline OPUS-MT"
-msgstr "Offline OPUS-MT"
+#~ msgid "Offline OPUS-MT"
+#~ msgstr "Offline OPUS-MT"
 
 #: src/lib/components/ProjectsSection.svelte
 msgid "Highlights, notes, ink, and shapes are written directly into the PDF file so every annotation opens in standard readers."
@@ -1810,9 +1801,8 @@ msgstr "Engineering statement"
 msgid "Mohamad Ali Alchihabi portrait"
 msgstr "Mohamad Ali Alchihabi portrait"
 
-#: src/lib/components/EditorialMoment.svelte
-msgid "Currently on the software engineering team at Poltem Akademi building academic publishing infrastructure, while developing an open-source Rust and WebAssembly PDF engine, a local-first desktop document reader, and a color-management tool for colorists. Completed a Türkiye-wide wildfire risk prediction system integrating satellite data, machine learning, REST APIs, interactive mapping, and an LLM assistant."
-msgstr "Currently on the software engineering team at Poltem Akademi building academic publishing infrastructure, while developing an open-source Rust and WebAssembly PDF engine, a local-first desktop document reader, and a color-management tool for colorists. Completed a Türkiye-wide wildfire risk prediction system integrating satellite data, machine learning, REST APIs, interactive mapping, and an LLM assistant."
+#~ msgid "Currently on the software engineering team at Poltem Akademi building academic publishing infrastructure, while developing an open-source Rust and WebAssembly PDF engine, a local-first desktop document reader, and a color-management tool for colorists. Completed a Türkiye-wide wildfire risk prediction system integrating satellite data, machine learning, REST APIs, interactive mapping, and an LLM assistant."
+#~ msgstr "Currently on the software engineering team at Poltem Akademi building academic publishing infrastructure, while developing an open-source Rust and WebAssembly PDF engine, a local-first desktop document reader, and a color-management tool for colorists. Completed a Türkiye-wide wildfire risk prediction system integrating satellite data, machine learning, REST APIs, interactive mapping, and an LLM assistant."
 
 #: src/lib/components/EditorialMoment.svelte
 msgid "Current role"
@@ -1889,3 +1879,233 @@ msgstr "Very good written & spoken"
 #: src/lib/components/ExperienceSection.svelte
 msgid "B2"
 msgstr "B2"
+
+#: src/lib/components/Hero.svelte
+msgid "Founder, neorw"
+msgstr "Founder, neorw"
+
+#: src/lib/components/EditorialMoment.svelte
+msgid "Currently on the software engineering team at Poltem Akademi building academic publishing infrastructure, while running neorw (neorw.com), an independent studio shipping single-purpose desktop and web tools including Diwan, Argo, Lutof, Foldora, BarDesk, and WooKit, alongside an open-source Rust and WebAssembly PDF engine and a Türkiye-wide wildfire risk prediction system."
+msgstr "Currently on the software engineering team at Poltem Akademi building academic publishing infrastructure, while running neorw (neorw.com), an independent studio shipping single-purpose desktop and web tools including Diwan, Argo, Lutof, Foldora, BarDesk, and WooKit, alongside an open-source Rust and WebAssembly PDF engine and a Türkiye-wide wildfire risk prediction system."
+
+#: src/lib/components/EditorialMoment.svelte
+msgid "Studio"
+msgstr "Studio"
+
+#: src/lib/components/EditorialMoment.svelte
+#: src/lib/components/Footer.svelte
+msgid "neorw.com"
+msgstr "neorw.com"
+
+#: src/lib/components/EditorialMoment.svelte
+msgid "Diwan · Argo · Lutof · Foldora · BarDesk · WooKit"
+msgstr "Diwan · Argo · Lutof · Foldora · BarDesk · WooKit"
+
+#: src/lib/components/ProjectsSection.svelte
+msgid "Local-first desktop reader streaming 500 MB+ PDFs, live Markdown notes with slash menus, math and Mermaid diagrams, and EPUB books. Includes 7 eye-comfort page tints, up to 8 split panes, a built-in print studio (booklet, N-up, poster tiling), 6 offline OPUS-MT translation pairs, and standard PDF annotations."
+msgstr "Local-first desktop reader streaming 500 MB+ PDFs, live Markdown notes with slash menus, math and Mermaid diagrams, and EPUB books. Includes 7 eye-comfort page tints, up to 8 split panes, a built-in print studio (booklet, N-up, poster tiling), 6 offline OPUS-MT translation pairs, and standard PDF annotations."
+
+#: src/lib/components/ProjectsSection.svelte
+msgid "Open diwan.neorw.com"
+msgstr "Open diwan.neorw.com"
+
+#: src/lib/components/ProjectsSection.svelte
+msgid "Argo"
+msgstr "Argo"
+
+#: src/lib/components/ProjectsSection.svelte
+msgid "Lightweight desktop utility on the Microsoft Store powered by HarfBuzz BiDi shaping to fix broken Arabic, Persian, and Urdu text in Affinity Designer and design apps. Provides a system-wide clipboard watcher, global hotkeys, fixed-width wrapping, and Lam-Alef ligature handling."
+msgstr "Lightweight desktop utility on the Microsoft Store powered by HarfBuzz BiDi shaping to fix broken Arabic, Persian, and Urdu text in Affinity Designer and design apps. Provides a system-wide clipboard watcher, global hotkeys, fixed-width wrapping, and Lam-Alef ligature handling."
+
+#: src/lib/components/ProjectsSection.svelte
+msgid "HarfBuzz BiDi · Windows · Microsoft Store · Arabic / Persian / Urdu"
+msgstr "HarfBuzz BiDi · Windows · Microsoft Store · Arabic / Persian / Urdu"
+
+#: src/lib/components/ProjectsSection.svelte
+msgid "Open argo.neorw.com"
+msgstr "Open argo.neorw.com"
+
+#: src/lib/components/ProjectsSection.svelte
+msgid "Foldora"
+msgstr "Foldora"
+
+#: src/lib/components/ProjectsSection.svelte
+msgid "Turns external HTTPS links across Google Drive, Notion, Dropbox, Figma, and GitHub into structured, searchable file libraries embedded with one auto-synced iframe snippet. Offers four layouts (Classic, Sidebar, Cards, Flat), custom themes, and privacy-first analytics."
+msgstr "Turns external HTTPS links across Google Drive, Notion, Dropbox, Figma, and GitHub into structured, searchable file libraries embedded with one auto-synced iframe snippet. Offers four layouts (Classic, Sidebar, Cards, Flat), custom themes, and privacy-first analytics."
+
+#: src/lib/components/ProjectsSection.svelte
+msgid "SvelteKit · External HTTPS links · Embeddable iframe · Analytics"
+msgstr "SvelteKit · External HTTPS links · Embeddable iframe · Analytics"
+
+#: src/lib/components/ProjectsSection.svelte
+msgid "Open foldora.app"
+msgstr "Open foldora.app"
+
+#: src/lib/components/ProjectsSection.svelte
+msgid "Desktop 3D LUT and OpenColorIO color grading studio for inspecting and comparing .cube files, ACEScct to Rec.709 pipelines, and real-time GPU scopes including RGB parade and luma waveforms."
+msgstr "Desktop 3D LUT and OpenColorIO color grading studio for inspecting and comparing .cube files, ACEScct to Rec.709 pipelines, and real-time GPU scopes including RGB parade and luma waveforms."
+
+#: src/lib/components/ProjectsSection.svelte
+msgid "OpenColorIO · 65³ CUBE · ACEScct · Rec.709 · GPU scopes"
+msgstr "OpenColorIO · 65³ CUBE · ACEScct · Rec.709 · GPU scopes"
+
+#: src/lib/components/ProjectsSection.svelte
+msgid "Classic"
+msgstr "Classic"
+
+#: src/lib/components/ProjectsSection.svelte
+msgid "Sidebar"
+msgstr "Sidebar"
+
+#: src/lib/components/ProjectsSection.svelte
+msgid "Cards"
+msgstr "Cards"
+
+#: src/lib/components/ProjectsSection.svelte
+msgid "diwan.neorw.com"
+msgstr "diwan.neorw.com"
+
+#: src/lib/components/ProjectsSection.svelte
+msgid "Desktop reader, v0.2.0"
+msgstr "Desktop reader, v0.2.0"
+
+#: src/lib/components/ProjectsSection.svelte
+msgid "Scale"
+msgstr "Scale"
+
+#: src/lib/components/ProjectsSection.svelte
+msgid "500 MB+ PDFs · 8 panes"
+msgstr "500 MB+ PDFs · 8 panes"
+
+#: src/lib/components/ProjectsSection.svelte
+msgid "Offline translation"
+msgstr "Offline translation"
+
+#: src/lib/components/ProjectsSection.svelte
+msgid "6 OPUS-MT pairs"
+msgstr "6 OPUS-MT pairs"
+
+#: src/lib/components/ProjectsSection.svelte
+msgid "Print studio"
+msgstr "Print studio"
+
+#: src/lib/components/ProjectsSection.svelte
+msgid "Booklet · N-up · Poster"
+msgstr "Booklet · N-up · Poster"
+
+#: src/lib/components/ProjectsSection.svelte
+msgid "argo.neorw.com"
+msgstr "argo.neorw.com"
+
+#: src/lib/components/ProjectsSection.svelte
+msgid "HarfBuzz RTL shaping bridge"
+msgstr "HarfBuzz RTL shaping bridge"
+
+#: src/lib/components/ProjectsSection.svelte
+msgid "Broken (disconnected)"
+msgstr "Broken (disconnected)"
+
+#: src/lib/components/ProjectsSection.svelte
+msgid "ت ص م ي م أ د و ا ت س ر ي ع ة"
+msgstr "ت ص م ي م أ د و ا ت س ر ي ع ة"
+
+#: src/lib/components/ProjectsSection.svelte
+msgid "Shaped (HarfBuzz BiDi)"
+msgstr "Shaped (HarfBuzz BiDi)"
+
+#: src/lib/components/ProjectsSection.svelte
+msgid "تصميم أدوات سريعة"
+msgstr "تصميم أدوات سريعة"
+
+#: src/lib/components/ProjectsSection.svelte
+msgid "Engine"
+msgstr "Engine"
+
+#: src/lib/components/ProjectsSection.svelte
+msgid "HarfBuzz BiDi"
+msgstr "HarfBuzz BiDi"
+
+#: src/lib/components/ProjectsSection.svelte
+msgid "Workflow"
+msgstr "Workflow"
+
+#: src/lib/components/ProjectsSection.svelte
+msgid "Clipboard · Hotkeys"
+msgstr "Clipboard · Hotkeys"
+
+#: src/lib/components/ProjectsSection.svelte
+msgid "Wrapping"
+msgstr "Wrapping"
+
+#: src/lib/components/ProjectsSection.svelte
+msgid "Fixed-width line breaks"
+msgstr "Fixed-width line breaks"
+
+#: src/lib/components/ProjectsSection.svelte
+msgid "Distribution"
+msgstr "Distribution"
+
+#: src/lib/components/ProjectsSection.svelte
+msgid "Windows · Microsoft Store"
+msgstr "Windows · Microsoft Store"
+
+#: src/lib/components/ProjectsSection.svelte
+msgid "Foldora layout modes"
+msgstr "Foldora layout modes"
+
+#: src/lib/components/ProjectsSection.svelte
+msgid "foldora.app"
+msgstr "foldora.app"
+
+#: src/lib/components/ProjectsSection.svelte
+#: src/lib/components/ProjectsSection.svelte
+msgid "▾ studio-kit/"
+msgstr "▾ studio-kit/"
+
+#: src/lib/components/ProjectsSection.svelte
+msgid "brand/"
+msgstr "brand/"
+
+#: src/lib/components/ProjectsSection.svelte
+#: src/lib/components/ProjectsSection.svelte
+msgid "decks/"
+msgstr "decks/"
+
+#: src/lib/components/ProjectsSection.svelte
+#: src/lib/components/ProjectsSection.svelte
+#: src/lib/components/ProjectsSection.svelte
+msgid "brand-guidelines.pdf"
+msgstr "brand-guidelines.pdf"
+
+#: src/lib/components/ProjectsSection.svelte
+#: src/lib/components/ProjectsSection.svelte
+msgid "logo-vectors.zip"
+msgstr "logo-vectors.zip"
+
+#: src/lib/components/ProjectsSection.svelte
+msgid "release-deck.pdf"
+msgstr "release-deck.pdf"
+
+#: src/lib/components/ProjectsSection.svelte
+msgid "studio-kit/"
+msgstr "studio-kit/"
+
+#: src/lib/components/ProjectsSection.svelte
+msgid "decks/release-deck.pdf"
+msgstr "decks/release-deck.pdf"
+
+#: src/lib/components/ProjectsSection.svelte
+msgid "OpenColorIO · 65³ CUBE · ACEScct · RGB parade & luma waveform"
+msgstr "OpenColorIO · 65³ CUBE · ACEScct · RGB parade & luma waveform"
+
+#: src/lib/components/ExperienceSection.svelte
+msgid "Present"
+msgstr "Present"
+
+#: src/lib/components/ExperienceSection.svelte
+msgid "Founder & Engineer"
+msgstr "Founder & Engineer"
+
+#: src/lib/components/ExperienceSection.svelte
+msgid "Independent software studio shipping single-purpose desktop and web tools: Diwan, Argo, Lutof, and Foldora, alongside pipeline releases BarDesk (native barcode studio with AI MCP server) and WooKit (headless SvelteKit WooCommerce storefront engine)."
+msgstr "Independent software studio shipping single-purpose desktop and web tools: Diwan, Argo, Lutof, and Foldora, alongside pipeline releases BarDesk (native barcode studio with AI MCP server) and WooKit (headless SvelteKit WooCommerce storefront engine)."

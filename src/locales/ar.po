@@ -1609,29 +1609,24 @@ msgstr "React · TypeScript · Node.js/Express · Supabase"
 msgid "Open novaijournal.com"
 msgstr "زيارة novaijournal.com"
 
-#: src/lib/components/ProjectsSection.svelte
-msgid "Desktop reader, Present"
-msgstr "قارئ سطح مكتب، مستمر"
+#~ msgid "Desktop reader, Present"
+#~ msgstr "قارئ سطح مكتب، مستمر"
 
-#: src/lib/components/ProjectsSection.svelte
-msgid "Local-first desktop document reader for PDF, Markdown, and EPUB with zero accounts, zero telemetry, and optional offline OPUS-MT translation models. Writes highlights, notes, ink, and shapes directly into the PDF stream."
-msgstr "قارئ مستندات محلي لسطح المكتب لملفات PDF وMarkdown وEPUB بدون حسابات أو تتبع ومع نماذج ترجمة محلية اختيارية عبر OPUS-MT. يكتب التظليل والملاحظات والرسم والأشكال مباشرة داخل ملف PDF."
+#~ msgid "Local-first desktop document reader for PDF, Markdown, and EPUB with zero accounts, zero telemetry, and optional offline OPUS-MT translation models. Writes highlights, notes, ink, and shapes directly into the PDF stream."
+#~ msgstr "قارئ مستندات محلي لسطح المكتب لملفات PDF وMarkdown وEPUB بدون حسابات أو تتبع ومع نماذج ترجمة محلية اختيارية عبر OPUS-MT. يكتب التظليل والملاحظات والرسم والأشكال مباشرة داخل ملف PDF."
 
 #: src/lib/components/ProjectsSection.svelte
 msgid "Tauri 2 · Rust · Svelte 5 · CodeMirror 6 · OPUS-MT"
 msgstr "Tauri 2 · Rust · Svelte 5 · CodeMirror 6 · OPUS-MT"
 
-#: src/lib/components/ProjectsSection.svelte
-msgid "Color workflow, Present"
-msgstr "إدارة الألوان، مستمر"
+#~ msgid "Color workflow, Present"
+#~ msgstr "إدارة الألوان، مستمر"
 
-#: src/lib/components/ProjectsSection.svelte
-msgid "Desktop-oriented tool for colorists to inspect and compare LUTs, parse .cube metadata, handle input ranges, and organize color-space-aware previews."
-msgstr "أداة لسطح المكتب لمصححي الألوان لفحص ملفات LUT ومقارنتها وتحليل بيانات .cube الوصفية ومعالجة نطاقات الإدخال وتنظيم المعاينات الواعية بفضاء اللون."
+#~ msgid "Desktop-oriented tool for colorists to inspect and compare LUTs, parse .cube metadata, handle input ranges, and organize color-space-aware previews."
+#~ msgstr "أداة لسطح المكتب لمصححي الألوان لفحص ملفات LUT ومقارنتها وتحليل بيانات .cube الوصفية ومعالجة نطاقات الإدخال وتنظيم المعاينات الواعية بفضاء اللون."
 
-#: src/lib/components/ProjectsSection.svelte
-msgid "Desktop tool · .cube LUT parsing · Color management"
-msgstr "Desktop tool · .cube LUT parsing · Color management"
+#~ msgid "Desktop tool · .cube LUT parsing · Color management"
+#~ msgstr "Desktop tool · .cube LUT parsing · Color management"
 
 #: src/lib/components/ProjectsSection.svelte
 msgid "Open lutof.app"
@@ -1738,13 +1733,11 @@ msgstr "الصيغ المدعومة"
 msgid "PDF · Markdown · EPUB"
 msgstr "PDF · Markdown · EPUB"
 
-#: src/lib/components/ProjectsSection.svelte
-msgid "Accounts"
-msgstr "الحسابات"
+#~ msgid "Accounts"
+#~ msgstr "الحسابات"
 
-#: src/lib/components/ProjectsSection.svelte
-msgid "None required"
-msgstr "غير مطلوبة"
+#~ msgid "None required"
+#~ msgstr "غير مطلوبة"
 
 #: src/lib/components/ProjectsSection.svelte
 msgid "Telemetry"
@@ -1754,13 +1747,11 @@ msgstr "التتبع"
 msgid "Zero"
 msgstr "معدوم"
 
-#: src/lib/components/ProjectsSection.svelte
-msgid "Translation"
-msgstr "الترجمة"
+#~ msgid "Translation"
+#~ msgstr "الترجمة"
 
-#: src/lib/components/ProjectsSection.svelte
-msgid "Offline OPUS-MT"
-msgstr "OPUS-MT دون اتصال"
+#~ msgid "Offline OPUS-MT"
+#~ msgstr "OPUS-MT دون اتصال"
 
 #: src/lib/components/ProjectsSection.svelte
 msgid "Highlights, notes, ink, and shapes are written directly into the PDF file so every annotation opens in standard readers."
@@ -1810,9 +1801,8 @@ msgstr "المنهج الهندسي"
 msgid "Mohamad Ali Alchihabi portrait"
 msgstr "صورة محمد علي الشهابي"
 
-#: src/lib/components/EditorialMoment.svelte
-msgid "Currently on the software engineering team at Poltem Akademi building academic publishing infrastructure, while developing an open-source Rust and WebAssembly PDF engine, a local-first desktop document reader, and a color-management tool for colorists. Completed a Türkiye-wide wildfire risk prediction system integrating satellite data, machine learning, REST APIs, interactive mapping, and an LLM assistant."
-msgstr "أعمل حالياً ضمن فريق هندسة البرمجيات في Poltem Akademi على بناء بنية النشر الأكاديمي، بالتوازي مع تطوير محرك PDF مفتوح المصدر بـ Rust وWebAssembly، وقارئ مستندات محلي لسطح المكتب، وأداة لإدارة الألوان لمصححي الألوان. أنجزت نظاماً للتنبؤ بمخاطر حرائق الغابات في عموم تركيا يدمج بيانات الأقمار الصناعية وتعلم الآلة وواجهات REST API والخرائط التفاعلية ومساعد LLM."
+#~ msgid "Currently on the software engineering team at Poltem Akademi building academic publishing infrastructure, while developing an open-source Rust and WebAssembly PDF engine, a local-first desktop document reader, and a color-management tool for colorists. Completed a Türkiye-wide wildfire risk prediction system integrating satellite data, machine learning, REST APIs, interactive mapping, and an LLM assistant."
+#~ msgstr "أعمل حالياً ضمن فريق هندسة البرمجيات في Poltem Akademi على بناء بنية النشر الأكاديمي، بالتوازي مع تطوير محرك PDF مفتوح المصدر بـ Rust وWebAssembly، وقارئ مستندات محلي لسطح المكتب، وأداة لإدارة الألوان لمصححي الألوان. أنجزت نظاماً للتنبؤ بمخاطر حرائق الغابات في عموم تركيا يدمج بيانات الأقمار الصناعية وتعلم الآلة وواجهات REST API والخرائط التفاعلية ومساعد LLM."
 
 #: src/lib/components/EditorialMoment.svelte
 msgid "Current role"
@@ -1889,3 +1879,233 @@ msgstr "جيدة جداً كتابةً وتحدثاً"
 #: src/lib/components/ExperienceSection.svelte
 msgid "B2"
 msgstr "B2"
+
+#: src/lib/components/Hero.svelte
+msgid "Founder, neorw"
+msgstr "مؤسس neorw"
+
+#: src/lib/components/EditorialMoment.svelte
+msgid "Currently on the software engineering team at Poltem Akademi building academic publishing infrastructure, while running neorw (neorw.com), an independent studio shipping single-purpose desktop and web tools including Diwan, Argo, Lutof, Foldora, BarDesk, and WooKit, alongside an open-source Rust and WebAssembly PDF engine and a Türkiye-wide wildfire risk prediction system."
+msgstr "أعمل حالياً ضمن فريق هندسة البرمجيات في Poltem Akademi على بناء بنية النشر الأكاديمي، وأدير استوديو neorw (neorw.com) المستقل الذي يطوّر أدوات سطح مكتب وويب متخصصة مثل Diwan وArgo وLutof وFoldora وBarDesk وWooKit، إلى جانب محرك PDF مفتوح المصدر بـ Rust وWebAssembly ونظام التنبؤ بحرائق الغابات في عموم تركيا."
+
+#: src/lib/components/EditorialMoment.svelte
+msgid "Studio"
+msgstr "الاستوديو"
+
+#: src/lib/components/EditorialMoment.svelte
+#: src/lib/components/Footer.svelte
+msgid "neorw.com"
+msgstr "neorw.com"
+
+#: src/lib/components/EditorialMoment.svelte
+msgid "Diwan · Argo · Lutof · Foldora · BarDesk · WooKit"
+msgstr "Diwan · Argo · Lutof · Foldora · BarDesk · WooKit"
+
+#: src/lib/components/ProjectsSection.svelte
+msgid "Local-first desktop reader streaming 500 MB+ PDFs, live Markdown notes with slash menus, math and Mermaid diagrams, and EPUB books. Includes 7 eye-comfort page tints, up to 8 split panes, a built-in print studio (booklet, N-up, poster tiling), 6 offline OPUS-MT translation pairs, and standard PDF annotations."
+msgstr "قارئ مستندات محلي لسطح المكتب يدعم بث ملفات PDF بحجم 500 ميجابايت فأكثر، وملاحظات Markdown الحية مع قوائم الأوامر والمعادلات ومخططات Mermaid، وكتب EPUB. يضم 7 أنماط لونية مريحة للعين، وحتى 8 نوافذ مقسمة، واستوديو طباعة مدمج (كتيب، متعدد الصفحات، ملصقات)، و6 أزواج ترجمة محلية عبر OPUS-MT، وتعليقات PDF قياسية."
+
+#: src/lib/components/ProjectsSection.svelte
+msgid "Open diwan.neorw.com"
+msgstr "زيارة diwan.neorw.com"
+
+#: src/lib/components/ProjectsSection.svelte
+msgid "Argo"
+msgstr "Argo"
+
+#: src/lib/components/ProjectsSection.svelte
+msgid "Lightweight desktop utility on the Microsoft Store powered by HarfBuzz BiDi shaping to fix broken Arabic, Persian, and Urdu text in Affinity Designer and design apps. Provides a system-wide clipboard watcher, global hotkeys, fixed-width wrapping, and Lam-Alef ligature handling."
+msgstr "أداة سطح مكتب خفيفة على متجر Microsoft Store تعمل بمحرك HarfBuzz BiDi لإصلاح عرض النصوص العربية والفارسية والأردية المتقطعة في Affinity Designer وتطبيقات التصميم. توفر مراقباً فورياً للحافظة على مستوى النظام، واختصارات لوحة مفاتيح عامة، والتفاف أسطر بعرض ثابت، ومعالجة خاصة لتراكب لام ألف."
+
+#: src/lib/components/ProjectsSection.svelte
+msgid "HarfBuzz BiDi · Windows · Microsoft Store · Arabic / Persian / Urdu"
+msgstr "HarfBuzz BiDi · Windows · Microsoft Store · Arabic / Persian / Urdu"
+
+#: src/lib/components/ProjectsSection.svelte
+msgid "Open argo.neorw.com"
+msgstr "زيارة argo.neorw.com"
+
+#: src/lib/components/ProjectsSection.svelte
+msgid "Foldora"
+msgstr "Foldora"
+
+#: src/lib/components/ProjectsSection.svelte
+msgid "Turns external HTTPS links across Google Drive, Notion, Dropbox, Figma, and GitHub into structured, searchable file libraries embedded with one auto-synced iframe snippet. Offers four layouts (Classic, Sidebar, Cards, Flat), custom themes, and privacy-first analytics."
+msgstr "يحوّل روابط HTTPS الخارجية من Google Drive وNotion وDropbox وFigma وGitHub إلى مكتبات ملفات منظمة وقابلة للبحث تُضمَّن عبر شيفرة iframe واحدة متزامنة تلقائياً. يقدم أربعة تخطيطات (Classic وSidebar وCards وFlat) وسمات مخصصة وتحليلات تحترم الخصوصية."
+
+#: src/lib/components/ProjectsSection.svelte
+msgid "SvelteKit · External HTTPS links · Embeddable iframe · Analytics"
+msgstr "SvelteKit · External HTTPS links · Embeddable iframe · Analytics"
+
+#: src/lib/components/ProjectsSection.svelte
+msgid "Open foldora.app"
+msgstr "زيارة foldora.app"
+
+#: src/lib/components/ProjectsSection.svelte
+msgid "Desktop 3D LUT and OpenColorIO color grading studio for inspecting and comparing .cube files, ACEScct to Rec.709 pipelines, and real-time GPU scopes including RGB parade and luma waveforms."
+msgstr "استوديو سطح مكتب لتصحيح الألوان بملفات 3D LUT وOpenColorIO لفحص ومقارنة ملفات .cube ومسارات تحويل ACEScct إلى Rec.709 ومقاييس GPU المباشرة بما فيها RGB parade وموجات السطوع."
+
+#: src/lib/components/ProjectsSection.svelte
+msgid "OpenColorIO · 65³ CUBE · ACEScct · Rec.709 · GPU scopes"
+msgstr "OpenColorIO · 65³ CUBE · ACEScct · Rec.709 · GPU scopes"
+
+#: src/lib/components/ProjectsSection.svelte
+msgid "Classic"
+msgstr "كلاسيكي"
+
+#: src/lib/components/ProjectsSection.svelte
+msgid "Sidebar"
+msgstr "شريط جانبي"
+
+#: src/lib/components/ProjectsSection.svelte
+msgid "Cards"
+msgstr "بطاقات"
+
+#: src/lib/components/ProjectsSection.svelte
+msgid "diwan.neorw.com"
+msgstr "diwan.neorw.com"
+
+#: src/lib/components/ProjectsSection.svelte
+msgid "Desktop reader, v0.2.0"
+msgstr "قارئ سطح مكتب، v0.2.0"
+
+#: src/lib/components/ProjectsSection.svelte
+msgid "Scale"
+msgstr "السعة"
+
+#: src/lib/components/ProjectsSection.svelte
+msgid "500 MB+ PDFs · 8 panes"
+msgstr "ملفات 500MB+ · 8 نوافذ"
+
+#: src/lib/components/ProjectsSection.svelte
+msgid "Offline translation"
+msgstr "ترجمة دون اتصال"
+
+#: src/lib/components/ProjectsSection.svelte
+msgid "6 OPUS-MT pairs"
+msgstr "6 أزواج OPUS-MT"
+
+#: src/lib/components/ProjectsSection.svelte
+msgid "Print studio"
+msgstr "استوديو الطباعة"
+
+#: src/lib/components/ProjectsSection.svelte
+msgid "Booklet · N-up · Poster"
+msgstr "كتيب · متعدد · ملصق"
+
+#: src/lib/components/ProjectsSection.svelte
+msgid "argo.neorw.com"
+msgstr "argo.neorw.com"
+
+#: src/lib/components/ProjectsSection.svelte
+msgid "HarfBuzz RTL shaping bridge"
+msgstr "جسر تشكيل النصوص RTL عبر HarfBuzz"
+
+#: src/lib/components/ProjectsSection.svelte
+msgid "Broken (disconnected)"
+msgstr "نص متقطع (قبل المعالجة)"
+
+#: src/lib/components/ProjectsSection.svelte
+msgid "ت ص م ي م أ د و ا ت س ر ي ع ة"
+msgstr "ت ص م ي م  أ د و ا ت  س ر ي ع ة"
+
+#: src/lib/components/ProjectsSection.svelte
+msgid "Shaped (HarfBuzz BiDi)"
+msgstr "نص متصل (HarfBuzz BiDi)"
+
+#: src/lib/components/ProjectsSection.svelte
+msgid "تصميم أدوات سريعة"
+msgstr "تصميم أدوات سريعة"
+
+#: src/lib/components/ProjectsSection.svelte
+msgid "Engine"
+msgstr "المحرك"
+
+#: src/lib/components/ProjectsSection.svelte
+msgid "HarfBuzz BiDi"
+msgstr "HarfBuzz BiDi"
+
+#: src/lib/components/ProjectsSection.svelte
+msgid "Workflow"
+msgstr "آلية العمل"
+
+#: src/lib/components/ProjectsSection.svelte
+msgid "Clipboard · Hotkeys"
+msgstr "الحافظة · اختصارات عامة"
+
+#: src/lib/components/ProjectsSection.svelte
+msgid "Wrapping"
+msgstr "الالتفاف"
+
+#: src/lib/components/ProjectsSection.svelte
+msgid "Fixed-width line breaks"
+msgstr "فواصل أسطر بعرض ثابت"
+
+#: src/lib/components/ProjectsSection.svelte
+msgid "Distribution"
+msgstr "التوزيع"
+
+#: src/lib/components/ProjectsSection.svelte
+msgid "Windows · Microsoft Store"
+msgstr "Windows · Microsoft Store"
+
+#: src/lib/components/ProjectsSection.svelte
+msgid "Foldora layout modes"
+msgstr "تخطيطات Foldora"
+
+#: src/lib/components/ProjectsSection.svelte
+msgid "foldora.app"
+msgstr "foldora.app"
+
+#: src/lib/components/ProjectsSection.svelte
+#: src/lib/components/ProjectsSection.svelte
+msgid "▾ studio-kit/"
+msgstr "▾ studio-kit/"
+
+#: src/lib/components/ProjectsSection.svelte
+msgid "brand/"
+msgstr "brand/"
+
+#: src/lib/components/ProjectsSection.svelte
+#: src/lib/components/ProjectsSection.svelte
+msgid "decks/"
+msgstr "decks/"
+
+#: src/lib/components/ProjectsSection.svelte
+#: src/lib/components/ProjectsSection.svelte
+#: src/lib/components/ProjectsSection.svelte
+msgid "brand-guidelines.pdf"
+msgstr "brand-guidelines.pdf"
+
+#: src/lib/components/ProjectsSection.svelte
+#: src/lib/components/ProjectsSection.svelte
+msgid "logo-vectors.zip"
+msgstr "logo-vectors.zip"
+
+#: src/lib/components/ProjectsSection.svelte
+msgid "release-deck.pdf"
+msgstr "release-deck.pdf"
+
+#: src/lib/components/ProjectsSection.svelte
+msgid "studio-kit/"
+msgstr "studio-kit/"
+
+#: src/lib/components/ProjectsSection.svelte
+msgid "decks/release-deck.pdf"
+msgstr "decks/release-deck.pdf"
+
+#: src/lib/components/ProjectsSection.svelte
+msgid "OpenColorIO · 65³ CUBE · ACEScct · RGB parade & luma waveform"
+msgstr "OpenColorIO · 65³ CUBE · ACEScct · RGB parade & luma waveform"
+
+#: src/lib/components/ExperienceSection.svelte
+msgid "Present"
+msgstr "الحاضر"
+
+#: src/lib/components/ExperienceSection.svelte
+msgid "Founder & Engineer"
+msgstr "المؤسس والمهندس"
+
+#: src/lib/components/ExperienceSection.svelte
+msgid "Independent software studio shipping single-purpose desktop and web tools: Diwan, Argo, Lutof, and Foldora, alongside pipeline releases BarDesk (native barcode studio with AI MCP server) and WooKit (headless SvelteKit WooCommerce storefront engine)."
+msgstr "استوديو برمجيات مستقل يطوّر أدوات سطح مكتب وويب متخصصة: Diwan وArgo وLutof وFoldora، إلى جانب مشاريع قادمة مثل BarDesk (استوديو باركود أصلي مع خادم AI MCP) وWooKit (محرك متاجر WooCommerce بدون رأس مبني بـ SvelteKit)."
