@@ -1,9 +1,18 @@
 <script lang="ts">
 	import { onDestroy } from 'svelte';
 
-	type ProjectId = 'wildfire' | 'fastpdf' | 'novaijournal' | 'diwan' | 'lutof' | 'livecss';
+	type ProjectId =
+		| 'wildfire'
+		| 'fastpdf'
+		| 'diwan'
+		| 'argo'
+		| 'foldora'
+		| 'lutof'
+		| 'novaijournal'
+		| 'livecss';
 	type FireLayerId = 'viirs' | 'landcover' | 'moisture' | 'precip';
 	type PdfTabId = 'browser' | 'node';
+	type FoldoraLayoutId = 'classic' | 'sidebar' | 'cards';
 	type LutPresetId = 'warm' | 'rec709' | 'cool';
 
 	// Decoupled click expansion vs hover preview (zero layout jump on hover)
@@ -13,6 +22,7 @@
 
 	let activeFireLayer = $state<FireLayerId>('viirs');
 	let activePdfTab = $state<PdfTabId>('browser');
+	let activeFoldoraLayout = $state<FoldoraLayoutId>('sidebar');
 	let lutPreset = $state<LutPresetId>('warm');
 	let lutSplit = $state(58);
 
@@ -68,8 +78,52 @@
 			stack: 'Rust · WebAssembly · Node.js · Framework-agnostic API'
 		},
 		{
-			id: 'novaijournal',
+			id: 'diwan',
 			num: '03',
+			title: 'Diwan',
+			meta: 'neorw · Desktop reader, v0.2.0',
+			description:
+				'Local-first desktop reader streaming 500 MB+ PDFs, live Markdown notes with slash menus, math and Mermaid diagrams, and EPUB books. Includes 7 eye-comfort page tints, up to 8 split panes, a built-in print studio (booklet, N-up, poster tiling), 6 offline OPUS-MT translation pairs, and standard PDF annotations.',
+			stack: 'Tauri 2 · Rust · Svelte 5 · CodeMirror 6 · OPUS-MT',
+			linkLabel: 'Open diwan.neorw.com',
+			linkHref: 'https://diwan.neorw.com'
+		},
+		{
+			id: 'argo',
+			num: '04',
+			title: 'Argo',
+			meta: 'neorw · RTL text engine',
+			description:
+				'Lightweight desktop utility on the Microsoft Store powered by HarfBuzz BiDi shaping to fix broken Arabic, Persian, and Urdu text in Affinity Designer and design apps. Provides a system-wide clipboard watcher, global hotkeys, fixed-width wrapping, and Lam-Alef ligature handling.',
+			stack: 'HarfBuzz BiDi · Windows · Microsoft Store · Arabic / Persian / Urdu',
+			linkLabel: 'Open argo.neorw.com',
+			linkHref: 'https://argo.neorw.com'
+		},
+		{
+			id: 'foldora',
+			num: '05',
+			title: 'Foldora',
+			meta: 'neorw · Embeddable file libraries',
+			description:
+				'Turns external HTTPS links across Google Drive, Notion, Dropbox, Figma, and GitHub into structured, searchable file libraries embedded with one auto-synced iframe snippet. Offers four layouts (Classic, Sidebar, Cards, Flat), custom themes, and privacy-first analytics.',
+			stack: 'SvelteKit · External HTTPS links · Embeddable iframe · Analytics',
+			linkLabel: 'Open foldora.app',
+			linkHref: 'https://foldora.app'
+		},
+		{
+			id: 'lutof',
+			num: '06',
+			title: 'Lutof',
+			meta: 'neorw · 3D LUT color studio',
+			description:
+				'Desktop 3D LUT and OpenColorIO color grading studio for inspecting and comparing .cube files, ACEScct to Rec.709 pipelines, and real-time GPU scopes including RGB parade and luma waveforms.',
+			stack: 'OpenColorIO · 65³ CUBE · ACEScct · Rec.709 · GPU scopes',
+			linkLabel: 'Open lutof.app',
+			linkHref: 'https://lutof.app'
+		},
+		{
+			id: 'novaijournal',
+			num: '07',
 			title: 'NovaiJournal',
 			meta: 'Poltem Akademi, 2026',
 			description:
@@ -79,28 +133,8 @@
 			linkHref: 'https://novaijournal.com'
 		},
 		{
-			id: 'diwan',
-			num: '04',
-			title: 'Diwan',
-			meta: 'Desktop reader, Present',
-			description:
-				'Local-first desktop document reader for PDF, Markdown, and EPUB with zero accounts, zero telemetry, and optional offline OPUS-MT translation models. Writes highlights, notes, ink, and shapes directly into the PDF stream.',
-			stack: 'Tauri 2 · Rust · Svelte 5 · CodeMirror 6 · OPUS-MT'
-		},
-		{
-			id: 'lutof',
-			num: '05',
-			title: 'Lutof',
-			meta: 'Color workflow, Present',
-			description:
-				'Desktop-oriented tool for colorists to inspect and compare LUTs, parse .cube metadata, handle input ranges, and organize color-space-aware previews.',
-			stack: 'Desktop tool · .cube LUT parsing · Color management',
-			linkLabel: 'Open lutof.app',
-			linkHref: 'https://lutof.app'
-		},
-		{
 			id: 'livecss',
-			num: '06',
+			num: '08',
 			title: 'LiveCSS & WordPress Systems',
 			meta: 'Internship & independent, 2017 to Present',
 			description:
@@ -179,6 +213,16 @@
 
 	const activeLut = $derived(lutPresets.find((p) => p.id === lutPreset) ?? lutPresets[0]);
 
+	const foldoraLayouts: { id: FoldoraLayoutId; label: string }[] = [
+		{ id: 'classic', label: 'Classic' },
+		{ id: 'sidebar', label: 'Sidebar' },
+		{ id: 'cards', label: 'Cards' }
+	];
+
+	const foldoraSnippet = `<iframe src="https://foldora.app/embed/client-portal"
+  width="100%" height="560"
+  style="border:0;" loading="lazy"></iframe>`;
+
 	const fastPdfCodeBrowser = `import { FastPdf } from '@fastpdf/core';
 
 const doc = await FastPdf.open(buffer);
@@ -206,7 +250,7 @@ console.log(doc.metadata(), doc.bookmarks());`;
 			>
 				Selected work
 			</h2>
-			<span class="font-mono-tech text-[13px] text-[var(--paper-muted)]" dir="ltr">01 / 06</span>
+			<span class="font-mono-tech text-[13px] text-[var(--paper-muted)]" dir="ltr">01 / 08</span>
 		</div>
 
 		<div class="grid grid-cols-1 gap-12 lg:grid-cols-12 lg:items-start lg:gap-14">
@@ -477,55 +521,18 @@ console.log(doc.metadata(), doc.bookmarks());`;
 									<div class="text-[var(--ink-secondary)]">Forms &amp; metadata</div>
 								</dl>
 							</div>
-						{:else if displayedProject === 'novaijournal'}
+						{:else if displayedProject === 'diwan'}
 							<div class="flex flex-col gap-5">
 								<div class="border-b border-[var(--ink-line)] pb-4">
 									<div class="font-mono-tech text-[12px] text-[var(--ink-muted)]" dir="ltr">
-										novaijournal.com
+										diwan.neorw.com
 									</div>
 									<div class="mt-1 text-[18px] font-medium text-[var(--ink-text)]">
-										Multi-tenant publishing workflow
+										Desktop reader, v0.2.0
 									</div>
 								</div>
-								<ol
-									class="divide-y divide-[var(--ink-line)] border-b border-[var(--ink-line)] text-[14px]"
-								>
-									<li class="flex items-center justify-between py-3">
-										<span class="text-[var(--ink-text)]">Manuscript submission</span>
-										<span class="font-mono-tech text-[12px] text-[var(--ink-muted)]" dir="ltr">
-											01
-										</span>
-									</li>
-									<li class="flex items-center justify-between py-3">
-										<span class="text-[var(--ink-text)]">Peer review assignments</span>
-										<span class="font-mono-tech text-[12px] text-[var(--ink-muted)]" dir="ltr">
-											02
-										</span>
-									</li>
-									<li class="flex items-center justify-between py-3">
-										<span class="text-[var(--ink-text)]">Editorial decisions</span>
-										<span class="font-mono-tech text-[12px] text-[var(--ink-muted)]" dir="ltr">
-											03
-										</span>
-									</li>
-									<li class="flex items-center justify-between py-3">
-										<span class="text-[var(--ink-text)]">Journal publication</span>
-										<span
-											class="font-mono-tech text-[12px] font-medium text-[var(--ink-text)]"
-											dir="ltr"
-										>
-											04
-										</span>
-									</li>
-								</ol>
-								<p class="font-mono-tech text-[12px] text-[var(--ink-muted)]" dir="ltr">
-									React · TypeScript · Node.js/Express · Supabase
-								</p>
-							</div>
-						{:else if displayedProject === 'diwan'}
-							<div class="flex flex-col gap-5">
 								<dl
-									class="divide-y divide-[var(--ink-line)] border-y border-[var(--ink-line)] text-[14px]"
+									class="divide-y divide-[var(--ink-line)] border-b border-[var(--ink-line)] text-[14px]"
 								>
 									<div class="flex items-center justify-between py-2.5">
 										<dt class="text-[var(--ink-secondary)]">Formats</dt>
@@ -534,16 +541,24 @@ console.log(doc.metadata(), doc.bookmarks());`;
 										</dd>
 									</div>
 									<div class="flex items-center justify-between py-2.5">
-										<dt class="text-[var(--ink-secondary)]">Accounts</dt>
-										<dd class="font-mono-tech text-[var(--ink-text)]">None required</dd>
+										<dt class="text-[var(--ink-secondary)]">Scale</dt>
+										<dd class="font-mono-tech text-[var(--ink-text)]" dir="ltr">
+											500 MB+ PDFs · 8 panes
+										</dd>
+									</div>
+									<div class="flex items-center justify-between py-2.5">
+										<dt class="text-[var(--ink-secondary)]">Offline translation</dt>
+										<dd class="font-mono-tech text-[var(--ink-text)]" dir="ltr">
+											6 OPUS-MT pairs
+										</dd>
+									</div>
+									<div class="flex items-center justify-between py-2.5">
+										<dt class="text-[var(--ink-secondary)]">Print studio</dt>
+										<dd class="font-mono-tech text-[var(--ink-text)]">Booklet · N-up · Poster</dd>
 									</div>
 									<div class="flex items-center justify-between py-2.5">
 										<dt class="text-[var(--ink-secondary)]">Telemetry</dt>
 										<dd class="font-mono-tech font-medium text-[var(--ink-text)]">Zero</dd>
-									</div>
-									<div class="flex items-center justify-between py-2.5">
-										<dt class="text-[var(--ink-secondary)]">Translation</dt>
-										<dd class="font-mono-tech text-[var(--ink-text)]" dir="ltr">Offline OPUS-MT</dd>
 									</div>
 								</dl>
 								<div class="border-s-2 border-[var(--ink-text)] bg-[var(--ink-surface)] p-4">
@@ -551,6 +566,132 @@ console.log(doc.metadata(), doc.bookmarks());`;
 										Highlights, notes, ink, and shapes are written directly into the PDF file so
 										every annotation opens in standard readers.
 									</p>
+								</div>
+							</div>
+						{:else if displayedProject === 'argo'}
+							<div class="flex flex-col gap-5">
+								<div class="border-b border-[var(--ink-line)] pb-4">
+									<div class="font-mono-tech text-[12px] text-[var(--ink-muted)]" dir="ltr">
+										argo.neorw.com
+									</div>
+									<div class="mt-1 text-[18px] font-medium text-[var(--ink-text)]">
+										HarfBuzz RTL shaping bridge
+									</div>
+								</div>
+
+								<div class="divide-y divide-[var(--ink-line)] border border-[var(--ink-line)] bg-[var(--ink-surface)]">
+									<div class="p-4">
+										<div class="font-mono-tech mb-1.5 text-[11px] text-[var(--ink-muted)]">
+											Broken (disconnected)
+										</div>
+										<div dir="ltr" class="text-[20px] tracking-widest text-[var(--ink-muted)]">
+											ت ص م ي م  أ د و ا ت  س ر ي ع ة
+										</div>
+									</div>
+									<div class="p-4">
+										<div class="font-mono-tech mb-1.5 text-[11px] text-[var(--ink-text)]">
+											Shaped (HarfBuzz BiDi)
+										</div>
+										<div dir="rtl" class="text-[22px] font-medium text-[var(--ink-text)]">
+											تصميم أدوات سريعة
+										</div>
+									</div>
+								</div>
+
+								<dl
+									class="divide-y divide-[var(--ink-line)] border-y border-[var(--ink-line)] text-[14px]"
+								>
+									<div class="flex items-center justify-between py-2.5">
+										<dt class="text-[var(--ink-secondary)]">Engine</dt>
+										<dd class="font-mono-tech text-[var(--ink-text)]" dir="ltr">HarfBuzz BiDi</dd>
+									</div>
+									<div class="flex items-center justify-between py-2.5">
+										<dt class="text-[var(--ink-secondary)]">Workflow</dt>
+										<dd class="font-mono-tech text-[var(--ink-text)]">Clipboard · Hotkeys</dd>
+									</div>
+									<div class="flex items-center justify-between py-2.5">
+										<dt class="text-[var(--ink-secondary)]">Wrapping</dt>
+										<dd class="font-mono-tech text-[var(--ink-text)]">Fixed-width line breaks</dd>
+									</div>
+									<div class="flex items-center justify-between py-2.5">
+										<dt class="text-[var(--ink-secondary)]">Distribution</dt>
+										<dd class="font-mono-tech text-[var(--ink-text)]">Windows · Microsoft Store</dd>
+									</div>
+								</dl>
+							</div>
+						{:else if displayedProject === 'foldora'}
+							<div class="flex flex-col gap-5">
+								<div class="flex flex-wrap items-center justify-between gap-2 border-b border-[var(--ink-line)] pb-3">
+									<div class="flex gap-4" role="group" aria-label="Foldora layout modes">
+										{#each foldoraLayouts as layout}
+											<button
+												type="button"
+												aria-pressed={activeFoldoraLayout === layout.id}
+												onclick={() => (activeFoldoraLayout = layout.id)}
+												class={[
+													'font-mono-tech cursor-pointer border-b pb-0.5 text-[12px] transition-colors duration-200',
+													activeFoldoraLayout === layout.id
+														? 'border-[var(--ink-text)] text-[var(--ink-text)]'
+														: 'border-transparent text-[var(--ink-muted)] hover:text-[var(--ink-text)]'
+												]}
+											>
+												{layout.label}
+											</button>
+										{/each}
+									</div>
+									<span class="font-mono-tech text-[11px] text-[var(--ink-muted)]" dir="ltr">
+										foldora.app
+									</span>
+								</div>
+
+								{#key activeFoldoraLayout}
+									<div
+										dir="ltr"
+										class="specimen-reveal border border-[var(--ink-line)] bg-[var(--ink-surface)] p-4 text-left"
+									>
+										{#if activeFoldoraLayout === 'sidebar'}
+											<div class="grid grid-cols-[120px_1fr] gap-4 font-mono-tech text-[12px]">
+												<div class="flex flex-col gap-2 border-r border-[var(--ink-line)] pr-3 text-[var(--ink-muted)]">
+													<span class="text-[var(--ink-text)]">▾ studio-kit/</span>
+													<span class="pl-3">brand/</span>
+													<span class="pl-3">decks/</span>
+												</div>
+												<div class="flex flex-col gap-2 text-[var(--ink-secondary)]">
+													<div class="text-[var(--ink-text)]">brand-guidelines.pdf</div>
+													<div>logo-vectors.zip</div>
+													<div>release-deck.pdf</div>
+												</div>
+											</div>
+										{:else if activeFoldoraLayout === 'cards'}
+											<div class="grid grid-cols-2 gap-2 font-mono-tech text-[12px]">
+												<div class="border border-[var(--ink-line)] p-2.5 text-[var(--ink-text)]">
+													studio-kit/
+												</div>
+												<div class="border border-[var(--ink-line)] p-2.5 text-[var(--ink-secondary)]">
+													brand-guidelines.pdf
+												</div>
+												<div class="border border-[var(--ink-line)] p-2.5 text-[var(--ink-secondary)]">
+													decks/
+												</div>
+												<div class="border border-[var(--ink-line)] p-2.5 text-[var(--ink-secondary)]">
+													logo-vectors.zip
+												</div>
+											</div>
+										{:else}
+											<ul class="divide-y divide-[var(--ink-line)] font-mono-tech text-[12px]">
+												<li class="py-1.5 text-[var(--ink-text)]">▾ studio-kit/</li>
+												<li class="py-1.5 pl-4 text-[var(--ink-secondary)]">brand-guidelines.pdf</li>
+												<li class="py-1.5 pl-4 text-[var(--ink-secondary)]">decks/release-deck.pdf</li>
+											</ul>
+										{/if}
+									</div>
+								{/key}
+
+								<div
+									dir="ltr"
+									class="overflow-x-auto border border-[var(--ink-line)] bg-[var(--ink-surface)] p-4 text-left"
+								>
+									<pre class="font-mono-tech m-0 text-[11.5px] leading-[1.7] text-[var(--ink-secondary)]"><code>{foldoraSnippet}</code></pre>
 								</div>
 							</div>
 						{:else if displayedProject === 'lutof'}
@@ -653,6 +794,55 @@ console.log(doc.metadata(), doc.bookmarks());`;
 										style="transition: d 240ms var(--ease-out-expo);"
 									/>
 								</svg>
+
+								<p class="font-mono-tech border-t border-[var(--ink-line)] pt-3 text-[12px] text-[var(--ink-muted)]" dir="ltr">
+									OpenColorIO · 65³ CUBE · ACEScct · RGB parade &amp; luma waveform
+								</p>
+							</div>
+						{:else if displayedProject === 'novaijournal'}
+							<div class="flex flex-col gap-5">
+								<div class="border-b border-[var(--ink-line)] pb-4">
+									<div class="font-mono-tech text-[12px] text-[var(--ink-muted)]" dir="ltr">
+										novaijournal.com
+									</div>
+									<div class="mt-1 text-[18px] font-medium text-[var(--ink-text)]">
+										Multi-tenant publishing workflow
+									</div>
+								</div>
+								<ol
+									class="divide-y divide-[var(--ink-line)] border-b border-[var(--ink-line)] text-[14px]"
+								>
+									<li class="flex items-center justify-between py-3">
+										<span class="text-[var(--ink-text)]">Manuscript submission</span>
+										<span class="font-mono-tech text-[12px] text-[var(--ink-muted)]" dir="ltr">
+											01
+										</span>
+									</li>
+									<li class="flex items-center justify-between py-3">
+										<span class="text-[var(--ink-text)]">Peer review assignments</span>
+										<span class="font-mono-tech text-[12px] text-[var(--ink-muted)]" dir="ltr">
+											02
+										</span>
+									</li>
+									<li class="flex items-center justify-between py-3">
+										<span class="text-[var(--ink-text)]">Editorial decisions</span>
+										<span class="font-mono-tech text-[12px] text-[var(--ink-muted)]" dir="ltr">
+											03
+										</span>
+									</li>
+									<li class="flex items-center justify-between py-3">
+										<span class="text-[var(--ink-text)]">Journal publication</span>
+										<span
+											class="font-mono-tech text-[12px] font-medium text-[var(--ink-text)]"
+											dir="ltr"
+										>
+											04
+										</span>
+									</li>
+								</ol>
+								<p class="font-mono-tech text-[12px] text-[var(--ink-muted)]" dir="ltr">
+									React · TypeScript · Node.js/Express · Supabase
+								</p>
 							</div>
 						{:else}
 							<dl
